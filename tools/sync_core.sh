@@ -20,7 +20,7 @@ FILES=(
     core/coop/coop_bot.h core/coop/coop_bot.cpp
     core/led_fx.h core/led_fx.cpp core/gesture.h
     hal/buttons.h hal/buttons.cpp hal/leds.h hal/leds.cpp hal/display.h
-    ui/ui.h ui/screens.h ui/coop_screen.cpp
+    ui/ui.h ui/screens.h ui/coop_screen.cpp ui/coop_art.h
     sys/coop_link.h sys/coop_link.cpp sys/net.h sys/settings.h sys/web.h
 )
 if [ "${1:-}" = "--check" ]; then

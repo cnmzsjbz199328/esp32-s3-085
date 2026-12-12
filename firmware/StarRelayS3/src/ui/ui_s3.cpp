@@ -13,6 +13,8 @@
 #include "../hal/display.h"
 #include "../hal/leds.h"
 #include "../sys/settings.h"
+#include "../sys/coop_link.h"
+#include "../sys/platform_s3.h"
 #include "screens.h"
 
 namespace ui {
@@ -32,6 +34,8 @@ char s_toast[48] = {};
 uint32_t s_toast_until = 0;
 bool s_hold_progress = false;
 uint8_t s_led_max = 80, s_brightness = 80;
+bool s_off=false, s_swallow_wake[2]={false,false};
+uint32_t s_activity=0;
 uint32_t s_release_at[2] = {0, 0};  // injected long presses
 
 void updateSystemLeds();
@@ -63,6 +67,17 @@ void handleEdges(uint32_t now) {
     hal::BtnEdge e;
     const bool raw_top = top() && top()->rawKeys();
     while (hal::buttonsPop(&e)) {
+        if (s_off && e.down) {
+            wake();
+            s_swallow_wake[e.key]=true;
+            for(auto &g:s_g)g.swallow();
+            continue;
+        }
+        s_activity=millis();
+        if(s_swallow_wake[e.key]) {
+            if(!e.down)s_swallow_wake[e.key]=false;
+            continue;
+        }
         if (!e.injected) hal::ledDebugStop();
         const uint32_t lim = (raw_top && e.key == hal::KEY_B) ? kGameExitMs : kSysLongMs;
         if (!e.down) {
@@ -155,6 +170,7 @@ void updateSystemLeds() {
 }  // namespace
 
 void begin() {
+    s_activity=millis();
     applySettings();
 }
 
@@ -162,7 +178,7 @@ void applySettings() {
     const sys::Settings st = sys::settingsGet();
     s_led_max = st.led_max;
     s_brightness = st.brightness;
-    hal::backlight(s_brightness);
+    hal::backlight(s_off?0:s_brightness);
     hal::ledsMax(s_led_max);
     s_dirty = true;
 }
@@ -225,10 +241,32 @@ void toast(const char *t, uint32_t ms) {
 }
 
 void showPairCode() {}  // no phone pairing on the S3
-void wake() {}          // no idle dimming yet
-bool dimmed() { return false; }
-void powerStatus() { Serial.println("[POWER] no idle power policy on the S3 build"); }
-void powerTest(bool) {}
+void wake() {
+    s_activity=millis();
+    if(s_off) {
+        s_off=false;
+        hal::backlight(s_brightness);
+        hal::ledsDim(1,1);
+        s_dirty=true;
+        Serial.println("[POWER] awake (screen only)");
+    }
+}
+bool dimmed() { return s_off; }
+void screenOffS3() {
+    if(sys::coopMode()!=sys::CoopMode::Off || sys::netConfigActive() || sys::netConfigBusy()) {
+        toast("Busy: stays awake");return;
+    }
+    s_off=true;hal::backlight(0);hal::ledDebugStop();hal::ledsDim(0,1);
+    Serial.println("[POWER] screen off (CPU and USB remain awake)");
+}
+void powerStatus() {
+    Serial.printf("[POWER] off=%d backlight=%d timeout=%u idle_ms=%u screen=%s\n",s_off,
+                  hal::backlightPercent(),sys::settingsGet().dim_after_s,(unsigned)(millis()-s_activity),top()?top()->name():"none");
+}
+void powerTest(bool sleep) {
+    if(sleep){Serial.println("[POWER] light sleep is not enabled");return;}
+    screenOffS3();
+}
 
 void injectKey(char key, char kind) {
     const uint8_t k = key == 'a' ? hal::KEY_A : hal::KEY_B;
@@ -253,6 +291,10 @@ void loop(uint32_t now) {
             hal::buttonsInject(k, false);
         }
     handleEdges(now);
+    const auto st=sys::settingsGet();
+    if(sys::coopMode()!=sys::CoopMode::Off || sys::netConfigActive() || sys::netConfigBusy())wake();
+    else if(!s_off && st.dim_after_s && (int32_t)(now-s_activity)>=(int32_t)(st.dim_after_s*1000u))screenOffS3();
+    if(s_off)return;
     updateHoldLeds(millis());
     Screen *s = top();
     if (!s) return;

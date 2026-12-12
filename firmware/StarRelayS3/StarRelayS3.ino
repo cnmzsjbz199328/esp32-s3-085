@@ -21,12 +21,15 @@
 #include "src/hal/display.h"
 #include "src/hal/leds.h"
 #include "src/sys/coop_link.h"
+#include "src/sys/settings.h"
+#include "src/sys/net.h"
+#include "src/sys/platform_s3.h"
 #include "src/sys/web.h"
 #include "src/ui/home_s3.h"
 #include "src/ui/screens.h"
 #include "src/ui/ui.h"
 
-const char *sys::kFirmwareVersion = "0.1.0";
+const char *sys::kFirmwareVersion = "0.2.0";
 
 namespace {
 char s_line[640];  // ":crx" carries up to 250 packet bytes as hex
@@ -115,6 +118,8 @@ void coopCommand(char *arg) {
     } else if (!strcmp(arg, "invite") && rest) {
         coop::Mac m;
         Serial.printf("[COOP] invite %s\n", strlen(rest) == 12 && fromHex(rest, m.b, 6) && s.invite(m, now) ? "sent" : "refused");
+    } else if (!strcmp(arg, "journey")) {
+        ui::home();ui::push(ui::makeCoop(4));
     } else if (!strcmp(arg, "autoplay") && rest) {
         sys::coopAutoplay(!strcmp(rest, "on"));
     } else if (!strcmp(arg, "level")) {
@@ -135,7 +140,37 @@ void coopCommand(char *arg) {
 void lineCommand(char *cmd) {
     char *arg = strchr(cmd, ' ');
     if (arg) *arg++ = 0;
-    if (!strcmp(cmd, "home")) {
+    if (!strcmp(cmd,"settings")) {
+        if(!arg) {
+            auto st=sys::settingsGet();
+            Serial.printf("[SETTINGS] brightness=%u led=%u off_s=%u\n",st.brightness,st.led_max,st.dim_after_s);
+        } else {
+            char field[24];int value;auto st=sys::settingsGet();bool valid=false;
+            if(sscanf(arg,"%23s %d",field,&value)==2) {
+                if(!strcmp(field,"brightness")&&value>=5&&value<=100){st.brightness=value;valid=true;}
+                if(!strcmp(field,"led")&&value>=0&&value<=255){st.led_max=value;valid=true;}
+                if(!strcmp(field,"off_s")&&value>=0&&value<=3600){st.dim_after_s=value;valid=true;}
+            }
+            const bool ok=valid&&sys::settingsPut(st);
+            Serial.printf("[SETTINGS] %s\n",ok?"saved":"refused");if(ok){ui::applySettings();ui::wake();}
+        }
+    } else if (!strcmp(cmd,"power-status")) {ui::powerStatus();
+    } else if (!strcmp(cmd,"power-test")) {ui::powerTest(arg && !strcmp(arg,"sleep"));
+    } else if (!strcmp(cmd,"reboot")) {sys::coopStop("serial reboot");Serial.flush();ESP.restart();
+    } else if (!strcmp(cmd,"wifi")) {
+        if(arg&&!strcmp(arg,"setup"))sys::netRequestAp();
+        else if(arg&&!strcmp(arg,"close"))sys::netCloseConfig();
+        else if(arg&&!strcmp(arg,"off"))sys::netRequestOff();
+        else if(arg&&!strcmp(arg,"reconnect"))sys::netResume();
+        else if(arg&&!strncmp(arg,"connect ",8)) {
+            char *pass=strchr(arg+8,'|');
+            if(pass){*pass++=0;sys::netRequestConnect(arg+8,pass);memset(pass,0,strlen(pass));}
+            else Serial.println("[NET] use connect SSID|password (never logged)");
+        }
+        const auto n=sys::netStatus();
+        Serial.printf("[NETSTATUS] state=%s ap=%d lent=%d online=%d ip=%s error=%s\n",sys::netStateName(n.state),n.ap_on,n.lent,sys::netOnline(),n.ip,n.last_error);
+        ui::wake();
+    } else if (!strcmp(cmd, "home")) {
         ui::home();
     } else if (!strcmp(cmd, "info")) {
         info();
@@ -268,6 +303,8 @@ void setup() {
     ui::textCenter(g, sys::kFirmwareVersion, 66, ui::col::MUTED);
     hal::flush();
     hal::buttonsBegin();
+    sys::settingsBegin();
+    sys::netBegin(false);
     ui::begin();
     ui::push(ui::makeHomeS3());
     hal::ledBootDone(millis());
@@ -281,7 +318,8 @@ void setup() {
 void loop() {
     const uint32_t now = millis();
     console();
-    ui::loop(now);
+    sys::netLoop(millis());
+    ui::loop(millis());
     // After ui::loop, as on the C6: queued key edges reach the co-op session first.
     if (sys::coopLoop(millis())) ui::dirty();
     hal::ledsShow(millis());

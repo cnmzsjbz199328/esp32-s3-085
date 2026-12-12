@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **Star Relay S3**: the ESP32-S3 side of the two-board co-op game "双星接力 / Star Relay", for the Waveshare **ESP32-S3-LCD-0.85** (ESP32-S3-PICO-1-N8R8, GC9107 128×128, 3 keys, 8 WS2812B, power latch). The other side is the C6 Desk in the sibling repo `../esp32-c6` (GAMES → CO-OP). Goal: C6 plan 40's P6, real two-board play over ESP-NOW.
 
-Scope decided by the user (2026-12-12): **co-op only**, built by **reusing the C6 code** rather than starting over. No DeskOS launcher, Lua apps, store or phone page here.
+Scope approved by the user (2026-12-12): **co-op plus a two-entry GAMES/SETTINGS desktop**, based on C6 code. Includes persistent display/LED settings, Wi-Fi provisioning and screen-off/wake; no Lua apps, store or general C6 management page. See docs/06 and docs/07.
 
 Status (2026-12-12): preparation only. S3 identified (MAC 10:51:db:39:7f:60), full 8 MB flash backed up, own S3 firmware written and independently read-verified (E2). Flash/PSRAM are both 8 MB. Four practice combinations, USB peer 27/27 and pause/exit/radio smoke checks passed (E2). Physical display/keys/LEDs await user confirmation; no two-board evidence. See docs/05_DEVICE_EVIDENCE.md.
 
@@ -15,7 +15,7 @@ Status (2026-12-12): preparation only. S3 identified (MAC 10:51:db:39:7f:60), fu
 ```
 firmware/StarRelayS3/StarRelayS3.ino   main: power latch first, loop, serial console (same commands as the C6)
 firmware/StarRelayS3/src/              same relative layout as C6 Desk/DeskOS/src
-  C6_SNAPSHOT.txt                      C6 commit + hashes of the 26 reused files
+  C6_SNAPSHOT.txt                      C6 commit + hashes of the 27 reused files
   core/coop/*, core/led_fx.*, core/gesture.h, hal/buttons.*, hal/leds.*, hal/display.h,
   ui/ui.h, ui/screens.h, ui/coop_screen.cpp, sys/coop_link.*, sys/net.h, sys/settings.h, sys/web.h
                                        ^ REUSED UNCHANGED from the C6: never edit here
@@ -58,3 +58,7 @@ No reset key on this board: hold BOOT, replug USB, release BOOT to enter the ROM
 
 - Board facts: user's repo <https://github.com/cnmzsjbz199328/esp32_test> (commit 9cb86e9, `boards/lcd_085/`). That repo's `pio run -e lcd_085` self-test is a good independent hardware check.
 - Co-op: C6 `Desk/docs/40` plan, `41` S3 guide, `42` protocol, `43` evidence, `44` review (via `c6-coop-reference/C6_DOCS/`).
+
+## Approved UX implementation
+
+Core config v3/9ed99135 adds a host-authoritative optional RELAY→BRIDGE journey. Product entry starts radio search directly; diagnostic practice/USB keep manual lobby controls. `ui/coop_art.h` is the 27th reused file, authored/committed in C6. Source changes are E1 until the new builds are flashed and device checks recorded. This turn is authorized to flash both identified boards after backup/image/partition checks.
