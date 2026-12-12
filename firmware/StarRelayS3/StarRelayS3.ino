@@ -26,7 +26,7 @@
 #include "src/ui/screens.h"
 #include "src/ui/ui.h"
 
-const char *sys::kFirmwareVersion = "s3-0.1.0";
+const char *sys::kFirmwareVersion = "0.1.0";
 
 namespace {
 char s_line[640];  // ":crx" carries up to 250 packet bytes as hex
@@ -109,6 +109,9 @@ void coopCommand(char *arg) {
         sys::coopStop("serial :coop stop");
     } else if (!strcmp(arg, "status")) {
         sys::coopStatus();
+        const auto &lobby = s.hostState();
+        Serial.printf("[S3LOBBY] level=%u swap=%u first=%u input_delay_ms=%u\n",
+                      lobby.level, lobby.swap, lobby.first, (unsigned)s.inputDelayMs());
     } else if (!strcmp(arg, "invite") && rest) {
         coop::Mac m;
         Serial.printf("[COOP] invite %s\n", strlen(rest) == 12 && fromHex(rest, m.b, 6) && s.invite(m, now) ? "sent" : "refused");
