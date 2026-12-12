@@ -1,0 +1,18 @@
+{
+  "checks": 24,
+  "all_checks_ok": true,
+  "cpf_count": 61,
+  "sequence_first": 0,
+  "sequence_last": 60,
+  "sequence_contiguous": true,
+  "fps_min": 31.0,
+  "playing_windows": 29,
+  "playing_min_fps": 31.683168316831683,
+  "render_max_us": 3753,
+  "flush_max_us": 8382,
+  "results": [
+    "[COOP] result level=relay time_ms=16028 record=practice",
+    "[COOP] result level=bridge time_ms=39469 record=practice"
+  ],
+  "resets_or_panics": []
+}

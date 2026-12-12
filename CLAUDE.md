@@ -62,3 +62,9 @@ No reset key on this board: hold BOOT, replug USB, release BOOT to enter the ROM
 ## Approved UX implementation
 
 Core config v3/9ed99135 adds a host-authoritative optional RELAY→BRIDGE journey. Product entry starts radio search directly; diagnostic practice/USB keep manual lobby controls. `ui/coop_art.h` is the 27th reused file, authored/committed in C6. New builds are flashed on both boards; desktop/practice/USB and real-radio workflow observations are recorded in docs/08. Full human two-level acceptance remains pending. This turn is authorized to flash both identified boards after backup/image/partition checks.
+
+## Fixed-cast / chapter continuity (2026-12-13)
+
+See docs/09 (audit/plan) and docs/10 (current evidence). Hero identity derives from stable Session slot: slot0=NOVA (cyan antenna), slot1=ECHO (amber backpack). Viewer/local flag and runner/builder task must never select the skin. YOU is a separate label. Keep the same cast in gameplay, portraits, handoff, countdown and replay. Cosmetic time must never advance Session or readiness.
+
+Current S3 has the r2 continuity build; C6 has the successfully verified first continuity build. Its final offline-prompt patch was built but the subsequent connection failed before writing; physical wake/reconnect requested. Preserve the failed flash and failed r2 radio test; do not claim both final r2 devices verified until recovered.

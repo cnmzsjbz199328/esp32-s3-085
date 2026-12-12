@@ -1,0 +1,7 @@
+FAIL remembered real-radio pair starts {'s3': {'host': 0, 'slot': 0, 'epoch': 0, 'session': 0, 'link_lost': 0, 'rtt': 0, 'off': 0, 'level': 0, 'seg': 0, 'attempt': 0, 'charge': 0, 'resolved': 0, 'peers': 0, 'phase_name': 'discover', 'rx': 0, 'tx': 13, 'dec_short': 0, 'dec_long': 0, 'dec_magic': 0, 'dec_version': 0, 'dec_len': 0, 'dec_type': 0, 'dec_payload': 0, 'wrong_session': 0, 'wrong_peer': 0, 'stale_epoch': 0, 'dup_rel': 0, 'gap_rel': 0, 'dup_action': 0, 'retx': 0, 'rel_overflow': 0, 'hash': 0, 'result_mismatch': 0, 'sync': 0, 'late_events': 0, 'catchup': 0, 'rx_queued': 0, 'rx_short': 0, 'rx_long': 0, 'rx_full': 0, 'rx_max_depth': 0, 'tx_ok': 13, 'tx_fail': 0, 'tx_err': 0, 'starts': 1, 'stops': 0, 'radio_lent': 1, 'swap': 0, 'first': 0, 'input_delay_ms': 70}, 'c6': {}}
+Traceback (most recent call last):
+  File "/Users/tangjiang/My project/esp32-s3-085/logs/continuity_20261213/radio-identity-r2/scenario.py", line 31, in <module>
+    check('remembered real-radio pair starts',all(v.get('phase_name')=='playing' for v in st.values()),st)
+  File "/Users/tangjiang/My project/esp32-s3-085/logs/continuity_20261213/radio-identity-r2/scenario.py", line 12, in check
+    if not ok:raise RuntimeError(name)
+RuntimeError: remembered real-radio pair starts

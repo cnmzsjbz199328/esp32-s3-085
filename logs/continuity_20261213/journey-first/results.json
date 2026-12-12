@@ -1,0 +1,122 @@
+[
+  {
+    "name": "initial automatic preparation",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "practice device retains Echo slot",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "relay screenshot",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Echo local, Nova partner in relay",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "relay clear",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "arrival at continuation scene",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "no automatic stage skip",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "powered airlock scene screenshot",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "same Nova and Echo in transition",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "bridge countdown reached",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "same airlock on arrival",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "continue enters bridge",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "bridge stage 1",
+    "ok": true,
+    "detail": "{'host': 0, 'slot': 1, 'epoch': 5, 'session': 3704324422, 'link_lost': 0, 'rtt': 10, 'off': 0, 'level': 1, 'seg': 0, 'attempt': 0, 'charge': 0, 'resolved': 0, 'peers': 1, 'phase_name': 'playing', 'rx': 273, 'tx': 179, 'dec_short': 0, 'dec_long': 0, 'dec_magic': 0, 'dec_version': 0, 'dec_len': 0, 'dec_type': 0, 'dec_payload': 0, 'wrong_session': 0, 'wrong_peer': 0, 'stale_epoch': 0, 'dup_rel': 0, 'gap_rel': 0, 'dup_action': 0, 'retx': 0, 'rel_overflow': 0, 'hash': 0, 'result_mismatch': 0, 'sync': 0, 'late_events': 0, 'catchup': 0, 'rx_queued': 0, 'rx_short': 0, 'rx_long': 0, 'rx_full': 0, 'rx_max_depth': 0, 'tx_ok': 452, 'tx_fail': 0, 'tx_err': 0, 'starts': 1, 'stops': 0, 'radio_lent': 0, 'swap': 0, 'first': 0, 'input_delay_ms': 70, 'seq': 20, 'ms': 1001, 'frames': 33, 'render_max_us': 2107, 'flush_max_us': 8255, 'key_lat_max_ms': 0, 'paused': 1}"
+  },
+  {
+    "name": "bridge role screenshot",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Nova runner, Echo portrait unchanged",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "automatic in-level task swap reached",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "role swap screenshot",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "task changes without changing identities",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "bridge practice clear",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "completed scene reached",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "both heroes complete screenshot",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "replay remains relay with swapped task",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "same identities after replay",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "no duo result claimed",
+    "ok": true,
+    "detail": ""
+  }
+]

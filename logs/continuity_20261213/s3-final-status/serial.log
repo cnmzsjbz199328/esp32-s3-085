@@ -1,0 +1,7 @@
+[host] :info
+[INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60
+[INFO] fw 0.2.0, co-op protocol 1.0, config v3/9ed99135
+[host] :wifi
+[NETSTATUS] state=online ap=0 lent=0 online=1 ip=192.168.0.111 error=
+[host] m
+[MEM] now free=228732 max_alloc=184308 min_free=225204 psram_free=8348520 loop_stack_free=5000

@@ -1,0 +1,16 @@
+{
+  "s3": {
+    "backup_sha256": "5f8e3034b8075d2c2567cf21e69570fcf2e4a57c28da0661066ba31dc2a10e15",
+    "old_app_sha256": "965d5324c478ca1a1e20ff71d07467242fa2e26209dc4a0031370be64e16f5dd",
+    "partition_matches": true,
+    "new_app_sha256": "740f553c8093ccff076d08ecc0075ff0fa2d76fb1f2f339c7330277b8fa32c41",
+    "new_app_size": 1108016
+  },
+  "c6": {
+    "backup_sha256": "2f13cd6c6335f2439e1095bd9fcd666cfe0998c671223a23a049ba000e5c94fc",
+    "old_app_sha256": "9505573df0a764f4c1edca25eb9dbd61a33938c862170e5ed852bdd34f122689",
+    "partition_matches": true,
+    "new_app_sha256": "35cfc2a2671cdf28820022dd7e72b94fd166ade76aa623439b0ecf9837b12eb4",
+    "new_app_size": 1951856
+  }
+}

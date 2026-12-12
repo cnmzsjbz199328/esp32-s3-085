@@ -1,0 +1,6 @@
+arduino-cli  Version: 1.6.0 Commit: Homebrew Date: 2026-11-10T15:27:00Z
+ID          Installed Latest Name
+esp32:esp32 3.3.11    4.0.0  esp32
+
+esptool v5.7.0
+5.7.0
