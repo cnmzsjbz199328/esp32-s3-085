@@ -8,7 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Scope decided by the user (2026-12-12): **co-op only**, built by **reusing the C6 code** rather than starting over. No DeskOS launcher, Lua apps, store or phone page here.
 
-Status (2026-12-12): preparation only. **No S3 board on the bench yet**: nothing here is verified on hardware. The firmware compiles for the S3 (E1).
+Status (2026-12-12): preparation only. The user reports connected hardware, but the latest OS inventory has no USB serial port; nothing here is verified on hardware. The firmware compiles for the S3 (E1).
 
 ## Layout
 
