@@ -35,15 +35,15 @@ def main():
         d.send(":info\n", 0.3)
         require("ESP32-S3, flash/PSRAM 8 MB",
                 any("ESP32-S3" in x and "flash 8388608 B, psram 8388608 B" in x for x in d.lines[n:]))
-        require("configuration v2/bbbdba54",
-                any("config v2/bbbdba54" in x for x in d.lines[n:]))
+        require("configuration v3/9ed99135",
+                any("config v3/9ed99135" in x for x in d.lines[n:]))
         for level in (0, 1):
             for swap in (0, 1):
                 n = len(d.lines)
                 d.send(":home\n")
                 d.send(":coop practice\n", 0.3)
                 require("practice lobby", wait(r"phase \w+ -> lobby", 6, n) is not None)
-                require("S3 Hello label", any("fw=s3-0.1.0" in x for x in d.lines[n:]))
+                require("S3 Hello label", any("fw=s3-0.2.0" in x for x in d.lines[n:]))
                 # New session starts in level 0 / swap 0. Never change settings outside lobby.
                 if level:
                     d.send(":coop level\n", 0.3)
