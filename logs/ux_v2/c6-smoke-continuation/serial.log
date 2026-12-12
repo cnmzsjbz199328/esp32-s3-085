@@ -1,0 +1,2 @@
+[host] :net
+[NET] state connected ip 192.168.0.108 ssid 'Laban' ap off err ''

@@ -1,0 +1,41 @@
+{
+  "windows": 104,
+  "sequence_groups": [
+    {
+      "first": 0,
+      "last": 14,
+      "count": 15,
+      "contiguous": true
+    },
+    {
+      "first": 0,
+      "last": 14,
+      "count": 15,
+      "contiguous": true
+    },
+    {
+      "first": 0,
+      "last": 36,
+      "count": 37,
+      "contiguous": true
+    },
+    {
+      "first": 0,
+      "last": 36,
+      "count": 37,
+      "contiguous": true
+    }
+  ],
+  "min_fps": 29.55665024630542,
+  "playing_windows": 56,
+  "playing_min_fps": 29.55665024630542,
+  "render_max_us": 2249,
+  "flush_max_us": 8232,
+  "clears": [
+    "[COOP] result level=relay time_ms=15951 record=practice",
+    "[COOP] result level=relay time_ms=16038 record=practice",
+    "[COOP] result level=bridge time_ms=39409 record=practice",
+    "[COOP] result level=bridge time_ms=39421 record=practice"
+  ],
+  "restart_or_panic": []
+}

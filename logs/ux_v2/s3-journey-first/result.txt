@@ -1,0 +1,13 @@
+PASS pair confirmation auto-readies first round 
+PASS initial level relay 
+PASS relay practice clear 
+PASS result returns to continue lobby 
+PASS waits for continue 
+PASS A continue starts bridge 
+PASS bridge practice clear 
+PASS journey complete returns to lobby 
+PASS A replay starts relay 
+PASS replay swaps initial role {'host': 0, 'slot': 1, 'epoch': 8, 'link_lost': 0, 'rtt': 10, 'off': 0, 'level': 0, 'seg': 0, 'attempt': 0, 'charge': 0, 'resolved': 0, 'peers': 1, 'phase_name': 'playing', 'rx': 2367, 'tx': 1627, 'dec_short': 0, 'dec_long': 0, 'dec_magic': 0, 'dec_version': 0, 'dec_len': 0, 'dec_type': 0, 'dec_payload': 0, 'wrong_session': 0, 'wrong_peer': 0, 'stale_epoch': 0, 'dup_rel': 0, 'gap_rel': 0, 'dup_action': 0, 'retx': 0, 'rel_overflow': 0, 'hash': 0, 'result_mismatch': 0, 'sync': 0, 'late_events': 0, 'catchup': 0, 'rx_queued': 0, 'rx_short': 0, 'rx_long': 0, 'rx_full': 0, 'rx_max_depth': 0, 'tx_ok': 3994, 'tx_fail': 0, 'tx_err': 0, 'starts': 6, 'stops': 5, 'radio_lent': 0, 'swap': 1, 'first': 1, 'input_delay_ms': 70}
+PASS single B hold leaves to home 
+PASS home after leave 
+PASS practice never duo 

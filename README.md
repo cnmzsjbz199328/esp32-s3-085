@@ -16,3 +16,6 @@ bash tools/build.sh        # compile + checks
 bash tools/host_tests.sh   # shared-core tests
 bash tools/sync_core.sh    # after the C6 code changed
 ```
+
+
+当前 UX 优化已获批准并实施：S3 首页 GAMES / SETTINGS；游戏直接配对、RELAY→BRIDGE 旅程；Wi-Fi/亮度/灯环/熄屏持久化设置。两端配置 v3/9ed99135 已烧录，旧 v2 不兼容。实测与待验见 [08](docs/08_UX_IMPLEMENTATION_EVIDENCE.md)，实施计划见 [07](docs/07_IMPLEMENTATION_PLAN.md)。S3 已连入 Wi-Fi，重启重连与游戏归还已验证；手机网页配网入口、真人与实体观感仍待确认。

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "USB connection succeeds",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "STA has an IP",
+    "ok": true,
+    "detail": "[NETSTATUS] state=online ap=0 lent=0 online=1 ip=192.168.0.111 error="
+  },
+  {
+    "name": "reboot ready",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "stored credentials reconnect automatically",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "STA remains online after reboot",
+    "ok": true,
+    "detail": "[NETSTATUS] state=online ap=0 lent=0 online=1 ip=192.168.0.111 error="
+  },
+  {
+    "name": "game borrows STA radio",
+    "ok": true,
+    "detail": "[NETSTATUS] state=online ap=0 lent=1 online=0 ip=192.168.0.111 error="
+  },
+  {
+    "name": "saved STA restored after game",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "returns to STA without setup AP",
+    "ok": true,
+    "detail": "[NETSTATUS] state=online ap=0 lent=0 online=1 ip=192.168.0.111 error="
+  }
+]

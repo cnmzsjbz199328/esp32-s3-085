@@ -1,0 +1,26 @@
+[PASS] ESP32-S3, flash/PSRAM 8 MB 
+[PASS] configuration v3/9ed99135 
+[PASS] practice lobby 
+[PASS] S3 Hello label 
+[PASS] lobby level=0 swap=0 ['[COOP] status mode=practice phase=lobby host=0 slot=1 epoch=1 link_lost=0 rtt=22 off=5 level=0 seg=0 attempt=0 charge=0 resolved=0 peers=1', '[COOP] stats rx=4 tx=5 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/0 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0', '[COOP] link rx_queued=0 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=0 tx_ok=9 tx_fail=0 tx_err=0 peers=0 starts=2 stops=1 radio_lent=0', '[S3LOBBY] level=0 swap=0 first=0 input_delay_ms=70']
+[PASS] relay swap=0 practice clear [COOP] result level=relay time_ms=15951 record=practice
+[PASS] no restart/panic during round 
+[PASS] no duo result 
+[PASS] practice lobby 
+[PASS] S3 Hello label 
+[PASS] lobby level=0 swap=1 ['[COOP] status mode=practice phase=lobby host=0 slot=1 epoch=1 link_lost=0 rtt=10 off=0 level=0 seg=0 attempt=0 charge=8 resolved=1 peers=1', '[COOP] stats rx=220 tx=151 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/69 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0', '[COOP] link rx_queued=0 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=0 tx_ok=371 tx_fail=0 tx_err=0 peers=0 starts=3 stops=2 radio_lent=0', '[S3LOBBY] level=0 swap=1 first=0 input_delay_ms=70']
+[PASS] relay swap=1 practice clear [COOP] result level=relay time_ms=16038 record=practice
+[PASS] no restart/panic during round 
+[PASS] no duo result 
+[PASS] practice lobby 
+[PASS] S3 Hello label 
+[PASS] lobby level=1 swap=0 ['[COOP] status mode=practice phase=lobby host=0 slot=1 epoch=1 link_lost=0 rtt=10 off=0 level=0 seg=0 attempt=0 charge=8 resolved=1 peers=1', '[COOP] stats rx=438 tx=297 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/139 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0', '[COOP] link rx_queued=0 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=0 tx_ok=735 tx_fail=0 tx_err=0 peers=0 starts=4 stops=3 radio_lent=0', '[S3LOBBY] level=1 swap=0 first=0 input_delay_ms=70']
+[PASS] bridge swap=0 practice clear [COOP] result level=bridge time_ms=39409 record=practice
+[PASS] no restart/panic during round 
+[PASS] no duo result 
+[PASS] practice lobby 
+[PASS] S3 Hello label 
+[PASS] lobby level=1 swap=1 ['[COOP] status mode=practice phase=lobby host=0 slot=1 epoch=1 link_lost=0 rtt=10 off=0 level=0 seg=0 attempt=0 charge=0 resolved=0 peers=1', '[COOP] stats rx=990 tx=683 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/302 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0', '[COOP] link rx_queued=0 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=0 tx_ok=1673 tx_fail=0 tx_err=0 peers=0 starts=5 stops=4 radio_lent=0', '[S3LOBBY] level=1 swap=1 first=0 input_delay_ms=70']
+[PASS] bridge swap=1 practice clear [COOP] result level=bridge time_ms=39421 record=practice
+[PASS] no restart/panic during round 
+[PASS] no duo result 

@@ -1,0 +1,2 @@
+[host] :wifi
+[NETSTATUS] state=setup AP ap=1 lent=0 online=0 ip= error=

@@ -1,0 +1,134 @@
+
+[host 1797073838.656] ':coop stop\n'
+
+[host 1797073838.964] ':home\n'
+
+[host 1797073839.374] ':power-status\n'
+[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0
+
+[host 1797073839.677] ':home\n'
+
+[host 1797073840.091] 'l'
+[APPS] demo.counter 1.0.0 "Counter" tool crashes=0
+[APPS] desk.dino 1.1.0 "Dino Jump" game crashes=0
+[APPS] desk.plane 1.1.0 "Airplane" game crashes=0
+[APPS] test.bench 1.0.0 "Bench" game crashes=0
+[APPS] 4 installed, fs 163840/3014656
+
+[host 1797073840.602] ':led\n'
+[LED] top=system fx=marker out=00030A 000000 000000 000000 000000 000000 000000 000000
+[LED] show_us last=4672 max=4672 count=39
+
+[host 1797073840.910] 'b'
+[key] B click (injected)
+[UI] launcher -> TIMER
+
+[host 1797073841.171] ':led\n'
+[LED] top=system fx=marker out=000000 00030A 000000 000000 000000 000000 000000 000000
+[LED] show_us last=1980 max=4672 count=40
+
+[host 1797073841.476] 'b'
+[key] B click (injected)
+[UI] launcher -> GAMES
+
+[host 1797073841.732] ':led\n'
+[LED] top=system fx=marker out=000000 000000 000000 00030A 000000 000000 000000 000000
+[LED] show_us last=1898 max=4672 count=41
+
+[host 1797073842.032] 'a'
+[key] A click (injected)
+[UI] launcher -> GAMES
+
+[host 1797073842.987] 'b'
+[key] B click (injected)
+
+[host 1797073843.242] 'b'
+[key] B click (injected)
+
+[host 1797073843.504] 'b'
+[key] B click (injected)
+
+[SHOT] END
+
+[host 1797073843.837] 'a'
+[key] A click (injected)
+[NET] radio lent to co-op: channel 6, country 01 (1-11), station/AP/mDNS paused
+[COOP] start mode=radio self=b0:a6:04:8a:ce:dc proto=1.0 config=v3/9ed99135 fw=c6-0.1.0
+[COOP] journey on
+
+[host 1797073844.643] ':coop status\n'
+[COOP] status mode=radio phase=discover host=0 slot=0 epoch=0 session=0 link_lost=0 rtt=0 off=0 level=0 seg=0 attempt=0 charge=0 resolved=0 peers=0
+[COOP] stats rx=224 tx=155 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=2 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/54 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=224 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=155 tx_fail=0 tx_err=0 peers=2 starts=3 stops=2 radio_lent=1
+
+[SHOT] END
+
+[host 1797073845.029] 'B'
+[key] B long
+[NET] connecting to 'Laban'
+[NET] radio returned: reconnecting the saved network
+[COOP] status mode=off phase=ended host=0 slot=0 epoch=0 session=0 link_lost=0 rtt=0 off=0 level=0 seg=0 attempt=0 charge=0 resolved=0 peers=0
+[COOP] stats rx=224 tx=157 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=2 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/54 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=224 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=157 tx_fail=0 tx_err=0 peers=2 starts=3 stops=3 radio_lent=0
+[COOP] stop mode=radio why="B hold: leave" tx=157 rx=224 retx=0 sync=0 link_lost=0 hash=0/54
+[NET] connected, ip 192.168.0.108 rssi -58
+
+[host 1797073847.388] ':home\n'
+
+[host 1797073847.790] ':coop status\n'
+[COOP] status mode=off phase=idle host=0 slot=0 epoch=0 session=0 link_lost=0 rtt=0 off=0 level=0 seg=0 attempt=0 charge=0 resolved=0 peers=0
+[COOP] stats rx=224 tx=157 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=2 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/54 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=224 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=157 tx_fail=0 tx_err=0 peers=2 starts=3 stops=3 radio_lent=0
+
+[host 1797073848.094] ':home\n'
+
+[host 1797073848.402] ':coop practice\n'
+[COOP] start mode=practice self=b0:a6:04:8a:ce:dc proto=1.0 config=v3/9ed99135 fw=c6-0.1.0
+[COOP] journey off
+[COOP] phase discover -> inviting epoch=0 host=0
+[COOP] note pair_confirmed a=0 b=0 epoch=1
+[COOP] phase inviting -> lobby epoch=1 host=0
+
+[host 1797073848.710] ':coop autoplay on\n'
+[COOP] autoplay on (test hook: presses are not physical keys)
+[COOP] phase lobby -> preparing epoch=2 host=0
+[COOP] phase preparing -> countdown epoch=2 host=0
+[CPF] seq=0 ms=1017 frames=34 render_max_us=1993 flush_max_us=10581 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=practice
+[CPF] seq=1 ms=1027 frames=34 render_max_us=1994 flush_max_us=10585 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=practice
+[COOP] phase countdown -> playing epoch=2 host=0
+[CPF] seq=2 ms=1011 frames=34 render_max_us=1976 flush_max_us=10703 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=practice
+
+[host 1797073853.513] ':coop autoplay off\n'
+[COOP] autoplay off (test hook: presses are not physical keys)
+[CPF] seq=3 ms=1014 frames=34 render_max_us=1912 flush_max_us=9426 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=practice
+
+[host 1797073853.613] 'B'
+[COOP] phase playing -> run_end epoch=2 host=0
+[key] B long
+[COOP] status mode=off phase=ended host=0 slot=1 epoch=2 session=2398264273 link_lost=0 rtt=10 off=0 level=0 seg=0 attempt=0 charge=2 resolved=1 peers=1
+[COOP] stats rx=300 tx=211 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=2 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/76 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=224 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=287 tx_fail=0 tx_err=0 peers=2 starts=4 stops=4 radio_lent=0
+[COOP] stop mode=practice why="B hold: leave" tx=211 rx=300 retx=0 sync=0 link_lost=0 hash=0/76
+[MEM] periodic free=159512 max_alloc=143348 min_free=152088 loop_stack_free=28344
+
+[host 1797073855.216] ':coop status\n'
+[COOP] status mode=off phase=idle host=0 slot=0 epoch=0 session=0 link_lost=0 rtt=0 off=0 level=0 seg=0 attempt=0 charge=2 resolved=0 peers=0
+[COOP] stats rx=300 tx=211 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=2 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/76 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=224 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=287 tx_fail=0 tx_err=0 peers=2 starts=4 stops=4 radio_lent=0
+
+[SHOT] END
+
+[host 1797073855.760] ':home\n'
+
+[host 1797073856.264] ':led\n'
+[LED] top=system fx=marker out=000000 000000 000000 00030A 000000 000000 000000 000000
+[LED] show_us last=2177 max=4672 count=113
+
+[host 1797073856.569] ':coop stop\n'
+
+[host 1797073856.878] ':home\n'
+
+[host 1797073857.281] ':coop status\n'
+[COOP] status mode=off phase=idle host=0 slot=0 epoch=0 session=0 link_lost=0 rtt=0 off=0 level=0 seg=0 attempt=0 charge=2 resolved=0 peers=0
+[COOP] stats rx=300 tx=211 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=2 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/76 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=224 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=287 tx_fail=0 tx_err=0 peers=2 starts=4 stops=4 radio_lent=0

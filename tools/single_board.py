@@ -18,6 +18,7 @@ def main():
     args = ap.parse_args()
     args.outdir.mkdir(parents=True, exist_ok=False)  # retain every failed/aborted run
     d = peer.Dev(args.port, str(args.outdir))
+    d.s.exclusive = True
     results = []
 
     def require(name, ok, detail=""):

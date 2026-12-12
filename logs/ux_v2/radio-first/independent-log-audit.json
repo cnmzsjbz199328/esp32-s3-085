@@ -1,0 +1,43 @@
+{
+  "original_exit": 1,
+  "original_overall": "FAIL (retained)",
+  "reason": "broad substring matched startup help, then cleanup pumped a closed port",
+  "functional_pass_lines": [
+    "PASS both real radio, no USB peer ",
+    "PASS both discover the actual board",
+    "PASS decline returns both to discovery",
+    "PASS pair confirmation starts without lobby ready clicks",
+    "PASS MAC ordering: S3 hosts",
+    "PASS same nonzero session and epoch",
+    "PASS actual radio receive on both",
+    "PASS C6 B pauses both",
+    "PASS paused progress retained",
+    "PASS one player cannot resume alone",
+    "PASS both players resume",
+    "PASS single C6 B hold leaves ",
+    "PASS real BYE reaches S3",
+    "PASS remembered partners reconnect automatically",
+    "PASS reconnect session matches",
+    "PASS C6 original Wi-Fi restored ['[COOP] note partner_left a=1 b=0 epoch=2', '[COOP] phase playing -> ended epoch=2 host=0', \"[NET] connecting to 'Laban'\", '[NET] radio returned: reconnecting the saved network', '[COOP] status mode=off phase=ended host=0 slot=1 epoch=2 session=978135348 link_lost=0 rtt=5 off=2206 level=0 seg=0 attempt=0 charge=0 resolved=0 peers=1', '[COOP] stats rx=224 tx=154 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=2 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/54 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0', '[COOP] link rx_queued=224 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=154 tx_fail=0 tx_err=0 peers=2 starts=2 stops=2 radio_lent=0', '[COOP] stop mode=radio why=\"serial :coop stop\" tx=154 rx=224 retx=0 sync=0 link_lost=0 hash=0/54', '[NET] connected, ip 192.168.0.108 rssi -54', \"[NET] state connected ip 192.168.0.108 ssid 'Laban' ap off err ''\"]"
+  ],
+  "actual_autoplay_enable_lines": {
+    "s3": [],
+    "c6": []
+  },
+  "duo_result_lines": {
+    "s3": [],
+    "c6": []
+  },
+  "session_ids": {
+    "s3": [
+      0,
+      978135348,
+      1718555152
+    ],
+    "c6": [
+      0,
+      978135348,
+      1718555152
+    ]
+  }
+}

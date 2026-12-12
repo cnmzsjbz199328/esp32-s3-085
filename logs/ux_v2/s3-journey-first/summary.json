@@ -1,0 +1,21 @@
+{
+  "windows": 62,
+  "sequence_groups": [
+    {
+      "first": 0,
+      "last": 61,
+      "count": 62,
+      "contiguous": true
+    }
+  ],
+  "min_fps": 29.382957884427032,
+  "playing_windows": 29,
+  "playing_min_fps": 29.382957884427032,
+  "render_max_us": 2436,
+  "flush_max_us": 8247,
+  "clears": [
+    "[COOP] result level=relay time_ms=15987 record=practice",
+    "[COOP] result level=bridge time_ms=39443 record=practice"
+  ],
+  "restart_or_panic": []
+}

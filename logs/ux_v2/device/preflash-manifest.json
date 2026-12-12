@@ -1,0 +1,80 @@
+{
+  "s3": {
+    "backup_sha256": "a96f509da16a9d59e8f380f4379c718278509695f6abadfb10e8de250082b5d2",
+    "old_app_sha256": "a9615348ae45cd8ea6437f6dd39e230970c28bbf513fcbfac82e269d8749843b",
+    "old_baseline_matches": true,
+    "partition_matches": true,
+    "new_app_sha256": "679465ae94048cd333be1da23e1f29fb629f83cb8b5d6eb8261f3c70f7abbffe",
+    "partitions": [
+      {
+        "label": "nvs",
+        "offset": "0x9000",
+        "size": "0x5000"
+      },
+      {
+        "label": "otadata",
+        "offset": "0xe000",
+        "size": "0x2000"
+      },
+      {
+        "label": "app0",
+        "offset": "0x10000",
+        "size": "0x330000"
+      },
+      {
+        "label": "app1",
+        "offset": "0x340000",
+        "size": "0x330000"
+      },
+      {
+        "label": "spiffs",
+        "offset": "0x670000",
+        "size": "0x180000"
+      },
+      {
+        "label": "coredump",
+        "offset": "0x7f0000",
+        "size": "0x10000"
+      }
+    ]
+  },
+  "c6": {
+    "backup_sha256": "3e7182c74751ff19c927f53b6fa63d248ec1509a3d7a26570eec6f6c3d73a6ab",
+    "old_app_sha256": "306319bf8828f3accb52f7cfa0b87324aaea5467c22776779d6018f8447d9178",
+    "old_baseline_matches": true,
+    "partition_matches": true,
+    "new_app_sha256": "63106d895b42601cb3d8fd0ee920631ed2bc6f4ad07395ef1929a0b72fe17064",
+    "partitions": [
+      {
+        "label": "nvs",
+        "offset": "0x9000",
+        "size": "0x5000"
+      },
+      {
+        "label": "otadata",
+        "offset": "0xe000",
+        "size": "0x2000"
+      },
+      {
+        "label": "app0",
+        "offset": "0x10000",
+        "size": "0x280000"
+      },
+      {
+        "label": "app1",
+        "offset": "0x290000",
+        "size": "0x280000"
+      },
+      {
+        "label": "appfs",
+        "offset": "0x510000",
+        "size": "0x2e0000"
+      },
+      {
+        "label": "coredump",
+        "offset": "0x7f0000",
+        "size": "0x10000"
+      }
+    ]
+  }
+}

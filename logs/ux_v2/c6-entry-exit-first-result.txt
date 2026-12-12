@@ -1,0 +1,8 @@
+[PASS] GAMES list open applist
+[PASS] GAMES -> CO-OP directly searches over radio (3 games before it) {'host': 0, 'slot': 0, 'epoch': 0, 'session': 0, 'link_lost': 0, 'rtt': 0, 'off': 0, 'level': 0, 'seg': 0, 'attempt': 0, 'charge': 0, 'resolved': 0, 'peers': 2, 'phase_name': 'discover', 'mode_name': 'radio', 'rx': 224, 'tx': 155, 'dec_short': 0, 'dec_long': 0, 'dec_magic': 0, 'dec_version': 0, 'dec_len': 0, 'dec_type': 0, 'dec_payload': 0, 'wrong_session': 2, 'wrong_peer': 0, 'stale_epoch': 0, 'dup_rel': 0, 'gap_rel': 0, 'dup_action': 0, 'retx': 0, 'rel_overflow': 0, 'hash': 0, 'result_mismatch': 0, 'sync': 0, 'late_events': 0, 'catchup': 0, 'rx_queued': 224, 'rx_short': 0, 'rx_long': 0, 'rx_full': 0, 'rx_max_depth': 3, 'tx_ok': 155, 'tx_fail': 0, 'tx_err': 0, 'starts': 3, 'stops': 2, 'radio_lent': 1}
+[PASS] single B hold returns to GAMES applist
+[PASS] B hold during play leaves (partner told, session cleared) [COOP] stop mode=practice why="B hold: leave" tx=211 rx=300 retx=0 sync=0 link_lost=0 hash=0/76
+[PASS] service off after leaving off idle
+[PASS] single B hold returns to caller launcher
+[PASS] LED ring back to the system marker ('system', 'marker', ['000000', '000000', '000000', '00030A', '000000', '000000', '000000', '000000'])
+[COOP-DEV] END passed=7 expected=7

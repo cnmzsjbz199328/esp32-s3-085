@@ -1,0 +1,14 @@
+[host] :wifi close
+[NET] setup AP stopped
+[NETSTATUS] state=off ap=0 lent=0 online=0 ip= error=
+[host] :home
+[host] b
+[key] B click (injected)
+[host] :power-status
+[POWER] off=0 backlight=80 timeout=600 idle_ms=202 screen=home
+[host] :settings
+[SETTINGS] brightness=80 led=80 off_s=600
+[host] :wifi
+[NETSTATUS] state=off ap=0 lent=0 online=0 ip= error=
+
+[SHOT] END

@@ -8,7 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Scope approved by the user (2026-12-12): **co-op plus a two-entry GAMES/SETTINGS desktop**, based on C6 code. Includes persistent display/LED settings, Wi-Fi provisioning and screen-off/wake; no Lua apps, store or general C6 management page. See docs/06 and docs/07.
 
-Status (2026-12-12): preparation only. S3 identified (MAC 10:51:db:39:7f:60), full 8 MB flash backed up, own S3 firmware written and independently read-verified (E2). Flash/PSRAM are both 8 MB. Four practice combinations, USB peer 27/27 and pause/exit/radio smoke checks passed (E2). Physical display/keys/LEDs await user confirmation; no two-board evidence. See docs/05_DEVICE_EVIDENCE.md.
+Status (2026-12-12): approved UX implemented and both boards flashed (config v3/9ed99135). Current evidence: docs/08_UX_IMPLEMENTATION_EVIDENCE.md. Earlier single-board baseline follows for history: S3 identified (MAC 10:51:db:39:7f:60), full 8 MB flash backed up, own S3 firmware written and independently read-verified (E2). Flash/PSRAM are both 8 MB. Four practice combinations, USB peer 27/27 and pause/exit/radio smoke checks passed (E2). Physical display/keys/LEDs await user confirmation; no two-board evidence. See docs/05_DEVICE_EVIDENCE.md.
 
 ## Layout
 
@@ -61,4 +61,4 @@ No reset key on this board: hold BOOT, replug USB, release BOOT to enter the ROM
 
 ## Approved UX implementation
 
-Core config v3/9ed99135 adds a host-authoritative optional RELAY→BRIDGE journey. Product entry starts radio search directly; diagnostic practice/USB keep manual lobby controls. `ui/coop_art.h` is the 27th reused file, authored/committed in C6. Source changes are E1 until the new builds are flashed and device checks recorded. This turn is authorized to flash both identified boards after backup/image/partition checks.
+Core config v3/9ed99135 adds a host-authoritative optional RELAY→BRIDGE journey. Product entry starts radio search directly; diagnostic practice/USB keep manual lobby controls. `ui/coop_art.h` is the 27th reused file, authored/committed in C6. New builds are flashed on both boards; desktop/practice/USB and real-radio workflow observations are recorded in docs/08. Full human two-level acceptance remains pending. This turn is authorized to flash both identified boards after backup/image/partition checks.
