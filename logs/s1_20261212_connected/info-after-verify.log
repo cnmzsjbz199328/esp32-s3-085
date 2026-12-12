@@ -1,0 +1,4 @@
+[INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60
+[INFO] fw 0.1.0, co-op protocol 1.0, config v2/bbbdba54
+[KEYS] KEY(A)=0 BOOT(B)=0 PWR=0 (1 = pressed)
+[MEM] now free=284988 max_alloc=237556 min_free=282752 psram_free=8353032 loop_stack_free=5916

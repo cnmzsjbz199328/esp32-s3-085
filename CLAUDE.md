@@ -8,7 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Scope decided by the user (2026-12-12): **co-op only**, built by **reusing the C6 code** rather than starting over. No DeskOS launcher, Lua apps, store or phone page here.
 
-Status (2026-12-12): preparation only. The user reports connected hardware, but the latest OS inventory has no USB serial port; nothing here is verified on hardware. The firmware compiles for the S3 (E1).
+Status (2026-12-12): preparation only. S3 identified (MAC 10:51:db:39:7f:60), full 8 MB flash backed up, own S3 firmware written and independently read-verified (E2). Flash/PSRAM are both 8 MB. Physical display/keys/LEDs and co-op checks are in progress; no two-board evidence. See docs/05_DEVICE_EVIDENCE.md.
 
 ## Layout
 
