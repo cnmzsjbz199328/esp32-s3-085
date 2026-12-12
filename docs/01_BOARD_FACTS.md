@@ -2,18 +2,18 @@
 
 日期：2026-12-12。来源：用户的 [esp32_test](https://github.com/cnmzsjbz199328/esp32_test) 仓库，远端最新提交 `9cb86e9`（2026-08-16，"render menu text on the physical LCD"），重点文件 `boards/lcd_085/bsp_pins.h`、`bsp_caps.h`、`docs/hardware_config.md`、`CHANGELOG.md`（板 BSP v0.12.1，成熟度 draft）、`.claude/skills/esp32-s3-lcd-085/SKILL.md`、`platformio.ini [env:lcd_085]`。
 
-**用户表示设备已连接，但本轮系统未枚举出 USB 串口；本项目仍未完成实机核验。** 下表的"已验证"指 esp32_test 在它自己那块板上验证过，不等于本项目验证过；本项目第一次上板时按 [00_PLAN](00_PLAN.md) S0 复核。代码里取值一律用 `firmware/StarRelayS3/src/hal/board.h`，不要从本文档手抄。
+**本项目已识别并烧录 S3，Flash/PSRAM 与 USB 串口已实测（E2），物理屏幕、逐键与灯仍待用户确认。** 下表的"已验证"指 esp32_test 在它自己那块板上验证过，不等于本项目验证过；本项目第一次上板时按 [00_PLAN](00_PLAN.md) S0 复核。代码里取值一律用 `firmware/StarRelayS3/src/hal/board.h`，不要从本文档手抄。
 
-标记：`[T-OK]` esp32_test 实机验证（提交 9cb86e9）；`[REF]` 官方示例，未实测；`[DOC]` 仅文档；`[TBD]` 未知，需上板确认。
+标记：`[S3-OK]` 本项目实测（见 [05](05_DEVICE_EVIDENCE.md)）；`[T-OK]` esp32_test 实机验证（提交 9cb86e9）；`[REF]` 官方示例，未实测；`[DOC]` 仅文档；`[TBD]` 未知，需上板确认。
 
 ## 芯片与存储
 
 | 项 | 值 | 标记 |
 |---|---|---|
-| 模组 | ESP32-S3-PICO-1-N8R8（Xtensa LX7 双核 240 MHz） | [T-OK] |
-| Flash / PSRAM | 8 MB（QIO）/ 8 MB 叠封 OPI PSRAM；实际可用 PSRAM 8 386 231 B | [T-OK] |
+| 模组 | esptool: ESP32-S3-PICO-1 (LGA56) rev v0.2，双核 240 MHz，内置 8 MB Flash / 8 MB PSRAM | [S3-OK] |
+| Flash / PSRAM | 本项目 :info 均为 8 388 608 B；ready 后 PSRAM free 8 353 032 B（与总量不同） | [S3-OK]；QIO/OPI 是构建配置 |
 | 无线 | 2.4 GHz Wi-Fi b/g/n + BLE 5（**没有 C6 的 Wi-Fi 6 / 802.15.4**；ESP-NOW 在 b/g/n 下工作） | [T-OK] |
-| USB | 原生 USB-Serial/JTAG，必须 `CDCOnBoot=cdc`，否则串口无输出 | [T-OK] |
+| USB | 原生 USB-Serial/JTAG，`CDCOnBoot=cdc`，本轮 /dev/cu.usbmodem21201；:info 可读 | [S3-OK] |
 | Chip ID（esptool image-info） | 9（ESP32-S3）；**C6 是 13，绝不能互烧** | 文档常识 |
 | 无 RESET 键 | 进下载模式：按住 BOOT → 拔插 USB → 松开 BOOT | [T-OK] |
 

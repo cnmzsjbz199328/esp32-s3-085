@@ -1,0 +1,5 @@
+[LED] top=system fx=marker out=010615 000000 000000 000000 000000 000000 000000 000000
+[LED] show_us last=1228 max=1678 count=1269
+[INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60
+[INFO] fw 0.1.0, co-op protocol 1.0, config v2/bbbdba54
+[LCD] calibration pattern (red outermost on every edge = offsets right); any key returns

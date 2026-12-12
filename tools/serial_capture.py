@@ -27,8 +27,9 @@ def main():
                 # Set control lines before opening, matching the C6 screenshot tool.
                 s = serial.Serial()
                 s.port, s.baudrate, s.timeout = path, 115200, 0
-                s.dtr = s.rts = False
+                s.dtr, s.rts, s.exclusive = True, False, True
                 s.open()
+                s.dtr = False
                 ports[name] = s
                 logs[name] = (args.outdir / f"{name}.log").open("xb", buffering=0)
         with (args.outdir / "host.log").open("x", buffering=1) as host:
