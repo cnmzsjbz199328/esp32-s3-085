@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-spec = importlib.util.spec_from_file_location("coop_peer", ROOT / "c6-coop-reference/../tools/coop_peer.py")
+spec = importlib.util.spec_from_file_location("coop_peer", (ROOT / "c6-coop-reference/../tools/coop_peer.py").resolve())
 peer = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(peer)
 

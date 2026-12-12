@@ -1,0 +1,41 @@
+{
+  "cpf_windows": 104,
+  "playing_unpaused_windows": 57,
+  "fps_min_all": 29.55665024630542,
+  "fps_min_playing": 29.91026919242273,
+  "render_max_us": 1481,
+  "flush_max_us": 8261,
+  "results": [
+    "[COOP] result level=relay time_ms=15948 record=practice",
+    "[COOP] result level=relay time_ms=16012 record=practice",
+    "[COOP] result level=bridge time_ms=39465 record=practice",
+    "[COOP] result level=bridge time_ms=39434 record=practice"
+  ],
+  "reset_or_panic_lines": [],
+  "cpf_sequences": [
+    {
+      "first": 0,
+      "last": 14,
+      "count": 15,
+      "contiguous": true
+    },
+    {
+      "first": 0,
+      "last": 14,
+      "count": 15,
+      "contiguous": true
+    },
+    {
+      "first": 0,
+      "last": 36,
+      "count": 37,
+      "contiguous": true
+    },
+    {
+      "first": 0,
+      "last": 36,
+      "count": 37,
+      "contiguous": true
+    }
+  ]
+}

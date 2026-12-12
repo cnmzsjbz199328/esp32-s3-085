@@ -1,0 +1,9 @@
+PASS practice lobby 
+PASS playing 
+PASS injected B pauses {'host': 0, 'slot': 1, 'epoch': 3, 'link_lost': 0, 'rtt': 10, 'off': 0, 'level': 0, 'seg': 0, 'attempt': 0, 'charge': 0, 'resolved': 0, 'peers': 1, 'phase_name': 'paused', 'rx': 1636, 'tx': 1219, 'dec_short': 0, 'dec_long': 0, 'dec_magic': 1, 'dec_version': 2, 'dec_len': 1, 'dec_type': 1, 'dec_payload': 1, 'wrong_session': 3, 'wrong_peer': 0, 'stale_epoch': 1, 'dup_rel': 1, 'gap_rel': 0, 'dup_action': 0, 'retx': 32, 'rel_overflow': 0, 'hash': 0, 'result_mismatch': 0, 'sync': 0, 'late_events': 0, 'catchup': 0, 'rx_queued': 48, 'rx_short': 1, 'rx_long': 1, 'rx_full': 0, 'rx_max_depth': 1, 'tx_ok': 2814, 'tx_fail': 0, 'tx_err': 0, 'starts': 6, 'stops': 5, 'radio_lent': 0, 'swap': 0, 'first': 0, 'input_delay_ms': 70}
+PASS pause retains charge 
+PASS both ready resume 
+PASS injected B hold leaves 
+PASS radio acquired channel 6 
+PASS radio active 
+PASS radio released 

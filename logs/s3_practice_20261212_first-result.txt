@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/tangjiang/My project/esp32-s3-085/tools/single_board.py", line 83, in <module>
+    raise SystemExit(main())
+  File "/Users/tangjiang/My project/esp32-s3-085/tools/single_board.py", line 20, in main
+    d = peer.Dev(args.port, str(args.outdir))
+  File "/Users/tangjiang/My project/esp32-s3-085/c6-coop-reference/../tools/coop_peer.py", line 133, in __init__
+    import serial_screenshot as shot  # opens without resetting the chip
+ModuleNotFoundError: No module named 'serial_screenshot'
