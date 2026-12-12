@@ -1,8 +1,8 @@
 # Files reused unchanged from the C6 DeskOS (do not edit here; see tools/sync_core.sh)
 source: /Users/tangjiang/My project/esp32-c6/Desk/DeskOS/src
-c6_commit: 4ca7c1c431eb540e477f2e8a24d65eafed192dd1
+c6_commit: 416b05c11d72b357e92f25f4110da4472c66faf2
 c6_src_dirty: no
-synced: 2026-12-13 00:22 ACDT
+synced: 2026-12-13 00:28 ACDT
 coop_core_tree_sha256 (cat core/coop/*.h core/coop/*.cpp): 389f6731d1cd9acf40f6bc003c96197eb3c64348cc1a71a9dcab07f305004308
 f106d03da1296d1f3fe60a04eb1c55004b40d38266bcef96e9880f5321bde284  core/coop/coop_wire.h
 0b7a817810d27ea464e560fc93cc759348d4fc0bc24fc5f083f6ed79230b131b  core/coop/coop_wire.cpp
@@ -24,7 +24,7 @@ b92f1cb55288565c9d03e328487085854c2daaf2785c7357921fc000fa46078d  hal/leds.cpp
 0fac978262b1f81cd3819680fc004ab19d5928651772d78203e04b535761f92e  hal/display.h
 5c4ba017e3c467608268d5541de27ace9443788c328e8df8e504221af9f25012  ui/ui.h
 02d7a53ef75a59fa175b42b8067c4fe6c48a7d2f334fbca36c8021f85023a588  ui/screens.h
-b001f524e9e85db5e9ee3beaa29d5cb5fdc697421acf4d043a97c726cee91365  ui/coop_screen.cpp
+e2b9de476a5d67862d656f7d3e74c04313ba49560fa344aea5d7ab217617c1d0  ui/coop_screen.cpp
 73024fae8074cb027eab2ee3ce288c960d14369bf4108f0294ea322d2fe7e372  ui/coop_art.h
 d0ce7017e544e358e70501868599cbba73185cac33ff257837e35cda00662d78  sys/coop_link.h
 6075a81da38f9f3c9c545f496a4ea3e78af1492fdf6ac250a771dacadbc54136  sys/coop_link.cpp
