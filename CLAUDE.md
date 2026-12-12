@@ -1,0 +1,60 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## What this repo is
+
+**Star Relay S3**: the ESP32-S3 side of the two-board co-op game "双星接力 / Star Relay", for the Waveshare **ESP32-S3-LCD-0.85** (ESP32-S3-PICO-1-N8R8, GC9107 128×128, 3 keys, 8 WS2812B, power latch). The other side is the C6 Desk in the sibling repo `../esp32-c6` (GAMES → CO-OP). Goal: C6 plan 40's P6, real two-board play over ESP-NOW.
+
+Scope decided by the user (2026-12-12): **co-op only**, built by **reusing the C6 code** rather than starting over. No DeskOS launcher, Lua apps, store or phone page here.
+
+Status (2026-12-12): preparation only. **No S3 board on the bench yet**: nothing here is verified on hardware. The firmware compiles for the S3 (E1).
+
+## Layout
+
+```
+firmware/StarRelayS3/StarRelayS3.ino   main: power latch first, loop, serial console (same commands as the C6)
+firmware/StarRelayS3/src/              same relative layout as C6 Desk/DeskOS/src
+  C6_SNAPSHOT.txt                      C6 commit + hashes of the 26 reused files
+  core/coop/*, core/led_fx.*, core/gesture.h, hal/buttons.*, hal/leds.*, hal/display.h,
+  ui/ui.h, ui/screens.h, ui/coop_screen.cpp, sys/coop_link.*, sys/net.h, sys/settings.h, sys/web.h
+                                       ^ REUSED UNCHANGED from the C6: never edit here
+  hal/board.h                          S3 pins, C6 macro names        (S3-specific)
+  hal/display_s3.cpp                   GC9107 behind hal/display.h    (S3-specific)
+  ui/ui_s3.cpp, ui/home_s3.*           trimmed screen stack/keys, home (S3-specific)
+  sys/net_s3.cpp, sys/settings_s3.cpp  radio on/off for co-op, NVS     (S3-specific)
+docs/00_PLAN.md                        phases S0–S4, decisions, C6 differences
+docs/01_BOARD_FACTS.md                 board parameters with sources and confidence tags
+docs/02_PROTOCOL_REFERENCES.md         co-op protocol pointer + esp32_test BLE protocol summary
+tools/sync_core.sh [--check]           copy/check the reused C6 files
+tools/build.sh                         compile + Chip ID 9 check
+tools/host_tests.sh                    reused-file check + C6 host tests + golden bytes
+c6-coop-reference -> ../esp32-c6/Desk/coop_handoff   (made by the C6 repo's Desk/tools/link_coop_s3.py)
+```
+
+## Rules
+
+- **Reused C6 files are read-only here.** Fix or change them in the C6 repo (`Desk/DeskOS/src/...`), commit there, then `bash tools/sync_core.sh`. The shared core is a protocol contract: changes go through C6 `Desk/docs/42_COOP_PROTOCOL.md` with a protocol/config version bump, and both firmwares are rebuilt and retested. `tools/build.sh` refuses to build when the copies drift.
+- **Board values only from `firmware/StarRelayS3/src/hal/board.h`** (sources and tags in `docs/01_BOARD_FACTS.md`). Never take pins, panel parameters, partitions, flash addresses or `.bin` files from the C6 project. An S3 image is Chip ID 9, a C6 image Chip ID 13: check with `esptool image-info` before flashing.
+- `setup()` must drive the power latch (GPIO2) HIGH before anything else.
+- BOOT (GPIO0) is a strapping pin: never design a boot-time "hold BOOT" gesture.
+- Evidence levels as in the C6 project: E0 design, E1 build/host tests, E2 single-board on device, E3 continuous/fault runs. Simulations, the practice bot, autoplay and the USB test link are never two-board evidence. The implementer does not sign off their own phase; failures stay recorded.
+- Before the first flash of a new board: identify the chip (`esptool chip-id`) and back up the whole 8 MB flash (it may carry the esp32_test firmware).
+- Comments in English; docs may be Chinese (same as the C6 project).
+
+## Commands
+
+```sh
+bash tools/sync_core.sh          # refresh the reused C6 files (records the C6 commit)
+bash tools/build.sh              # -> build/StarRelayS3/StarRelayS3.ino.bin, checks Chip ID 9
+bash tools/host_tests.sh         # shared-core tests (run in the C6 repo)
+# flash later (app at 0x10000 with the default_8MB table, or the merged image at 0x0 on a first install):
+~/.venvs/esp32-c6/bin/python -m esptool --chip esp32s3 --port /dev/cu.usbmodemXXXX write-flash 0x0 build/StarRelayS3/StarRelayS3.ino.merged.bin
+```
+
+No reset key on this board: hold BOOT, replug USB, release BOOT to enter the ROM downloader. Serial is the native USB-Serial/JTAG (`CDCOnBoot=cdc`). Day-one checks: `:info`, `:keys`, `:lcdcal`, `:ledfx marker N`, `:coop practice` + `:coop autoplay on`. The C6 test tools (`../esp32-c6/Desk/tools/coop_peer.py`, `Desk/test/coop_device_test.py`) speak the same serial commands.
+
+## Sources
+
+- Board facts: user's repo <https://github.com/cnmzsjbz199328/esp32_test> (commit 9cb86e9, `boards/lcd_085/`). That repo's `pio run -e lcd_085` self-test is a good independent hardware check.
+- Co-op: C6 `Desk/docs/40` plan, `41` S3 guide, `42` protocol, `43` evidence, `44` review (via `c6-coop-reference/C6_DOCS/`).
