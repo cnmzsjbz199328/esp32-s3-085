@@ -2,9 +2,9 @@
 
 ESP32-S3-LCD-0.85 firmware for the two-board co-op game "双星接力 / Star Relay". The partner device is the C6 Desk ([`esp32-c6`](../esp32-c6), GAMES → CO-OP).
 
-Co-op only, built from the C6 code: 26 C6 files are reused unchanged (shared game core, key and LED drivers, co-op service and screen); this repo adds the S3 board layer (GC9107 display, pins, power latch) and a small UI shell.
+Co-op plus a two-entry GAMES/SETTINGS desktop, based on C6 code. 27 C6 files are reused unchanged (game core, key/LED drivers, co-op service, screen and pixel art); this repo adds the S3 board layer, persistent settings, Wi-Fi provisioning and screen-off/wake.
 
-Status 2026-12-12: preparation. Compiles for the ESP32-S3 (Chip ID 9). **Not yet run on a board**; no two-board result exists.
+Status 2026-12-12: both boards flashed with configuration v3/9ed99135. Single-board checks and real ESP-NOW workflow observations are recorded in [docs/08](docs/08_UX_IMPLEMENTATION_EVIDENCE.md). Full human two-level acceptance remains pending.
 
 - Plan: [docs/00_PLAN.md](docs/00_PLAN.md)
 - Board parameters: [docs/01_BOARD_FACTS.md](docs/01_BOARD_FACTS.md)
