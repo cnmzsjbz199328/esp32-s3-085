@@ -18,7 +18,13 @@ struct Raster {
 };
 int main(int argc,char**argv){if(argc!=2)return 1;using namespace ui::relayart;
  for(int k=0;k<6;++k){Raster g;stars(&g);
-  if(k<3){for(int i=0;i<8;++i){if(i<4+(k==2?2:0))g.fillRect(4+i*15,15,11,5,amber);else g.drawRect(4+i*15,15,11,5,steel);}platform(&g,4,93,37);platform(&g,88,93,36);astronaut(&g,22,92,true);astronaut(&g,106,92,false);brackets(&g,22,80,k>0);g.fillCircle(k?22:48,k?80:49,3,white);if(k==2)burst(&g,22,79,mint,2);}
-  else {platform(&g,0,94,128);g.fillRect(57,94,47,20,sky);astronaut(&g,30,k==3?94:82,true,k,true);if(k==4){for(int x=57;x<104;x+=6)g.drawFastHLine(x,94,3,amber);}if(k==5)platform(&g,57,94,47);}
+  if(k<3){for(int i=0;i<8;++i){if(i<4+(k==2?2:0))g.fillRect(4+i*15,15,11,5,amber);else g.drawRect(4+i*15,15,11,5,steel);}platform(&g,4,93,37);platform(&g,88,93,36);astronaut(&g,22,92,Hero::Nova);astronaut(&g,106,92,Hero::Echo);brackets(&g,22,80,k>0);g.fillCircle(k?22:48,k?80:49,3,white);if(k==2)burst(&g,22,79,mint,2);}
+  else {platform(&g,0,94,128);g.fillRect(57,94,47,20,sky);astronaut(&g,30,k==3?94:82,Hero::Nova,k,true);if(k==4){for(int x=57;x<104;x+=6)g.drawFastHLine(x,94,3,amber);}if(k==5)platform(&g,57,94,47);}
   char path[512];snprintf(path,sizeof(path),"%s/%s-%d.ppm",argv[1],k<3?"relay":"bridge",k%3);g.save(path);
- }return 0;}
+ }
+ for(int k=0;k<4;++k){Raster g;chapterScene(&g,k*600,k==3);
+  char path[512];snprintf(path,sizeof(path),"%s/chapter-%d.ppm",argv[1],k);g.save(path);}
+ for(int view=0;view<2;++view){Raster g;stars(&g);
+  for(int slot=0;slot<2;++slot)astronaut(&g,slot==view?32:96,86,heroForSlot(slot));
+  char path[512];snprintf(path,sizeof(path),"%s/identity-view-%d.ppm",argv[1],view);g.save(path);}
+ return 0;}
