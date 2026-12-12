@@ -1,4 +1,6 @@
-# 本轮执行与待验记录
+# 接入前执行与待验记录（历史）
+
+> 此文保留设备接入前的 E0/E1 状态。接入后的首次烧录、单板 E2 结果和当前待验项见 [05_DEVICE_EVIDENCE.md](05_DEVICE_EVIDENCE.md)。
 
 2026-12-12，Australia/Adelaide。仅 E0/E1，无新增 E2/E3。
 用户表示设备已接入且允许烧录测试；实际多次枚举只有 Bluetooth-Incoming-Port、

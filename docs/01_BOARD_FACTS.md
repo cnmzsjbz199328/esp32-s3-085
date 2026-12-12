@@ -2,7 +2,7 @@
 
 日期：2026-12-12。来源：用户的 [esp32_test](https://github.com/cnmzsjbz199328/esp32_test) 仓库，远端最新提交 `9cb86e9`（2026-08-16，"render menu text on the physical LCD"），重点文件 `boards/lcd_085/bsp_pins.h`、`bsp_caps.h`、`docs/hardware_config.md`、`CHANGELOG.md`（板 BSP v0.12.1，成熟度 draft）、`.claude/skills/esp32-s3-lcd-085/SKILL.md`、`platformio.ini [env:lcd_085]`。
 
-**本项目已识别并烧录 S3，Flash/PSRAM 与 USB 串口已实测（E2），物理屏幕、逐键与灯仍待用户确认。** 下表的"已验证"指 esp32_test 在它自己那块板上验证过，不等于本项目验证过；本项目第一次上板时按 [00_PLAN](00_PLAN.md) S0 复核。代码里取值一律用 `firmware/StarRelayS3/src/hal/board.h`，不要从本文档手抄。
+**本项目已识别并烧录 S3，Flash/PSRAM 与 USB 串口已实测（E2），物理屏幕、逐键与灯仍待用户确认。** 下表未标 [S3-OK] 的"已验证"仅指 esp32_test 在它自己那块板上验证过，不等于本项目验证过；本项目按 [00_PLAN](00_PLAN.md) S1–S2 复核。代码里取值一律用 `firmware/StarRelayS3/src/hal/board.h`，不要从本文档手抄。
 
 标记：`[S3-OK]` 本项目实测（见 [05](05_DEVICE_EVIDENCE.md)）；`[T-OK]` esp32_test 实机验证（提交 9cb86e9）；`[REF]` 官方示例，未实测；`[DOC]` 仅文档；`[TBD]` 未知，需上板确认。
 
