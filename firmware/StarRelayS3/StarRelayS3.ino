@@ -44,6 +44,20 @@ bool s_in_line = false;
 // bootloader and PSRAM start-up that millis() does not see.
 uint32_t sinceResetMs() { return (uint32_t)(esp_rtc_get_time_us() / 1000); }
 
+// Boot timeline, kept for ":power-status": a power-on by USB plug or PWR on
+// battery happens before any host listens, so the boot log itself is lost.
+struct BootTimes { int reset; uint32_t latch, led, lcd, home; bool held; } s_boot = {};
+
+void printBootTimes() {
+    // The RTC counts from power-on; a USB/JTAG chip reset does not clear it, so
+    // absolute values are only "since power" after a power-on reset.
+    const bool rtc_valid = s_boot.reset == ESP_RST_POWERON;
+    Serial.printf("[BOOT] reset=%d rtc_since_power_valid=%d latch=%u ms; after latch: first LED +%u ms, "
+                  "first screen +%u ms, home +%u ms; PWR held at boot=%d\n",
+                  s_boot.reset, rtc_valid, (unsigned)s_boot.latch, (unsigned)(s_boot.led - s_boot.latch),
+                  (unsigned)(s_boot.lcd - s_boot.latch), (unsigned)(s_boot.home - s_boot.latch), (int)s_boot.held);
+}
+
 bool fromHex(const char *h, uint8_t *out, size_t n) {
     for (size_t i = 0; i < n; ++i) {
         unsigned v = 0;
@@ -161,7 +175,7 @@ void lineCommand(char *cmd) {
             const bool ok=valid&&sys::settingsPut(st);
             Serial.printf("[SETTINGS] %s\n",ok?"saved":"refused");if(ok){ui::applySettings();ui::wake();}
         }
-    } else if (!strcmp(cmd,"power-status")) {ui::powerStatus();sys::powerPrintStatus();
+    } else if (!strcmp(cmd,"power-status")) {ui::powerStatus();sys::powerPrintStatus();printBootTimes();
     } else if (!strcmp(cmd,"pwr") && arg) {
         if (!strcmp(arg,"down")) sys::powerInject(1);
         else if (!strcmp(arg,"up")) sys::powerInject(0);
@@ -308,14 +322,10 @@ void setup() {
     Serial.printf("\n[BOOT] Star Relay S3 %s, reset %d\n", sys::kFirmwareVersion, (int)esp_reset_reason());
     info();
     printMem("ready");
-    const uint32_t r_ready = sinceResetMs();
-    Serial.printf("[BOOT] ready in %lu ms\n", (unsigned long)(millis() - t0));
-    // RTC times since chip reset: ROM + bootloader + app start-up are included.
-    // Physical key-to-power delay before the chip runs is not measurable here.
-    Serial.printf("[BOOT] since reset: latch %u ms, app start %u ms, first LED %u ms, first screen %u ms, "
-                  "home %u ms; PWR held at boot=%d\n",
-                  (unsigned)r_latch, (unsigned)(app_us / 1000), (unsigned)r_led, (unsigned)r_lcd, (unsigned)r_ready,
-                  (int)sys::powerBootHeld());
+    s_boot = {(int)esp_reset_reason(), r_latch, r_led, r_lcd, sinceResetMs(), sys::powerBootHeld()};
+    Serial.printf("[BOOT] ready in %lu ms (app start-up %u ms before setup)\n", (unsigned long)(millis() - t0),
+                  (unsigned)(app_us / 1000));
+    printBootTimes();
     help();
 }
 

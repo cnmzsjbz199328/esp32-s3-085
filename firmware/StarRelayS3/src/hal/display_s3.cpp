@@ -14,7 +14,8 @@ namespace {
 // The S3's SD card is on SDIO, so this SPI bus belongs to the LCD alone.
 Arduino_DataBus *s_bus = new Arduino_HWSPI(DESK_LCD_DC, DESK_LCD_CS, DESK_LCD_SCLK, DESK_LCD_MOSI, GFX_NOT_DEFINED, &SPI,
                                            true);
-Arduino_GFX *s_lcd = new Arduino_GC9107(s_bus, DESK_LCD_RST, 0, DESK_LCD_IPS, DESK_LCD_W, DESK_LCD_H, DESK_LCD_COL_OFS,
+// The reset pin is driven here (see displayBegin), not by the library.
+Arduino_GFX *s_lcd = new Arduino_GC9107(s_bus, GFX_NOT_DEFINED, 0, DESK_LCD_IPS, DESK_LCD_W, DESK_LCD_H, DESK_LCD_COL_OFS,
                                         DESK_LCD_ROW_OFS, DESK_LCD_COL_OFS, DESK_LCD_ROW_OFS);
 Arduino_Canvas *s_canvas = nullptr;
 Arduino_GFX *s_target = nullptr;
@@ -28,6 +29,14 @@ constexpr uint8_t kBlBits = 10;
 bool displayBegin() {
     pinMode(DESK_LCD_CS, OUTPUT);
     digitalWrite(DESK_LCD_CS, HIGH);
+    // Hardware reset with a 10 ms pulse (the panel needs microseconds) and the
+    // 120 ms settle before commands. The library's own sequence adds a 100 ms
+    // idle and a 120 ms pulse: 210 ms more before the first boot frame.
+    pinMode(DESK_LCD_RST, OUTPUT);
+    digitalWrite(DESK_LCD_RST, LOW);
+    delay(10);
+    digitalWrite(DESK_LCD_RST, HIGH);
+    delay(120);
     const bool ok = s_lcd->begin(DESK_LCD_SPI_HZ);
     if (!ok) Serial.println("[BOOT] LCD begin failed");
     s_lcd->fillScreen(0);

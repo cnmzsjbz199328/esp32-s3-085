@@ -39,8 +39,11 @@ def main():
         return d.lines[n:]
 
     def power():
-        out = " ".join(cmd(":power-status", 0.4))
-        return dict(re.findall(r"(\w+)=([\w.]+)", out)), out
+        lines = cmd(":power-status", 0.4)
+        out = " ".join(lines)
+        # Only the [POWER] lines: the [BOOT] line has its own latch= (a time).
+        pw = " ".join(x for x in lines if x.startswith("[POWER]"))
+        return dict(re.findall(r"(\w+)=([\w.]+)", pw)), out
 
     def since(pattern, start, timeout):
         return d.wait_line(pattern, timeout, start)
@@ -52,16 +55,21 @@ def main():
         d.s.rts = True
         time.sleep(0.1)
         d.s.rts = False
-        line = since(r"\[BOOT\] since reset:", n, 10)
+        line = since(r"\[BOOT\] reset=\d+ rtc_since_power_valid", n, 10)
         check("boot timeline printed", line is not None, line)
         if line:
-            v = dict((k.replace(" ", "_"), int(x)) for k, x in re.findall(r"([a-zA-Z ]+?) (\d+) ms", line))
-            timings["boot"] = v
-            latch = v.get("latch", 0)
-            check("latch held within 1 s of reset", 0 < latch < 1000, v)
-            check("first LED <= 200 ms after the latch", v.get("first_LED", 9999) - latch <= 200, v)
-            check("first screen <= 200 ms after the latch", v.get("first_screen", 9999) - latch <= 200, v)
-            check("PWR not held at a USB reset", line.rstrip().endswith("PWR held at boot=0"), line)
+            m = re.search(r"reset=(\d+) rtc_since_power_valid=(\d) latch=(\d+) ms; after latch: first LED \+(\d+) ms, "
+                          r"first screen \+(\d+) ms, home \+(\d+) ms; PWR held at boot=(\d)", line)
+            check("boot timeline parsed", m is not None, line)
+            if m:
+                reset, valid, latch, led, lcd, home, held = map(int, m.groups())
+                timings["boot"] = dict(reset=reset, rtc_valid=valid, latch=latch, led=led, screen=lcd, home=home)
+                # A USB/JTAG chip reset does not clear the RTC: absolute time only after a power-on.
+                if valid:
+                    check("latch within 1 s of power-on", latch < 1000, latch)
+                check("first LED <= 200 ms after the latch", led <= 200, led)
+                check("first screen <= 300 ms after the latch (panel needs 120+120 ms)", lcd <= 300, lcd)
+                check("PWR not held at a USB reset", held == 0, line)
         d.pump(2.0)
         out = " ".join(cmd(":info", 0.5))
         check("ESP32-S3, MAC 10:51:db:39:7f:60", "ESP32-S3" in out and "10:51:db:39:7f:60" in out, out)
