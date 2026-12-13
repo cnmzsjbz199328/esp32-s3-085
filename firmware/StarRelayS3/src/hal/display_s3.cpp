@@ -36,7 +36,9 @@ bool displayBegin() {
         pinMode(DESK_LCD_BL, OUTPUT);
         digitalWrite(DESK_LCD_BL, HIGH);
     }
-    backlight(100);
+    // Dark until the caller has drawn the first frame and applies the saved
+    // brightness (no full-brightness black flash at boot).
+    backlight(0);
     s_canvas = new Arduino_Canvas(DESK_LCD_W, DESK_LCD_H, s_lcd);
     if (s_canvas && s_canvas->begin(GFX_SKIP_OUTPUT_BEGIN)) {
         s_target = s_canvas;

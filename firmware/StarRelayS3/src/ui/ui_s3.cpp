@@ -37,6 +37,8 @@ uint8_t s_led_max = 80, s_brightness = 80;
 bool s_off=false, s_swallow_wake[2]={false,false};
 uint32_t s_activity=0;
 uint32_t s_release_at[2] = {0, 0};  // injected long presses
+PowerView s_power = PowerView::None;
+uint16_t s_power_q15 = 0;
 
 void updateSystemLeds();
 
@@ -128,6 +130,38 @@ void updateHoldLeds(uint32_t now) {
 
 bool holdPromptOnScreen() { return s_led_max == 0 && top() && top()->rawKeys(); }
 
+bool powerFullScreen() { return s_power == PowerView::Release || s_power == PowerView::ExternalPower; }
+
+// Full-screen power states replace the page; they say only what is true now.
+void drawPowerScreen(Arduino_GFX *g) {
+    g->fillScreen(col::BG);
+    if (s_power == PowerView::Release) {
+        textCenter(g, "POWER OFF", 30, col::ACCENT, 2);
+        textCenter(g, "RELEASE PWR", 62, col::TEXT);
+        textCenter(g, "to switch off", 74, col::MUTED);
+    } else {
+        textCenter(g, "STILL ON", 26, col::ACCENT, 2);
+        textCenter(g, "USB POWER", 56, col::TEXT);
+        textCenter(g, "keeps it running.", 70, col::MUTED);
+        textCenter(g, "Unplug USB, then", 88, col::MUTED);
+        textCenter(g, "hold PWR 2s.", 100, col::MUTED);
+    }
+}
+
+void drawPowerOverlay(Arduino_GFX *g) {
+    if (s_power == PowerView::Hold) {
+        g->fillRect(0, 0, 128, 34, col::CARD);
+        textCenter(g, "HOLD TO POWER OFF", 3, col::TEXT);
+        g->drawRect(4, 13, 120, 7, col::MUTED);
+        g->fillRect(5, 14, (int)((uint32_t)s_power_q15 * 118 / 32768), 5, col::BAD);
+        textCenter(g, "RELEASE = CANCEL", 24, col::MUTED);
+    } else if (s_power == PowerView::ReleaseBanner) {
+        g->fillRect(0, 103, 128, 25, col::CARD);
+        textCenter(g, "ON - RELEASE PWR", 107, col::ACCENT);
+        textCenter(g, "(hold again = off)", 118, col::MUTED);
+    }
+}
+
 void drawOverlays(Arduino_GFX *g, uint32_t now) {
     if (holdPromptOnScreen() && s_g[1].held() && !s_g[1].longFired()) {  // LED-less fallback
         const uint32_t h = s_g[1].heldFor(now);
@@ -138,6 +172,7 @@ void drawOverlays(Arduino_GFX *g, uint32_t now) {
             text(g, "HOLD B TO EXIT", 22, 2, col::TEXT);
         }
     }
+    drawPowerOverlay(g);
     if (s_toast[0] && (int32_t)(s_toast_until - now) > 0) {
         const int w = (int)strlen(s_toast) * 6 + 8;
         const int x = (128 - w) / 2;
@@ -149,7 +184,8 @@ void drawOverlays(Arduino_GFX *g, uint32_t now) {
 }
 
 bool overlaysActive(uint32_t now) {
-    return (s_toast[0] && (int32_t)(s_toast_until - now) > 0) || (holdPromptOnScreen() && s_g[1].held());
+    return (s_toast[0] && (int32_t)(s_toast_until - now) > 0) || (holdPromptOnScreen() && s_g[1].held()) ||
+           s_power == PowerView::Hold;
 }
 
 void updateSystemLeds() {
@@ -241,6 +277,12 @@ void toast(const char *t, uint32_t ms) {
 }
 
 void showPairCode() {}  // no phone pairing on the S3
+void powerView(PowerView v, uint16_t q15) {
+    s_power_q15 = q15;  // progress alone redraws at the 10 Hz overlay rate
+    if (v == s_power) return;
+    s_power = v;
+    s_dirty = true;
+}
 void wake() {
     s_activity=millis();
     if(s_off) {
@@ -307,8 +349,11 @@ void loop(uint32_t now) {
     const bool anim = overlaysActive(now) && now - s_last_render >= 100;
     if (s_dirty || periodic || anim) {
         Arduino_GFX *g = hal::gfx();
-        s->render(g, now);
-        drawOverlays(g, now);
+        if (powerFullScreen()) drawPowerScreen(g);
+        else {
+            s->render(g, now);
+            drawOverlays(g, now);
+        }
         hal::flush();
         s_last_render = now;
         s_dirty = false;

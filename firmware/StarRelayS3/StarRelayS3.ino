@@ -7,10 +7,13 @@
 // Serial console (same letters/commands as the C6, so the C6 test tools work):
 //   a/b click, A/B long, d/u = A down/up, D/U = B down/up, s screenshot,
 //   m memory, h help, :home, :led, :ledfx ..., :coop ..., :crx ...,
-//   :lcdcal (four-edge colour pattern), :keys (raw key levels), :info
+//   :lcdcal (four-edge colour pattern), :keys (raw key levels), :info,
+//   :power-status, :pwr down|up|real (PWR test hook, not a physical press)
 #include <Arduino.h>
 #include <esp_heap_caps.h>
 #include <esp_mac.h>
+#include <esp_rtc_time.h>
+#include <esp_timer.h>
 #include <freertos/FreeRTOS.h>
 #include <freertos/task.h>
 
@@ -24,6 +27,7 @@
 #include "src/sys/settings.h"
 #include "src/sys/net.h"
 #include "src/sys/platform_s3.h"
+#include "src/sys/power_s3.h"
 #include "src/sys/web.h"
 #include "src/ui/home_s3.h"
 #include "src/ui/screens.h"
@@ -35,8 +39,10 @@ namespace {
 char s_line[640];  // ":crx" carries up to 250 packet bytes as hex
 size_t s_line_len = 0;
 bool s_in_line = false;
-uint32_t s_pwr_down_at = 0;
-bool s_pwr_was_down = false;
+
+// Milliseconds since the chip reset (RTC timer), so boot times include ROM,
+// bootloader and PSRAM start-up that millis() does not see.
+uint32_t sinceResetMs() { return (uint32_t)(esp_rtc_get_time_us() / 1000); }
 
 bool fromHex(const char *h, uint8_t *out, size_t n) {
     for (size_t i = 0; i < n; ++i) {
@@ -70,6 +76,7 @@ void help() {
     Serial.println(
         "[help] keys: a/b click, A/B long, d/u = A down/up, D/U = B down/up; s screenshot, m memory, h help\n"
         "[help] :home  :info  :keys  :lcdcal  :led  :ledfx <marker N|progress P|flash ok|flash bad|off>\n"
+        "[help] :power-status  :power-test  :pwr down|up|real (test hook)  :settings [field value]\n"
         "[help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off\n"
         "[help] :crx <mac12> <hex>  (co-op USB test link)");
 }
@@ -154,7 +161,12 @@ void lineCommand(char *cmd) {
             const bool ok=valid&&sys::settingsPut(st);
             Serial.printf("[SETTINGS] %s\n",ok?"saved":"refused");if(ok){ui::applySettings();ui::wake();}
         }
-    } else if (!strcmp(cmd,"power-status")) {ui::powerStatus();
+    } else if (!strcmp(cmd,"power-status")) {ui::powerStatus();sys::powerPrintStatus();
+    } else if (!strcmp(cmd,"pwr") && arg) {
+        if (!strcmp(arg,"down")) sys::powerInject(1);
+        else if (!strcmp(arg,"up")) sys::powerInject(0);
+        else if (!strcmp(arg,"real")) sys::powerInject(-1);
+        else Serial.println("[POWER] usage: :pwr down|up|real");
     } else if (!strcmp(cmd,"power-test")) {ui::powerTest(arg && !strcmp(arg,"sleep"));
     } else if (!strcmp(cmd,"reboot")) {sys::coopStop("serial reboot");Serial.flush();ESP.restart();
     } else if (!strcmp(cmd,"wifi")) {
@@ -255,55 +267,40 @@ void console() {
     }
 }
 
-// PWR held 2 s: power off by releasing the latch (as esp32_test does). On USB
-// power the board keeps running; the screen says so.
-void powerKey(uint32_t now) {
-    const bool down = digitalRead(S3_BTN_PWR) == LOW;
-    if (down && !s_pwr_was_down) s_pwr_down_at = now;
-    s_pwr_was_down = down;
-    if (!down || now - s_pwr_down_at < 2000) return;
-    sys::coopStop("power off");
-    Arduino_GFX *g = hal::gfx();
-    g->fillScreen(ui::col::BG);
-    ui::textCenter(g, "BYE", 52, ui::col::ACCENT, 2);
-    ui::textCenter(g, "release PWR", 76, ui::col::MUTED);
-    hal::flush();
-    hal::ledFill(hal::LED_APP, 0, 0, 0);
-    Serial.println("[POWER] PWR held 2 s: latch released");
-    Serial.flush();
-    digitalWrite(S3_PWR_LATCH, LOW);
-    delay(1500);  // still here: USB power keeps the board on
-    ui::textCenter(g, "USB powered", 96, ui::col::MUTED);
-    hal::flush();
-    while (digitalRead(S3_BTN_PWR) == LOW) delay(10);
-    digitalWrite(S3_PWR_LATCH, HIGH);
-    s_pwr_was_down = false;
-    ui::dirty();
-}
 }  // namespace
 
 void setup() {
     // First statement: hold the power latch, or battery power drops when PWR is released.
+    // From here on the user may release PWR; everything visible below means it is safe.
     pinMode(S3_PWR_LATCH, OUTPUT);
     digitalWrite(S3_PWR_LATCH, HIGH);
-    pinMode(S3_BTN_PWR, INPUT_PULLUP);
+    const uint32_t r_latch = sinceResetMs();
+    const uint32_t app_us = (uint32_t)esp_timer_get_time();
+    sys::powerBegin();  // samples PWR: a press held since power-on is consumed until release
     pinMode(S3_CHARGE_STAT, INPUT_PULLUP);
     Serial.setTxBufferSize(4096);
     Serial.begin(115200);
     Serial.setTxTimeoutMs(0);
     const uint32_t t0 = millis();
+    // Saved settings first (NVS read, a few ms) so the first light respects them.
+    sys::settingsBegin();
+    const sys::Settings st = sys::settingsGet();
     hal::ledsBegin();
-    hal::ledsMax(80);
+    hal::ledsMax(st.led_max);
     hal::ledFx(hal::LED_FEEDBACK, {desk::Fx::Progress, desk::kLedSelect, desk::kLvlDim, 0, 32768, 0, 0, 0});
     hal::ledsShow(millis());
+    const uint32_t r_led = sinceResetMs();
     hal::displayBegin();
     Arduino_GFX *g = hal::gfx();
     g->fillScreen(ui::col::BG);
-    ui::textCenter(g, "STAR RELAY", 50, ui::col::ACCENT, 1);
-    ui::textCenter(g, sys::kFirmwareVersion, 66, ui::col::MUTED);
+    ui::textCenter(g, "STAR RELAY", 44, ui::col::ACCENT, 1);
+    ui::textCenter(g, sys::kFirmwareVersion, 58, ui::col::MUTED);
+    ui::textCenter(g, "STARTING...", 80, ui::col::TEXT);
+    if (sys::powerBootHeld()) ui::textCenter(g, "RELEASE PWR", 100, ui::col::ACCENT);
     hal::flush();
+    hal::backlight(st.brightness);
+    const uint32_t r_lcd = sinceResetMs();
     hal::buttonsBegin();
-    sys::settingsBegin();
     sys::netBegin(false);
     ui::begin();
     ui::push(ui::makeHomeS3());
@@ -311,7 +308,14 @@ void setup() {
     Serial.printf("\n[BOOT] Star Relay S3 %s, reset %d\n", sys::kFirmwareVersion, (int)esp_reset_reason());
     info();
     printMem("ready");
+    const uint32_t r_ready = sinceResetMs();
     Serial.printf("[BOOT] ready in %lu ms\n", (unsigned long)(millis() - t0));
+    // RTC times since chip reset: ROM + bootloader + app start-up are included.
+    // Physical key-to-power delay before the chip runs is not measurable here.
+    Serial.printf("[BOOT] since reset: latch %u ms, app start %u ms, first LED %u ms, first screen %u ms, "
+                  "home %u ms; PWR held at boot=%d\n",
+                  (unsigned)r_latch, (unsigned)(app_us / 1000), (unsigned)r_led, (unsigned)r_lcd, (unsigned)r_ready,
+                  (int)sys::powerBootHeld());
     help();
 }
 
@@ -322,7 +326,7 @@ void loop() {
     ui::loop(millis());
     // After ui::loop, as on the C6: queued key edges reach the co-op session first.
     if (sys::coopLoop(millis())) ui::dirty();
+    sys::powerLoop(millis());
     hal::ledsShow(millis());
-    powerKey(millis());
     vTaskDelay(pdMS_TO_TICKS(5));
 }
