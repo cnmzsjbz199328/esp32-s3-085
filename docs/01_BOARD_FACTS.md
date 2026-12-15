@@ -37,9 +37,9 @@ C6 用的是 ST7735 + Arduino_GFX（offset 2/3）；两块屏驱动芯片不同�
 |---|---|---|---|
 | BOOT | 0 | [T-OK] | 绑定引脚：上电时按住进下载模式，**不能设计成开机按住的操作**（与 C6 的 BOOT 同理） |
 | KEY | 4 | [T-OK] | Waveshare 文档把 KEY/PWR 写反了（称 KEY=5），以实测为准 |
-| PWR | 5 | [T-OK] | 同时是硬件开机键；esp32_test 用长按 PWR 关机（拉低锁存脚）。PWR 按下时的电平读取已实测 |
+| PWR | 5 | [T-OK] | 同时是硬件开机键；esp32_test 用长按 PWR 关机（拉低锁存脚）。PWR 按下时的电平读取已实测。本项目规则（2026-12-13 起，见 [13](13_POWER_UX_EVIDENCE.md)）：让设备开机或亮屏的那次按压永远不关机，必须先松开；亮屏时按住 2 s 才关机。USB 供电下的三种按法与熄屏长按已由用户目视确认（E2）；电池下的断电手感未测 |
 
-C6 只有两个可编程键（A=PLUS/GPIO18，B=BOOT/GPIO9）。S3 多一个 PWR。已定映射见 [00_PLAN](00_PLAN.md) §3：A=KEY、B=BOOT，PWR 长按 2 s 关机；硬件读数待验。
+C6 只有两个可编程键（A=PLUS/GPIO18，B=BOOT/GPIO9）。S3 多一个 PWR。已定映射见 [00_PLAN](00_PLAN.md) §3：A=KEY、B=BOOT，PWR 亮屏时长按 2 s 关机（开机/唤醒那次按压不算）；PWR 读数已由 `:power-status raw=` 与用户按键对上。
 
 ## 电源
 
@@ -50,6 +50,8 @@ C6 只有两个可编程键（A=PLUS/GPIO18，B=BOOT/GPIO9）。S3 多一个 PWR
 | 充电状态 | GPIO3，INPUT_PULLUP，低 = 充电中 | [T-OK]（esp32_test 列为遗留：充电检测实战未验） |
 
 C6 没有锁存（PWR 是硬件开关），这是 S3 固件必须新增的第一件事。
+
+S3 固件不进入浅睡。若将来加入浅睡，必须先确认 GPIO2 在睡眠中保持驱动：C6 的 SDK 打开了 `CONFIG_ESP_SLEEP_GPIO_RESET_WORKAROUND`，浅睡时把输出焊盘隔离成悬空，曾导致 C6 屏幕黑画面（见 13 的 C6-6）；Arduino 3.3.11 自带的 S3 配置未打开该选项（本轮查 sdkconfig），但对锁存脚仍应显式 `gpio_sleep_sel_dis` 或 hold，并在电池下实测。
 
 ## 灯：WS2812B × 8
 
