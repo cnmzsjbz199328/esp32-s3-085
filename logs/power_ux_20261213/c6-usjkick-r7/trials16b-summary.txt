@@ -1,0 +1,16 @@
+0 [] alive kicks=1  
+1 [['lost', 10.1], ['reopened', 12.55]] alive kicks=2  
+2 [] alive kicks=2  
+3 [] alive kicks=2  
+4 [] alive kicks=2  
+5 [] alive kicks=2  
+6 [['lost', 10.11], ['reopened', 12.55]] alive kicks=3  
+7 [] alive kicks=3  
+8 [['lost', 10.1], ['reopened', 12.55]] alive kicks=4  
+9 [] alive kicks=4  
+10 [['lost', 10.11], ['reopened', 12.57]] alive kicks=5  
+11 [] alive kicks=5  
+12 [] alive kicks=5  
+13 [['lost', 10.1], ['reopened', 12.57]] alive kicks=6  
+14 [] alive kicks=6  
+15 [] alive kicks=6  

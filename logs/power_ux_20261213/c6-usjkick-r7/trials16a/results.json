@@ -1,0 +1,146 @@
+[
+ {
+  "trial": 0,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=11 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=12 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 1,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=12 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=13 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 2,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=13 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=14 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 3,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=14 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=15 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 4,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=15 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=16 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 5,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=16 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=17 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 6,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=17 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=18 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 7,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=18 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=19 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 8,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=19 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=20 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 9,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=20 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=21 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 10,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=21 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=22 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 11,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=22 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=23 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 12,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=23 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=24 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 13,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=24 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=25 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 14,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=25 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=26 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 15,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=26 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=27 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1",
+  "serial_after_wake": true
+ }
+]
