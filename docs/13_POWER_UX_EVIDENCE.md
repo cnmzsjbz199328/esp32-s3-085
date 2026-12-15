@@ -6,7 +6,9 @@
 
 - **S3**：PWR 改为非阻塞状态机，开机或唤醒的那次按压不会关机，必须先松开；亮屏时按住 2 s 才关机；USB 供电时松手后自动重新锁存并说明原因。首屏提前约 210 ms。USB 下的三种按法和熄屏时长按已由用户目视确认。**电池下的真实断电和开机手感未测。**
 - **C6**：接着电脑时不再进入浅睡（串口、刷机、Wi-Fi 保持可用）。唤醒时先亮屏再恢复 Wi-Fi。验收中发现并修复了一个更严重的问题 **C6-6：浅睡唤醒后背光亮、画面黑，直到断电重启**（用户看到的就是“死机”）。修复已刷入，读回值和用户目视都已确认。
-- 板上版本：S3 app `d532b86d…`（源 5e2d27a）；C6 app `01ebf12e…`（源 17063ed）。co-op 共享核心、协议、配置都没改（27 个复用文件一致，cfg v3/9ed99135）。
+- **C6 开发通道**（用户离开后自主完成）：查明并修复 **C6-7：浅睡后 USB 串口偶发只收不发、只能复位**（Mac 在睡眠中复位端口，HWCDC 那一包丢了 WR_DONE；固件现在自动补发，见 §1）。另记录一次新发现、原因未确定的 IDF 断言（`spi_flash_munmap`，发生在 OpenOCD 读内存期间），并去掉了它所在的逐帧 otadata 映射。
+- 板上版本：S3 app `d532b86d…`（源 5e2d27a）；C6 app `f80676ed…`（源 10c5316，2026-12-15 11:31 ACDT 写入，回读一致）。co-op 共享核心、协议、配置都没改（27 个复用文件一致，cfg v3/9ed99135）。
+- 用户离开期间，这台 Mac 反复进入维护睡眠（`pmset -g log`）。此前记为“串口停滞约 8 分钟后自行恢复”的现象，以及本轮一次 655 s 的 esptool 写入和一次 15.5 min 的停顿，起止时间都与 Mac 睡眠分秒吻合，**是主机睡眠，不是板子的问题**。
 
 ## 1. 逐板：症状、根因、硬件边界、修复、前后对比、证据等级
 
@@ -37,6 +39,7 @@ USB 下的用户目视（E2，2026-12-14 15:29:51–15:30:12 ACDT，`hands-on-r4
 | C6-4 | 偶发“要按三次” | 极短唤醒按压不产生边沿，下一次真按被吞 | 唤醒后 150 ms 内无边沿且无键按住即清除 | — | E0/E1；设备上未构造极短按压 |
 | C6-5 | 按 PWR 期望开机或唤醒 | PWR 只接 U2 ECJ23001，固件看不到 | 无固件改动；操作表写明 | 插着 USB 短按 PWR（<0.5 s）：无反应、无复位（2026-12-15 09:42–09:48 ACDT，1 次） | E2（只有这一种按法）；长按、电池下：未确定 |
 | **C6-6**（新） | 电脑睡一夜后或强制睡眠后按 PLUS：灯有反应、背光亮，**屏幕一直黑**；再息屏、唤醒也不恢复；用户以为死机按了 PWR，日志出现 `reset=1` | SDK 打开 `CONFIG_ESP_SLEEP_GPIO_RESET_WORKAROUND=y`（自编译 SDK 与 Arduino 自带配置都是），浅睡时把焊盘隔离成悬空。LCD 复位（GPIO4）、片选（GPIO5）等输出因此悬空，面板被复位或收到噪声，唤醒只发 SLPOUT，不重新初始化 | 每次浅睡前，对 LCD RST/CS/DC/SCLK/MOSI、背光、SD 片选、LED 数据共 8 个脚清除 `SLP_SEL`，保持正常驱动；PLUS/BOOT 唤醒脚不动（82c8915）。`:power-status` 增加 `sleep_isolated` 读回 | 首次睡眠前 `sleep_isolated=0xbf`（7 个输出会被隔离，含 RST/CS）→ 每次睡眠后 `0x00`。修复前，用户 3 次目视都是黑画面；修复后，2026-12-15 09:53 ACDT 强制睡眠 2 s 后用户看到“正常显示桌面” | E2：寄存器读回（c6-power-r3/r4、keep 试验 5 次、浸泡 8 次）+ 用户目视（修复后只有 1 次，且为定时唤醒）。面板是被复位还是收到乱码：**未确定**。旧固件是否同样有此问题：很可能（同一 SDK 与引脚），**未确定** |
+| **C6-7**（新，开发通道） | 接着电脑做强制浅睡后，串口偶发“能收命令、不再输出”，只能复位（修复前：端口开着的强制睡眠 35 次中 6 次，约每 6 次 1 次） | C6 没有 USJ 浅睡支持，IDF 浅睡时关掉 USB Serial/JTAG 的时钟和焊盘。Mac 看到设备不应答，有时在睡眠中复位端口、重新枚举。之后 HWCDC 已提交的那一包丢了 WR_DONE：`EP1_CONF.data_free=0`，IN 端点 1 却是空的（state 1）；主机一直轮询，设备一直 NAK；HWCDC 没收到总线复位中断，不会重新提交 | `ui::loop` 每 100 ms 检查一次：上述状态持续 300 ms 且有主机 SOF 时，写一次 WR_DONE（最多每秒一次），并在 `:power-status` 里计 `usj_kicks`。只是没人读的待发包处于 state 2，不受影响（d50b28f） | 修复前：端口开着的强制睡眠中，出现“端口消失→重新枚举”的 5 次全部失效（probe-r1 2 次、r3 1 次，另有浸泡 2 次），只能复位。修复后（f80676ed）：26 次强制睡眠中出现 2 次端口复位（trials16 第 8 次、trials10b 第 7 次），每次 `usj_kicks` 加 1，串口自行恢复，没有失效；其余 24 次计数不增加 | E2：OpenOCD 现场读寄存器 + 手动写 WR_DONE 不复位即恢复（r3 E1/E2）；新固件 26 次试验。修复前 6/6 失效 → 修复后 0/2，样本仍少 |
 
 C6-6 的发现过程（原始日志都保留）：
 - `hands-on-r4`：14 日 15:32 ACDT 做强制 60 s 睡眠，定时器唤醒后串口没有输出。15:34:50 用户按键后出现 `reset=1`；同日 15:29:24 也有一次 `reset=1`，用户说那次“可能按到了 PWR”。
@@ -46,9 +49,24 @@ C6-6 的发现过程（原始日志都保留）：
 
 USB 串口在浅睡前后的行为（开发与测试通道，**不是玩家路径**；有 USB 主机时产品策略不睡）：
 - 主机在睡眠期间一直开着端口时，唤醒后第一次请求收不到回复，重开端口即恢复（keep 试验 5/5，浸泡 8/10）。
-- 偶发：入睡瞬间端口断开，唤醒后重新枚举，但串口不收不发，只能复位恢复。修复后、端口全程打开的 16 次睡眠中出现 3 次（r8 1 次、浸泡第 3、7 轮）；keep 试验 5 次（含修复前配置 0x00 两次）为 0 次。样本不足以判断与修复有关，**原因未确定**。IDF 源码显示：C6 未定义 `SOC_USB_SERIAL_JTAG_SUPPORT_LIGHT_SLEEP`，每次浅睡都会关闭 USJ 焊盘，再在唤醒后恢复（`esp_hw_support/sleep_console.c`）。
-- 一次 power 测试结束后，串口停滞约 8 分钟后自行恢复（`c6-flush-r5/soak10/serial.log` 开头）。
-- esptool 刷机走 USJ 硬件复位，不受影响；本轮所有写入都成功。
+- 偶发：入睡瞬间端口断开，唤醒后重新枚举，但串口只收不发，只能复位恢复。这就是 **C6-7**，原因已查明（E2），d50b28f 起由固件自动恢复。查明过程见下。
+- 一次 power 测试结束后，串口停滞约 8 分钟后自行恢复（`c6-flush-r5/soak10/serial.log` 开头，23:56:27→00:04:44 UTC）。**原因已查明：Mac 维护睡眠**（`pmset -g log`：10:26:26 ACDT 入睡，10:34:45 暗唤醒）。
+- esptool 刷机走 USJ 硬件复位，不受影响；本轮所有写入都成功。f80676ed 那次写入用了 655 s（平常约 30 s），中途在 70% 停了约 10 min，同样是 Mac 睡眠（11:20:23–11:31:13 ACDT），esptool 自身校验通过，独立回读一致。
+
+C6-7 的查明过程（`c6-usb-loss-probe-r1/r2/r3`，`c6-mmap-assert-forensics`）：
+- 统计：修复前，端口开着的强制睡眠中，出现“入睡即断开→唤醒后重新枚举”的 **6 次全部失效**（浸泡第 3、7 轮，probe-r1 第 8、10 次，r3 第 4 次，hands-on-r8 1 次）；没有端口事件的 29 次全部正常（需重开端口）。keep=0x00 的 6 次（probe-r1）没有端口事件，样本太少，不能说明与 C6-6 修复有关或无关。
+- 主机内核日志（`log show`）：入睡瞬间 IN 端点和控制端点“pipe stalled”。失效的那几次，macOS 还复位了端口，在 C6 睡眠中两次 setAddress 失败，于是销毁设备；唤醒后约 0.15 s 重新枚举成功。之后每次关闭端口，都有 16 个 IN 请求从未完成就被中止。
+- OpenOCD 通过 C6 自带的 USB-JTAG 只读寄存器，不停 CPU、不复位：失效时固件仍在运行（tick 在走，网页 200），命令字节到达了 `rx_queue` 并被读走，回复进入发送环形缓冲后不断积压。`EP1_CONF=0`（发送 FIFO 不空闲），`IN_EP1_ST=1`（USB 侧缓冲为空），`INT_ENA` 仍开着 IN_EMPTY，`connected=1`。
+- r3 现场实验：E1 清掉 IN token 标志，端口关着时不再置位，端口开着 1 s 就重新置位，说明主机在轮询、设备在 NAK。E2 对 `EP1_CONF` 写一次 WR_DONE，主机立即收到积压的 15 字节；随后两次 `:power-status` 都正常回复，同一次开机（`reset=12`），没有复位。
+- 修复后（f80676ed，`c6-usjkick-r6`）：见 §1 C6-7 一行和 §3。
+
+新发现（原因未确定）：`c6-usb-loss-probe-r2` 第 1 次唤醒后约 5 s，C6 触发 IDF 断言 `spi_flash_munmap … invalid handle, or handle already unmapped`（开机 289 s；`esp_mmu_unmap: munmap target pointer isn't mapped yet`）。当时 OpenOCD 正在只读探测，所以 panic 停在了调试器里，没有自动重启。
+- 取证：随后接 GDB 时，OpenOCD 自动做了 JTAG CPU 复位（“Memory protection is enabled”），panic 寄存器丢失，但 RAM 保留。
+- 从 RAM 中得到：当前任务是 loopTask；扫栈还原出调用链 `loop()`（DeskOS.ino:660）→ `sys::otaConfirmIfPending()` → `esp_ota_get_state_partition` → `read_otadata` → `spi_flash_munmap`。
+- 矛盾之处：loopTask 栈上的映射句柄是 `list_num=1`、`vaddr=0x421d0000`，而 MMU 驱动的块链表里，此时正好有一块 `vaddr 0x421d0000`、物理 0x0–0x10000 的映射。按 IDF 源码，这种情况不应报“找不到”。
+- 时间上，崩溃落在 OpenOCD 探针运行期间（由 tick 推算；强制睡眠期间 FreeRTOS tick 不走，约 6 s 为推算值）。此前 15 次探针都没有出问题。
+- 是 OpenOCD 引起，还是固件或 IDF 的竞争：**未确定**。
+- 处理：找到 `otaConfirmIfPending()` 在健康点之后每一帧都映射、解除映射 otadata 页（每次都会停一次 cache）。10c5316 改为每次开机只读一次（状态只会因这次调用或新的 OTA 改变，而 OTA 会重启）。之后不再对运行中的 C6 做 OpenOCD 探针。
 - 睡前那行 `[POWER] light sleep` 常常缺少结尾换行（c6-power-r3 因此 18/19）。改为睡前 flush（17063ed）后，r4 19/19，浸泡 10/10 行完整。
 
 ## 2. 玩家操作表（数字均为本轮实测；“未测”的不推导）
@@ -64,13 +82,13 @@ USB 串口在浅睡前后的行为（开发与测试通道，**不是玩家路�
 | C6 关机 | 固件不能关机；拔 USB | — | — | 插着 USB 短按 PWR 无反应（1 次）；长按**未确定** |
 | C6 熄屏 / 唤醒 | 600 s 无操作熄屏；PLUS 或 BOOT 按一下 | 第一下只亮屏，不操作界面 | 约 0.13 s（面板 SLPOUT 120 ms；串口注入实测 130 ms） | — |
 | C6 浅睡（仅无电脑：电池、充电器、电脑睡着） | 熄屏后再 1800 s 自动入睡；PLUS 或 BOOT 按一下唤醒 | 先闪灯，画面在唤醒后 0.12 s 点亮（18 次读回），原界面保留 | Wi-Fi 唤醒后约 3.1 s 恢复（3 次） | 修复前的固件唤醒后可能“背光亮、画面黑”：拔插 USB 重启 |
-| C6 接电脑（USB 主机在） | — | 只熄屏，永不浅睡；串口、刷机、Wi-Fi 一直可用（真实空闲 30 min，2 次） | — | 电脑睡眠后 C6 会浅睡：电脑醒来后按 PLUS 唤醒；开发时串口无回应先重开端口，仍不行再复位 |
+| C6 接电脑（USB 主机在） | — | 只熄屏，永不浅睡；串口、刷机、Wi-Fi 一直可用（真实空闲 30 min，2 次） | — | 电脑睡眠后 C6 会浅睡：电脑醒来后按 PLUS 唤醒。开发时串口无回应，先重开端口（主机旧句柄停住，每次都需要）；端口在睡眠中被主机复位过的情况，f80676ed 起固件会自行补发，不再需要复位（实测 2 次） |
 
 ## 3. 影响的代码路径与测试
 
 **S3**（本仓库）：`firmware/StarRelayS3/src/hal/pwr_key_s3.h`（纯逻辑状态机）、`src/sys/power_s3.{h,cpp}`、`src/sys/platform_s3.h`（PowerView）、`src/ui/ui_s3.cpp`（关机画面与横幅，`:power-test`）、`src/hal/display_s3.cpp`（GC9107 复位与首帧后开背光）、`StarRelayS3.ino`（启动时间线、`:power-status`、`:pwr`）。工具：`tools/pwr_key_test.cpp`、`tools/host_tests.sh`、`tools/power_s3_device.py`、`tools/preflash_check.py`、`tools/serial_capture.py`（本轮改写：逐行 FIFO 命令、时间线、端口丢失自动重开、`reopen` 命令、跨端口变化的半行单独标注）。
 
-**C6**（`../esp32-c6`，分支 feat/miniapp-platform）：`Desk/DeskOS/src/ui/ui.cpp`（USB 主机判断、唤醒顺序、浅睡前保持输出、`sleep_isolated`、睡前 flush）、`src/ui/ui_power.h`、`DeskOS.ino`（`:power-test …|keep`、启动时间线）。测试：`Desk/test/power_usb_test.py`、`power_sleep_usb_trials.py`、`power_wifi_resume.py`。
+**C6**（`../esp32-c6`，分支 feat/miniapp-platform）：`Desk/DeskOS/src/ui/ui.cpp`（USB 主机判断、唤醒顺序、浅睡前保持输出、`sleep_isolated`、睡前 flush、`usjTxWatch` 与 `usj_kicks`）、`src/ui/ui_power.h`、`src/sys/ota.cpp`（`otaConfirmIfPending` 每次开机只读一次）、`DeskOS.ino`（`:power-test …|keep`、启动时间线）。测试：`Desk/test/power_usb_test.py`、`power_sleep_usb_trials.py`（新增 `--probe-tcl/--probe-url/--stop-on-silent`）、`power_wifi_resume.py`。OpenOCD 探针脚本只适用于 01ebf12e：`c6-usj-probe-01ebf12e.tcl`。
 
 | 运行 | 结果 | 说明 |
 |---|---|---|
@@ -91,18 +109,26 @@ USB 串口在浅睡前后的行为（开发与测试通道，**不是玩家路�
 | `c6-flush-r5/soak10` | 10/10 按时唤醒，每次 0x00、122 ms；**第 3、7 轮串口失效**，各复位 1 次 | 见 §1 USB 串口 |
 | `c6-flush-r5/wifi-resume` | 3.10 / 3.05 / 3.04 s | — |
 | 现场记录 `hands-on-first`…`r8` | r2：90 min 内用户未操作，C6 无输出（电脑睡眠）；r3：无按键操作，但记到 C6 真实空闲入睡被拦下；r4–r8：见 §1 | `c6-morning-probe/NOTE.md`：一夜状态无法确定；误向 C6 发送了 `:info`（C6 没有此命令） |
-| `final-status` | S3：fw 0.2.0、cfg v3/9ed99135、锁存 1；C6：`sleeps=5`、`sleep_isolated=0x00`、Wi-Fi 已连接 | 2026-12-15 10:41 ACDT |
+| `final-status` | S3：fw 0.2.0、cfg v3/9ed99135、锁存 1；C6：`sleeps=5`、`sleep_isolated=0x00`、Wi-Fi 已连接 | 2026-12-15 10:41 ACDT（01ebf12e；之后被 f80676ed 取代） |
+| `c6-usb-loss-probe-r1`（01ebf12e，0xff/0x00 交替 12 次，每次 OpenOCD + 网页探针） | 10/12 正常；**第 8、10 次失效**（都为 0xff，都在入睡时端口断开），各复位 1 次 | 失效时固件仍在运行，命令已收到，回复积压在发送缓冲 |
+| `c6-usb-loss-probe-r2`（0xff，`--stop-on-silent`） | 2 次正常后**中止**：第 1 次唤醒后的探针期间 C6 触发 `spi_flash_munmap` 断言，停在调试器里 | 取证在 `c6-mmap-assert-forensics/`；用 OpenOCD `reset run` 恢复（`reset=12`） |
+| `c6-usb-loss-probe-r3`（0xff，只做网页探针，`--stop-on-silent`） | 4 次正常，**第 4 次失效**并保留现场；`usj-experiment-e1/e2/e2b.log`：WR_DONE 一次写入后不复位即恢复 | C6-7 的直接证据 |
+| `c6-usjkick-r6`：构建、preflash、写入、回读 | 构建 exit 0、Chip ID 13、无新警告；preflash all_ok（备份 4917a1c9…）；写入 655 s（Mac 睡眠）、校验通过；回读 f80676ed 一致 | — |
+| `c6-usjkick-r6/host-tests.txt` | exit 0；27 个复用文件一致，C6 主机测试全过，coop_peer selftest 0 失败 | E1 |
+| `c6-usjkick-r6/trials16`（f80676ed） | **16/16 正常**；第 8 次端口复位 → `usj_kicks=1`，串口自行恢复 | — |
+| `c6-usjkick-r6/power-r6`（`power_usb_test.py`） | **19/19**；首屏 +362 ms、启动器 +593 ms；唤醒 122 ms 亮屏；`sleep_isolated` 0xbf→0x00；smoke 11/11 | 回归 |
+| `c6-usjkick-r6/trials10b` | **10/10 正常**；第 7 次端口复位 → `usj_kicks=1`。第 1 次前有一段 15.5 min 空白，与 Mac 睡眠（12:03:06–12:18:37 ACDT）吻合 | — |
 
 ## 4. 提交、哈希、烧录与回滚
 
 | | S3 | C6 |
 |---|---|---|
-| 源提交（本地，未推送） | 36dd8a4 docs、f01e7f8 状态机、5e2d27a 启动；本文与工具另行提交 | 9319345、33b2bd1、82c8915、ffc6481、17063ed、73e6f4f（试验脚本）、83f11af（测试）、6b741f9（Wi-Fi 测量）、81b81b0（06/24 文档） |
-| **板上 app**（SHA-256） | `d532b86d0f1631673bfc80820681715cd0934c72cda29cc4ee21f81c6a47baed`，1111056 B，源 5e2d27a。2026-12-13 写入 app0（0x10000），esptool 校验通过；此后未再写入；final-status 的启动时间线格式只存在于该版本 | `01ebf12efd08e4ca5240b1278905b48c6f33b85255e97e8428b6fa98704dfaa9`，1954160 B，源 17063ed。2026-12-15 写入 app0，esptool 校验通过，**独立回读一致** |
-| 本轮镜像链 | 1f1b9934…（轮前）→ 70be59b1…（power-r1，已写入）→ d532b86d… | 35cfc2a2…（轮前）→ c5dc586c…（33b2bd1，含 416b05c 离线提示补丁）→ e98875e4…（82c8915）→ dcb8e9df…（ffc6481）→ 01ebf12e…。power-r1 `cd17bc0d…` **从未写入** |
+| 源提交（本地，未推送） | 36dd8a4 docs、f01e7f8 状态机、5e2d27a 启动；本文与工具另行提交 | 9319345、33b2bd1、82c8915、ffc6481、17063ed、73e6f4f（试验脚本）、83f11af（测试）、6b741f9（Wi-Fi 测量）、81b81b0（06/24 文档）；用户离开后：d50b28f（C6-7 自动补发）、10c5316（otadata 只读一次）、66bd5ba（试验脚本探针） |
+| **板上 app**（SHA-256） | `d532b86d0f1631673bfc80820681715cd0934c72cda29cc4ee21f81c6a47baed`，1111056 B，源 5e2d27a。2026-12-13 写入 app0（0x10000），esptool 校验通过；此后未再写入；final-status 的启动时间线格式只存在于该版本 | `f80676ed3602609b02e4ad4e70c65f53aec1252d2a0c4633f09833c348ac3e52`，1954496 B，源 10c5316（含 d50b28f）。2026-12-15 11:31 ACDT 写入 app0，esptool 校验通过，**独立回读一致**（`c6-usjkick-r6/image-hashes.txt`） |
+| 本轮镜像链 | 1f1b9934…（轮前）→ 70be59b1…（power-r1，已写入）→ d532b86d… | 35cfc2a2…（轮前）→ c5dc586c…（33b2bd1，含 416b05c 离线提示补丁）→ e98875e4…（82c8915）→ dcb8e9df…（ffc6481）→ 01ebf12e…（17063ed）→ f80676ed…（10c5316）。power-r1 `cd17bc0d…` **从未写入** |
 | 写入前检查 | chip-id 9；整片备份；分区表一致；启动槽 app0；app0 内为预期旧镜像 | chip-id 13；同左，每次写入前都做（`*/preflash-result.txt` 中 all_ok true） |
 | 配置 / 共享核心 | cfg v3/9ed99135，协议 1.0；`sync_core.sh --check`：27 个复用文件一致（C6 快照 416b05c） | 同左（本轮 C6 提交没有改复用文件） |
-| 整片备份（git 忽略） | `build/backup/power_ux_20261213_s3`（sha cd77b765…，含 1f1b9934）、`…_s3_before_r2`（932aa444…，含 70be59b1） | `…_c6_run2`（a9791da4…，含 35cfc2a2）、`power_ux_20261215_c6_pins`（13f73555…，含 c5dc586c）、`…_c6_keep`（f190c264…）、`…_c6_flush`（c9d8d1d8…，含 dcb8e9df）；`power_ux_20261213_c6` 为失败的空目录 |
+| 整片备份（git 忽略） | `build/backup/power_ux_20261213_s3`（sha cd77b765…，含 1f1b9934）、`…_s3_before_r2`（932aa444…，含 70be59b1） | `…_c6_run2`（a9791da4…，含 35cfc2a2）、`power_ux_20261215_c6_pins`（13f73555…，含 c5dc586c）、`…_c6_keep`（f190c264…）、`…_c6_flush`（c9d8d1d8…，含 dcb8e9df）、`…_c6_usjkick`（4917a1c9…，含 01ebf12e；另有新镜像回读 `app0_readback.bin`）；`power_ux_20261213_c6` 为失败的空目录 |
 
 回滚：只写 app0，保留 NVS、文件系统（设置、配对、Wi-Fi、已装应用、手机令牌）。从对应备份的 `flash_8MB.bin` 截取 0x10000 起、长度为镜像大小的一段（或直接使用当时的构建产物），先核对 SHA-256，再 `esptool --chip esp32s3|esp32c6 write-flash 0x10000 <app.bin>`。写入前照常 chip-id、image-info、分区与启动槽检查。不要整片擦除。
 
@@ -114,7 +140,9 @@ USB 串口在浅睡前后的行为（开发与测试通道，**不是玩家路�
 3. C6-6 修复的更多目视：真实自然浅睡后分别用 PLUS 和 BOOT 唤醒，画面应正常（目前只有一次定时唤醒的目视）。
 4. C6 PWR（ECJ23001）：插着 USB 时长按的行为；有电池时的行为。数据手册未找到。
 5. C6-4 极短唤醒按压；C6-6 中面板是被复位还是收到乱码；12-09 旧固件和 R-COOP-HANG 是否同源。
-6. USB 串口在浅睡后偶发失效的原因（开发通道）。
+6. ~~USB 串口在浅睡后偶发失效的原因~~：已查明（C6-7，E2）。修复后的自动补发只遇到过 2 次端口复位，仍需更多样本；用户审核是否接受固件直接写 USJ 寄存器（d50b28f）。
+7. IDF 断言 `spi_flash_munmap`（`c6-mmap-assert-forensics`）的原因未确定：OpenOCD 只读探测是否会扰动运行中的 C6，还是固件或 IDF 的竞争。10c5316 只去掉了逐帧映射，不能证明已修复；请用户决定是否保留这个改动。
+8. 本轮自主测试期间，Mac 多次维护睡眠。以后无人值守的长测试应使用 `caffeinate -i -s`。
 
 固件无法解决：
 - C6 不能软件断电；S3 插着 USB 时不能断电；两板开机时按住 BOOT 都会进入下载模式（黑屏，需重新上电）；C6 固件看不到 PWR。
