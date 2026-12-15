@@ -160,6 +160,19 @@ def main():
         check("KEY wakes, home not changed", st.get("off") == "0" and st.get("screen") == "home"
               and not any("click" in x for x in d.lines[n:]), raw)
 
+        # H. A USB host keeps the screen on: the idle clock does not run; a manual screen-off still holds.
+        d.pump(2.0)
+        st, raw = power()
+        check("USB host holds the idle clock (screen stays on)", st.get("usb_keep_lit") == "1"
+              and st.get("off") == "0" and int(st.get("idle_ms", "99999")) < 500, raw)
+        cmd(":power-test", 0.5)
+        d.pump(3.0)
+        st, raw = power()
+        check("screen-off on request holds with a USB host", st.get("off") == "1", raw)
+        d.send("a", 0.6)
+        st, raw = power()
+        check("KEY wakes it again", st.get("off") == "0", raw)
+
         # G. Back to the real key.
         cmd(":pwr real", 0.3)
         st, raw = power()
