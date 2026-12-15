@@ -1,0 +1,50 @@
+2026-12-15T00:22:59.738252+00:00
+Open On-Chip Debugger v0.12.0-esp32-20260424 (2026-04-24-15:13)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : esp_usb_jtag: VID set to 0x303a and PID to 0x1001
+Info : esp_usb_jtag: capabilities descriptor set to 0x2000
+Info : esp_usb_jtag: serial (B0:A6:04:8A:CE:DC)
+Info : esp_usb_jtag: Device found. Base speed 24000KHz, div range 1 to 255
+Info : clock speed 24000 kHz
+Info : JTAG tap: esp32c6.tap0 tap/device found: 0x0000dc25 (mfg: 0x612 (Espressif Systems), part: 0x000d, ver: 0x0)
+Info : [esp32c6] datacount=2 progbufsize=16
+Info : [esp32c6] Examined RISC-V core
+Info : [esp32c6]  XLEN=32, misa=0x40903105
+Info : [esp32c6] Chip revision v0.2
+Info : [esp32c6] Examination succeed
+Info : [esp32c6] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+== usj regs 0x6000f000..0x6000f068 (EP1 EP1_CONF INT_RAW INT_ST INT_ENA INT_CLR CONF0 TEST JFIFO FRAM IN_EP0..3 OUT_EP0..2 MISC MEM CHIP_RST ...)
+0x6000f000: 0000000a 00000002 0000b189 00000000 00000204 00000000 00004200 00000040 
+0x6000f020: 000000a4 000000a0 00000001 00000001 00000001 00000015 00001028 000e1c40 
+0x6000f040: 00001444 00000000 00000002 00000000 0001c200 00080000 00000000 00000000 
+0x6000f060: 00000000 00000010 00000001 
+== intmtx usj source 48 -> cpu int
+0x600100c0: 0000000b 
+== plic enable, emip, thresh, pri11
+0x20001000: 0b003f26 
+0x2000100c: 00000000 
+0x20001090: 00000001 
+0x2000103c: 00000001 
+== hwcdc connected (byte), then tx_lock intr_handle tx_stash_len rx_queue tx_ring_buf
+0x4082a5e0: 01 
+0x4082a5e4: 4087e60c 4087e7e4 00000000 4087e678 4087d57c 
+== sof monitor conn_status (byte)
+0x4082a82c: 01 
+== xTickCount twice, 200 ms apart
+0x4082a740: 000c3cb4 
+0x4082a740: 000c3d7c 
+== rx_queue Queue_t (uxMessagesWaiting at +56)
+0x4087e678: 4087e6d4 4087e6f1 4087e7d4 4087e6f0 00000000 4087e690 ffffffff 4087e690 
+0x4087e698: 4087e690 00000000 4087e6a4 ffffffff 4087e6a4 4087e6a4 00000000 00000100 
+0x4087e6b8: 00000001 0000ffff 
+== tx_ring_buf
+0x4087d57c: 00001000 00001000 00000002 40809bd0 4080a248 40809b06 4080a762 4080a746 
+0x4087d59c: 4087e0a7 4087e0a7 4087e0a7 4087e0a7 4087d5fc 4087e5fc 00000000 00000000 
+== s_sleep_keep
+0x40818544: 000000ff 
+shutdown command invoked
+[openocd exit 0]
+[http 200] {"product":"C6 Desk","fw":"0.1.0","api":2,"ap":false,"online":true,"paired_phones":2,"authorized":false}

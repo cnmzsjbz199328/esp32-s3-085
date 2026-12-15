@@ -1,0 +1,45 @@
+# loopTask stack words that look like code addresses (heuristic scan, ELF 01ebf12e).
+# pxCurrentTCBs=0x4087d410 (loopTask) at the halt; g_panic_abort=1; message on this stack at 0x408388e4.
+0x4083877c 0x421676ae: disable_all_wdts at esp-idf/components/esp_system/panic.c:257
+0x4083878c  (inlined by) esp_panic_handler at esp-idf/components/esp_system/panic.c:377
+0x4083879c 0x4080b004: panic_abort at esp-idf/components/esp_system/panic.c:477
+0x408387bc 0x4207d4b8: panic_handler at esp-idf/components/esp_system/port/panic_handler.c:266
+0x408387c0 0x421673c2: panic_print_str at esp-idf/components/esp_system/panic.c:144 (discriminator 3)
+0x408387c4 0x4207d4ca: frame_to_panic_info at esp-idf/components/esp_system/port/panic_handler.c:120
+0x408387dc  (inlined by) panic_handler at esp-idf/components/esp_system/port/panic_handler.c:263
+0x408387e0 0x4080b004: panic_abort at esp-idf/components/esp_system/panic.c:477
+0x408387e4 0x40800182: _panic_handler at esp-idf/components/riscv/vectors.S:329
+0x408387ec 0x4080b004: panic_abort at esp-idf/components/esp_system/panic.c:477
+0x40838800 0x4080afc8: esp_system_abort at esp-idf/components/esp_system/port/esp_system_chip.c:87
+0x40838804 0x40818d02: ?? ??:0
+0x4083880c 0x4080b004: panic_abort at esp-idf/components/esp_system/panic.c:477
+0x4083882c 0x4080afc8: esp_system_abort at esp-idf/components/esp_system/port/esp_system_chip.c:87
+0x4083888c 0x40818d02: ?? ??:0
+0x4083889c 0x4081bf1b: __global_pointer$ at ??:?
+0x408388b4 0x4081176e: __assert_func at esp-idf/components/newlib/src/assert.c:81
+0x408388bc 0x4081bf1a: __global_pointer$ at ??:?
+0x408388c4 0x4081befe: __global_pointer$ at ??:?
+0x408388cc 0x4081bf0e: __global_pointer$ at ??:?
+0x408388d4 0x4081bf12: __global_pointer$ at ??:?
+0x4083895c 0x4081bf16: __global_pointer$ at ??:?
+0x4083896c 0x4081bf1a: __global_pointer$ at ??:?
+0x40838988 0x4080b3b0: prvCopyDataToQueue at esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:2469
+0x4083898c 0x4080ba06: xQueueGenericSend at esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:964
+0x408389a8 0x4081affe: __global_pointer$ at ??:?
+0x408389cc 0x420dc71a: esp_mmu_unmap at esp-idf/components/esp_mm/esp_mmu_map.c:692 (discriminator 1)
+0x408389dc 0x4081affe: __global_pointer$ at ??:?
+0x408389ec 0x4207c1d2: spi_flash_munmap at esp-idf/components/spi_flash/flash_mmap.c:266
+0x40838a0c 0x42079aba: read_otadata at esp-idf/components/app_update/esp_ota_ops.c:93
+0x40838a6c 0x4207a8b6: esp_partition_find_first at esp-idf/components/esp_partition/partition.c:362
+0x40838a7c 0x4207a37c: esp_ota_get_state_partition at esp-idf/components/app_update/esp_ota_ops.c:1019
+0x40838a8c  (inlined by) esp_ota_get_state_partition at esp-idf/components/app_update/esp_ota_ops.c:1007
+0x40838ab0 0x4203983e: sys::otaConfirmIfPending() at /Users/tangjiang/My project/esp32-c6/Desk/DeskOS/src/sys/ota.cpp:131 (discriminator 1)
+0x40838ab4 0x42074110: millis at cores/esp32/esp32-hal-misc.c:209
+0x40838abc 0x420026d4: loop() at /Users/tangjiang/My project/esp32-c6/Desk/DeskOS/DeskOS.ino:660
+0x40838ac0 0x4080c804: vPortClearInterruptMaskFromISR at esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:515
+0x40838ac4 0x4080356e: esp_crosscore_int_send at esp-idf/components/esp_system/crosscore_int.c:118
+0x40838acc 0x40818d02: ?? ??:0
+0x40838b18 0x4080c8d2: crosscore_int_ll_get_state at esp-idf/components/hal/esp32c6/include/hal/crosscore_int_ll.h:46
+0x40838b30  (inlined by) vPortYield at esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+0x40838b4c  (inlined by) vPortYield at esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:633
+0x40838b7c 0x4080c8b4: vPortYield at esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:640

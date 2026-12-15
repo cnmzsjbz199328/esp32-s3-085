@@ -1,0 +1,21 @@
+[PASS] boot timeline printed [BOOT] reset=11 rtc_since_power_valid=0 setup=75194392 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+[PASS] first LED <= 200 ms after setup 3
+[PASS] Wi-Fi reconnects 
+[PASS] timer idle (a running timer would also block sleep) timer state=idle
+[PASS] awake, USB host seen [POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 [BOOT] reset=11 rtc_since_power_valid=0 setup=75194392 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms [TIME] SNTP sync 1797298279
+[PASS] sleep held off for the USB host 
+[PASS] no light sleep in 15 s 
+[PASS] screen-off stage, serial answers [POWER] status stage=2 off=1 backlight=0 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 [BOOT] reset=11 rtc_since_power_valid=0 setup=75194392 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+[PASS] esptool connects while idle at screen-off exit 0
+[PASS] fresh boot after esptool (no sleep since) [POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+[PASS] before any sleep: LCD RST/CS pads set to float in sleep 0xbf
+[PASS] forced light sleep entered [POWER] light sleep; BOOT/PLUS to wake
+[PASS] esptool cannot connect during light sleep (old failure mechanism) exit 2
+[PASS] timer wake recorded after the sleep [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+[PASS] screen lit within 200 ms of the wake 122
+[PASS] LCD, SD, backlight and LED outputs were kept driven through the sleep 0x00
+[PASS] Wi-Fi back after the sleep [NET] state connected ip 192.168.0.110 ssid 'Laban' ap off err ''
+[PASS] smoke all pass [SMOKE] END passed=11 expected=11
+[PASS] final: awake, no forced test pending [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+RESULT 19/19 timings={'boot_after_setup_ms': {'led': 3, 'screen': 362, 'launcher': 593}, 'timer_state': 'idle', 'sleep_isolated_before_first_sleep': '0xbf', 'esptool_during_sleep_exit': 2, 'timer_wake_screen_lit_ms': 122, 'sleep_isolated_after_sleep': '0x00', 'resumed_line': 'not captured (no host port open at the wake)'}
+exit=0

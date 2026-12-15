@@ -1,0 +1,7 @@
+>>> :power-status
+[POWER] status stage=0 off=0 backlight=80 sleeps=11 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1
+[BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+
+>>> :net
+[NET] state connected ip 192.168.0.110 ssid 'Laban' ap off err ''
+

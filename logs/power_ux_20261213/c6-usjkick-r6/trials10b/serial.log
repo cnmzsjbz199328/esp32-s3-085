@@ -1,0 +1,213 @@
+2026-12-15T01:32:34.346833+00:00 [host] port opened
+2026-12-15T01:32:35.358419+00:00 [host] trial 0: keep 0xff
+2026-12-15T01:32:35.358610+00:00 [host] :power-status
+2026-12-15T01:32:35.370054+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:32:35.370157+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:32:36.245996+00:00 [c6] [MEM] periodic free=163744 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:32:37.874066+00:00 [host] :power-test keep 0xff
+2026-12-15T01:32:37.885858+00:00 [c6] [POWER] sleep keep mask=0xff for the next light sleeps (diagnostic; 0xff again at boot)
+2026-12-15T01:32:38.375288+00:00 [host] :power-test sleep 2
+2026-12-15T01:32:38.390609+00:00 [c6] [POWER] accelerated test sleep (2s timer wake; forced even with a USB host)
+2026-12-15T01:32:38.390697+00:00 [c6] [POWER] stage=3
+2026-12-15T01:32:38.507927+00:00 [c6] [UI] screen off: backlight 0%
+2026-12-15T01:32:48.392643+00:00 [c6] [POWER] stage=4
+2026-12-15T01:32:48.418639+00:00 [c6] [POWER] light sleep; BOOT/PLUS to wake
+2026-12-15T01:32:58.418799+00:00 [host] :power-status
+2026-12-15T01:33:00.919665+00:00 [host] no status after the wake; reopen and ask again
+2026-12-15T01:33:00.923101+00:00 [host] port opened
+2026-12-15T01:33:01.927673+00:00 [host] :power-status
+2026-12-15T01:33:01.940851+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=2 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:33:01.940985+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:33:04.432178+00:00 [host] trial 0 result: {"trial": 0, "mask": "0xff", "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "port_events": [], "resumed_live": false, "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=2 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "serial_after_wake": true}
+2026-12-15T01:33:06.435780+00:00 [host] trial 1: keep 0xff
+2026-12-15T01:33:06.435947+00:00 [host] :power-status
+2026-12-15T01:33:06.451199+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=2 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:33:06.451297+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:48:36.923345+00:00 [c6] [MEM] periodic free=163700 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.923391+00:00 [c6] [MEM] periodic free=163796 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.923398+00:00 [c6] [MEM] periodic free=163828 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.923405+00:00 [c6] [MEM] periodic free=163828 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.923411+00:00 [c6] [MEM] periodic free=163828 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.923416+00:00 [c6] [MEM] periodic free=163828 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.923421+00:00 [c6] [MEM] periodic free=163828 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.923426+00:00 [c6] [MEM] periodic free=163828 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.923431+00:00 [c6] [MEM] periodic free=163828 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.923435+00:00 [c6] [MEM] periodic free=163828 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.923439+00:00 [c6] [POWER] stage=1
+2026-12-15T01:48:36.923453+00:00 [c6] [POWER] stage=2
+2026-12-15T01:48:36.923458+00:00 [c6] [UI] screen off: backlight 0%
+2026-12-15T01:48:36.923462+00:00 [c6] [MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.938704+00:00 [c6] [MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.938803+00:00 [c6] [MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.938811+00:00 [c6] [MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.938817+00:00 [c6] [MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.938822+00:00 [c6] [MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:48:36.975485+00:00 [host] :power-test keep 0xff
+2026-12-15T01:48:36.990578+00:00 [c6] [POWER] sleep keep mask=0xff for the next light sleeps (diagnostic; 0xff again at boot)
+2026-12-15T01:48:37.480878+00:00 [host] :power-test sleep 2
+2026-12-15T01:48:37.491927+00:00 [c6] [POWER] accelerated test sleep (2s timer wake; forced even with a USB host)
+2026-12-15T01:48:37.492026+00:00 [c6] [POWER] stage=3
+2026-12-15T01:48:47.496817+00:00 [c6] [POWER] stage=4
+2026-12-15T01:48:47.520355+00:00 [c6] [POWER] light sleep; BOOT/PLUS to wake
+2026-12-15T01:48:57.490824+00:00 [host] :power-status
+2026-12-15T01:48:59.996854+00:00 [host] no status after the wake; reopen and ask again
+2026-12-15T01:48:59.998930+00:00 [host] port opened
+2026-12-15T01:49:01.013737+00:00 [host] :power-status
+2026-12-15T01:49:01.026930+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=3 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:49:01.026979+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:49:03.513777+00:00 [host] trial 1 result: {"trial": 1, "mask": "0xff", "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=2 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "port_events": [], "resumed_live": false, "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=3 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "serial_after_wake": true}
+2026-12-15T01:49:05.525189+00:00 [host] trial 2: keep 0xff
+2026-12-15T01:49:05.525258+00:00 [host] :power-status
+2026-12-15T01:49:05.540369+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=3 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:49:05.540412+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:49:08.028537+00:00 [host] :power-test keep 0xff
+2026-12-15T01:49:08.043685+00:00 [c6] [POWER] sleep keep mask=0xff for the next light sleeps (diagnostic; 0xff again at boot)
+2026-12-15T01:49:08.534050+00:00 [host] :power-test sleep 2
+2026-12-15T01:49:08.546148+00:00 [c6] [POWER] accelerated test sleep (2s timer wake; forced even with a USB host)
+2026-12-15T01:49:08.546210+00:00 [c6] [POWER] stage=3
+2026-12-15T01:49:08.667993+00:00 [c6] [UI] screen off: backlight 0%
+2026-12-15T01:49:18.539441+00:00 [c6] [POWER] stage=4
+2026-12-15T01:49:18.583865+00:00 [c6] [POWER] light sleep; BOOT/PLUS to wake
+2026-12-15T01:49:28.592022+00:00 [host] :power-status
+2026-12-15T01:49:31.098549+00:00 [host] no status after the wake; reopen and ask again
+2026-12-15T01:49:31.100635+00:00 [host] port opened
+2026-12-15T01:49:32.101939+00:00 [host] :power-status
+2026-12-15T01:49:32.112221+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=4 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:49:32.112275+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:49:34.613138+00:00 [host] trial 2 result: {"trial": 2, "mask": "0xff", "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=3 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "port_events": [], "resumed_live": false, "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=4 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "serial_after_wake": true}
+2026-12-15T01:49:36.220574+00:00 [c6] [MEM] periodic free=163708 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:49:36.623534+00:00 [host] trial 3: keep 0xff
+2026-12-15T01:49:36.623585+00:00 [host] :power-status
+2026-12-15T01:49:36.635895+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=4 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:49:36.635944+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:49:39.133204+00:00 [host] :power-test keep 0xff
+2026-12-15T01:49:39.148345+00:00 [c6] [POWER] sleep keep mask=0xff for the next light sleeps (diagnostic; 0xff again at boot)
+2026-12-15T01:49:39.636107+00:00 [host] :power-test sleep 2
+2026-12-15T01:49:39.646752+00:00 [c6] [POWER] accelerated test sleep (2s timer wake; forced even with a USB host)
+2026-12-15T01:49:39.646794+00:00 [c6] [POWER] stage=3
+2026-12-15T01:49:39.767409+00:00 [c6] [UI] screen off: backlight 0%
+2026-12-15T01:49:49.641493+00:00 [c6] [POWER] stage=4
+2026-12-15T01:49:49.675802+00:00 [c6] [POWER] light sleep; BOOT/PLUS to wake
+2026-12-15T01:49:59.734259+00:00 [host] :power-status
+2026-12-15T01:50:02.237174+00:00 [host] no status after the wake; reopen and ask again
+2026-12-15T01:50:02.239375+00:00 [host] port opened
+2026-12-15T01:50:03.243001+00:00 [host] :power-status
+2026-12-15T01:50:03.253936+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=5 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:50:03.253968+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:50:05.757923+00:00 [host] trial 3 result: {"trial": 3, "mask": "0xff", "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=4 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "port_events": [], "resumed_live": false, "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=5 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "serial_after_wake": true}
+2026-12-15T01:50:07.764940+00:00 [host] trial 4: keep 0xff
+2026-12-15T01:50:07.764999+00:00 [host] :power-status
+2026-12-15T01:50:07.780115+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=5 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:50:07.780170+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:50:10.266158+00:00 [host] :power-test keep 0xff
+2026-12-15T01:50:10.281352+00:00 [c6] [POWER] sleep keep mask=0xff for the next light sleeps (diagnostic; 0xff again at boot)
+2026-12-15T01:50:10.780363+00:00 [host] :power-test sleep 2
+2026-12-15T01:50:10.795544+00:00 [c6] [POWER] accelerated test sleep (2s timer wake; forced even with a USB host)
+2026-12-15T01:50:10.795616+00:00 [c6] [POWER] stage=3
+2026-12-15T01:50:10.910476+00:00 [c6] [UI] screen off: backlight 0%
+2026-12-15T01:50:20.787330+00:00 [c6] [POWER] stage=4
+2026-12-15T01:50:30.836007+00:00 [host] :power-status
+2026-12-15T01:50:33.348855+00:00 [host] no status after the wake; reopen and ask again
+2026-12-15T01:50:33.350863+00:00 [host] port opened
+2026-12-15T01:50:34.361922+00:00 [host] :power-status
+2026-12-15T01:50:34.377092+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=6 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:50:34.377143+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:50:36.208018+00:00 [c6] [MEM] periodic free=163664 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:50:36.875171+00:00 [host] trial 4 result: {"trial": 4, "mask": "0xff", "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=5 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "port_events": [], "resumed_live": false, "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=6 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "serial_after_wake": true}
+2026-12-15T01:50:38.884163+00:00 [host] trial 5: keep 0xff
+2026-12-15T01:50:38.884219+00:00 [host] :power-status
+2026-12-15T01:50:38.898191+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=6 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:50:38.898238+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:50:41.396241+00:00 [host] :power-test keep 0xff
+2026-12-15T01:50:41.411375+00:00 [c6] [POWER] sleep keep mask=0xff for the next light sleeps (diagnostic; 0xff again at boot)
+2026-12-15T01:50:41.897562+00:00 [host] :power-test sleep 2
+2026-12-15T01:50:41.909353+00:00 [c6] [POWER] accelerated test sleep (2s timer wake; forced even with a USB host)
+2026-12-15T01:50:41.909406+00:00 [c6] [POWER] stage=3
+2026-12-15T01:50:42.030821+00:00 [c6] [UI] screen off: backlight 0%
+2026-12-15T01:50:51.908247+00:00 [c6] [POWER] stage=4
+2026-12-15T01:50:51.945741+00:00 [c6] [POWER] light sleep; BOOT/PLUS to wake
+2026-12-15T01:51:02.051147+00:00 [host] :power-status
+2026-12-15T01:51:04.563805+00:00 [host] no status after the wake; reopen and ask again
+2026-12-15T01:51:04.565889+00:00 [host] port opened
+2026-12-15T01:51:05.569659+00:00 [host] :power-status
+2026-12-15T01:51:05.584832+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=7 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:51:05.584887+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:51:08.071319+00:00 [host] trial 5 result: {"trial": 5, "mask": "0xff", "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=6 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "port_events": [], "resumed_live": false, "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=7 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "serial_after_wake": true}
+2026-12-15T01:51:10.084005+00:00 [host] trial 6: keep 0xff
+2026-12-15T01:51:10.084065+00:00 [host] :power-status
+2026-12-15T01:51:10.097902+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=7 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:51:10.097988+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:51:12.594830+00:00 [host] :power-test keep 0xff
+2026-12-15T01:51:12.610043+00:00 [c6] [POWER] sleep keep mask=0xff for the next light sleeps (diagnostic; 0xff again at boot)
+2026-12-15T01:51:13.106649+00:00 [host] :power-test sleep 2
+2026-12-15T01:51:13.120994+00:00 [c6] [POWER] accelerated test sleep (2s timer wake; forced even with a USB host)
+2026-12-15T01:51:13.121053+00:00 [c6] [POWER] stage=3
+2026-12-15T01:51:13.232271+00:00 [c6] [UI] screen off: backlight 0%
+2026-12-15T01:51:23.119849+00:00 [c6] [POWER] stage=4
+2026-12-15T01:51:23.156567+00:00 [c6] [POWER] light sleep; BOOT/PLUS to wake
+2026-12-15T01:51:33.108616+00:00 [host] :power-status
+2026-12-15T01:51:35.616182+00:00 [host] no status after the wake; reopen and ask again
+2026-12-15T01:51:35.618344+00:00 [host] port opened
+2026-12-15T01:51:36.191853+00:00 [c6] [MEM] periodic free=163672 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:51:36.622875+00:00 [host] :power-status
+2026-12-15T01:51:36.638078+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=8 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:51:36.638142+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:51:39.134744+00:00 [host] trial 6 result: {"trial": 6, "mask": "0xff", "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=7 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "port_events": [], "resumed_live": false, "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=8 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "serial_after_wake": true}
+2026-12-15T01:51:41.142486+00:00 [host] trial 7: keep 0xff
+2026-12-15T01:51:41.142571+00:00 [host] :power-status
+2026-12-15T01:51:41.152845+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=8 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+2026-12-15T01:51:41.152899+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:51:43.649336+00:00 [host] :power-test keep 0xff
+2026-12-15T01:51:43.664494+00:00 [c6] [POWER] sleep keep mask=0xff for the next light sleeps (diagnostic; 0xff again at boot)
+2026-12-15T01:51:44.152414+00:00 [host] :power-test sleep 2
+2026-12-15T01:51:44.165555+00:00 [c6] [POWER] accelerated test sleep (2s timer wake; forced even with a USB host)
+2026-12-15T01:51:44.165636+00:00 [c6] [POWER] stage=3
+2026-12-15T01:51:44.290664+00:00 [c6] [UI] screen off: backlight 0%
+2026-12-15T01:51:54.162278+00:00 [c6] [POWER] stage=4
+2026-12-15T01:51:54.197235+00:00 [c6] [POWER] light sleep; BOOT/PLUS to wake
+2026-12-15T01:51:54.257494+00:00 [host] port lost: SerialException('read failed: [Errno 6] Device not configured')
+2026-12-15T01:51:56.706478+00:00 [host] port opened
+2026-12-15T01:51:58.780299+00:00 [c6] [NET] connected, ip 192.168.0.110 rssi -52
+2026-12-15T01:52:04.185459+00:00 [host] :power-status
+2026-12-15T01:52:04.197325+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=9 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1
+2026-12-15T01:52:04.197394+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:52:06.696235+00:00 [host] trial 7 result: {"trial": 7, "mask": "0xff", "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=8 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0", "port_events": [["lost", 10.11], ["reopened", 12.55]], "resumed_live": false, "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=9 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1", "serial_after_wake": true}
+2026-12-15T01:52:08.701922+00:00 [host] trial 8: keep 0xff
+2026-12-15T01:52:08.702022+00:00 [host] :power-status
+2026-12-15T01:52:08.717215+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=9 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1
+2026-12-15T01:52:08.717291+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:52:11.210647+00:00 [host] :power-test keep 0xff
+2026-12-15T01:52:11.225827+00:00 [c6] [POWER] sleep keep mask=0xff for the next light sleeps (diagnostic; 0xff again at boot)
+2026-12-15T01:52:11.725572+00:00 [host] :power-test sleep 2
+2026-12-15T01:52:11.737934+00:00 [c6] [POWER] accelerated test sleep (2s timer wake; forced even with a USB host)
+2026-12-15T01:52:11.737994+00:00 [c6] [POWER] stage=3
+2026-12-15T01:52:11.862224+00:00 [c6] [UI] screen off: backlight 0%
+2026-12-15T01:52:21.739636+00:00 [c6] [POWER] stage=4
+2026-12-15T01:52:21.782233+00:00 [c6] [POWER] light sleep; BOOT/PLUS to wake
+2026-12-15T01:52:31.812741+00:00 [host] :power-status
+2026-12-15T01:52:34.319415+00:00 [host] no status after the wake; reopen and ask again
+2026-12-15T01:52:34.322549+00:00 [host] port opened
+2026-12-15T01:52:35.332109+00:00 [host] :power-status
+2026-12-15T01:52:35.347296+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=10 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1
+2026-12-15T01:52:35.347343+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:52:36.180735+00:00 [c6] [MEM] periodic free=163664 max_alloc=147444 min_free=99240 loop_stack_free=26112
+2026-12-15T01:52:37.842094+00:00 [host] trial 8 result: {"trial": 8, "mask": "0xff", "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=9 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=1", "port_events": [], "resumed_live": false, "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=10 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1", "serial_after_wake": true}
+2026-12-15T01:52:39.851661+00:00 [host] trial 9: keep 0xff
+2026-12-15T01:52:39.851751+00:00 [host] :power-status
+2026-12-15T01:52:39.866900+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=10 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1
+2026-12-15T01:52:39.866943+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:52:42.352059+00:00 [host] :power-test keep 0xff
+2026-12-15T01:52:42.364213+00:00 [c6] [POWER] sleep keep mask=0xff for the next light sleeps (diagnostic; 0xff again at boot)
+2026-12-15T01:52:42.858295+00:00 [host] :power-test sleep 2
+2026-12-15T01:52:42.868686+00:00 [c6] [POWER] accelerated test sleep (2s timer wake; forced even with a USB host)
+2026-12-15T01:52:42.868745+00:00 [c6] [POWER] stage=3
+2026-12-15T01:52:42.984424+00:00 [c6] [UI] screen off: backlight 0%
+2026-12-15T01:52:52.874573+00:00 [c6] [POWER] stage=4
+2026-12-15T01:52:52.904744+00:00 [c6] [POWER] light sleep; BOOT/PLUS to wake
+2026-12-15T01:53:02.965438+00:00 [host] :power-status
+2026-12-15T01:53:05.476178+00:00 [host] no status after the wake; reopen and ask again
+2026-12-15T01:53:05.478455+00:00 [host] port opened
+2026-12-15T01:53:06.489560+00:00 [host] :power-status
+2026-12-15T01:53:06.504763+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=11 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1
+2026-12-15T01:53:06.504844+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+2026-12-15T01:53:09.003909+00:00 [host] trial 9 result: {"trial": 9, "mask": "0xff", "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=10 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1", "port_events": [], "resumed_live": false, "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=11 result=0 cause=4 usb_host=1 last_wake_lit_ms=121 sleep_isolated=0x00 usj_kicks=1", "serial_after_wake": true}

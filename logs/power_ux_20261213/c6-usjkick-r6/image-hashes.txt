@@ -1,0 +1,2 @@
+f80676ed3602609b02e4ad4e70c65f53aec1252d2a0c4633f09833c348ac3e52  build/DeskOS-usj-kick/DeskOS.ino.bin
+f80676ed3602609b02e4ad4e70c65f53aec1252d2a0c4633f09833c348ac3e52  build/backup/power_ux_20261215_c6_usjkick/app0_readback.bin

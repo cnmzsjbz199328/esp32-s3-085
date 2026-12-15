@@ -1,0 +1,8 @@
+[93mLittleFS[0m                3.3.11  [90m/Users/tangjiang/Library/Arduino15/packages/esp32/hardware/esp32/3.3.11/libraries/LittleFS[0m
+[93mFS[0m                      3.3.11  [90m/Users/tangjiang/Library/Arduino15/packages/esp32/hardware/esp32/3.3.11/libraries/FS[0m
+[92mUsed platform[0m [92mVersion[0m [90mPath[0m
+[93mesp32:esp32[0m   3.3.11  [90m/Users/tangjiang/Library/Arduino15/packages/esp32/hardware/esp32/3.3.11[0m
+warnings in ui.cpp/ota.cpp: 0
+f80676ed3602609b02e4ad4e70c65f53aec1252d2a0c4633f09833c348ac3e52  build/DeskOS-usj-kick/DeskOS.ino.bin
+654baea18131045d7a14fb96c2900c4872356be7c89b03d004ed8eb9adbab7e9  build/DeskOS-usj-kick/DeskOS.ino.partitions.bin
+1954496 bytes build/DeskOS-usj-kick/DeskOS.ino.bin

@@ -1,0 +1,26 @@
+[
+ {
+  "trial": 0,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0xff",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=2 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 1,
+  "mask": "0xff",
+  "before": "[POWER] status stage=0 off=0 backlight=80 sleeps=2 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00",
+  "port_events": [],
+  "resumed_live": false,
+  "after": "[POWER] status stage=0 off=0 backlight=80 sleeps=3 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00",
+  "serial_after_wake": true
+ },
+ {
+  "trial": 2,
+  "mask": "0xff",
+  "before": "",
+  "verdict": "no serial before the trial; stopped"
+ }
+]

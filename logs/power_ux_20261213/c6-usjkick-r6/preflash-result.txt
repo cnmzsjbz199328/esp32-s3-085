@@ -1,0 +1,21 @@
+{
+ "board": "c6",
+ "port": "/dev/cu.usbmodem211301",
+ "chip_id_ok": true,
+ "mac": "b0:a6:04:ff:fe:8a:ce:dc",
+ "backup_ok": true,
+ "backup_sha256": "4917a1c9c374be13e8b9d463d3ba20ab6eff11d1616472be5db983d6e5dd8480",
+ "partition_matches": true,
+ "app0": "0x10000",
+ "app0_size": 2621440,
+ "boot_slot": "seq 1 -> app0",
+ "old_app_sha256": "01ebf12efd08e4ca5240b1278905b48c6f33b85255e97e8428b6fa98704dfaa9",
+ "old_app_matches_expected": true,
+ "new_app_sha256": "f80676ed3602609b02e4ad4e70c65f53aec1252d2a0c4633f09833c348ac3e52",
+ "new_app_size": 1954496,
+ "new_fits_app0": true,
+ "new_chip_id_ok": true,
+ "old_app_note": "matches the expected previous image",
+ "all_ok": true
+}
+exit=0

@@ -1,0 +1,2 @@
+2026-12-15T01:16:31.015795+00:00
+[http 200] {"product":"C6 Desk","fw":"0.1.0","api":2,"ap":false,"online":true,"paired_phones":2,"authorized":false}

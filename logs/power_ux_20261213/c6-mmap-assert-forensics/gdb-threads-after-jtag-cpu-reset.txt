@@ -1,0 +1,115 @@
+0x40000000 in ?? ()
+[New Thread 1082643472]
+[New Thread 1082445496]
+[New Thread 1082399984]
+[New Thread 1082323860]
+[New Thread 1082425992]
+[New Thread 1082318432]
+[New Thread 1082415304]
+[New Thread 1082401420]
+[New Thread 1082455336]
+[New Thread 1082482188]
+[New Thread 1082329648]
+  Id   Target Id                                                 Frame 
+* 1    Thread 1082327220 "IDLE" (Name: IDLE)                     0x40000000 in ?? ()
+  2    Thread 1082643472 "loopTask" (Name: loopTask)             0x40000000 in ?? ()
+  3    Thread 1082445496 "mdns" (Name: mdns)                     0x4080c8d4 in vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+  4    Thread 1082399984 "tiT" (Name: tiT)                       crosscore_int_ll_get_state (core_id=0) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/hal/esp32c6/include/hal/crosscore_int_ll.h:46
+  5    Thread 1082323860 "buttons" (Name: buttons)               0x4080c8d0 in vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+  6    Thread 1082425992 "wifi" (Name: wifi)                     0x4080c8d0 in vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+  7    Thread 1082318432 "esp_timer" (Name: esp_timer)           vPortClearInterruptMaskFromISR (prev_int_level=1) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:516
+  8    Thread 1082415304 "arduino_events" (Name: arduino_events) 0x4080c8d4 in vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+  9    Thread 1082401420 "sys_evt" (Name: sys_evt)               crosscore_int_ll_get_state (core_id=0) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/hal/esp32c6/include/hal/crosscore_int_ll.h:46
+  10   Thread 1082455336 "httpd" (Name: httpd)                   0x4080c8d4 in vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+  11   Thread 1082482188 "netjob" (Name: netjob)                 vPortClearInterruptMaskFromISR (prev_int_level=1) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:516
+  12   Thread 1082329648 "Tmr Svc" (Name: Tmr Svc)               0x4080c8d4 in vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+
+Thread 12 (Thread 1082329648 "Tmr Svc" (Name: Tmr Svc)):
+#0  0x4080c8d4 in vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+#1  vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:633
+#2  0x4080d02e in prvProcessTimerOrBlockTask (xNextExpireTime=0, xListWasEmpty=<optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/timers.c:739
+#3  prvTimerTask (pvParameters=<error reading variable: value has been optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/timers.c:685
+#4  0x4080c6a2 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:257
+
+Thread 11 (Thread 1082482188 "netjob" (Name: netjob)):
+#0  vPortClearInterruptMaskFromISR (prev_int_level=1) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:516
+#1  0x4080c888 in vPortExitCritical () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:626
+#2  0x4080e66a in ulTaskGenericNotifyTake (uxIndexToWait=<optimized out>, xClearCountOnExit=1, xTicksToWait=4294967295) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5768
+#3  0x42035da2 in sys::(anonymous namespace)::task () at /Users/tangjiang/My project/esp32-c6/Desk/DeskOS/src/sys/catalog.cpp:223
+#4  0x4080c6a2 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:257
+
+Thread 10 (Thread 1082455336 "httpd" (Name: httpd)):
+#0  0x4080c8d4 in vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+#1  vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:633
+#2  0x4080bf6a in xQueueSemaphoreTake (xQueue=0x40856098, xTicksToWait=<optimized out>, xTicksToWait@entry=4294967295) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:1901
+#3  0x420a4fa6 in sys_arch_sem_wait (sem=<optimized out>, timeout=<optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/lwip/port/freertos/sys_arch.c:165
+#4  0x4208e264 in lwip_select (maxfdp1=50, readset=0x40851600, writeset=0x0, exceptset=0x0, timeout=0x0) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/lwip/lwip/src/api/sockets.c:2142
+#5  0x4208be64 in esp_vfs_select (nfds=50, readfds=readfds@entry=0x40851600, writefds=writefds@entry=0x0, errorfds=errorfds@entry=0x0, timeout=timeout@entry=0x0) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/vfs/vfs.c:1619
+#6  0x420c50ae in httpd_server (hd=0x4084ead0) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/esp_http_server/src/httpd_main.c:293
+#7  httpd_thread (arg=0x4084ead0, arg@entry=<error reading variable: value has been optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/esp_http_server/src/httpd_main.c:338
+#8  0x4080c6a2 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:257
+
+Thread 9 (Thread 1082401420 "sys_evt" (Name: sys_evt)):
+#0  crosscore_int_ll_get_state (core_id=0) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/hal/esp32c6/include/hal/crosscore_int_ll.h:46
+#1  vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+#2  vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:633
+#3  0x4080be04 in xQueueReceive (xQueue=0x40841fb4, pvBuffer=pvBuffer@entry=0x40844810, xTicksToWait=<optimized out>, xTicksToWait@entry=4294967295) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:1659
+#4  0x421648f2 in esp_event_loop_run (event_loop=event_loop@entry=0x408419e0, ticks_to_run=ticks_to_run@entry=4294967295) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/esp_event/esp_event.c:644
+#5  0x42164afc in esp_event_loop_run_task (args=0x408419e0, args@entry=<error reading variable: value has been optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/esp_event/esp_event.c:106
+#6  0x4080c6a2 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:257
+
+Thread 8 (Thread 1082415304 "arduino_events" (Name: arduino_events)):
+#0  0x4080c8d4 in vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+#1  vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:633
+#2  0x4080be04 in xQueueReceive (xQueue=0x40841e5c, pvBuffer=0x4084578c, xTicksToWait=<optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:1659
+#3  0x4206afca in NetworkEvents::_checkForEvent (this=0x40822fd0 <Network+4>) at /Users/tangjiang/Library/Arduino15/packages/esp32/hardware/esp32/3.3.11/libraries/Network/src/NetworkEvents.cpp:126
+#4  0x4206b0d6 in NetworkEvents::_checkForEvent (this=<optimized out>, this@entry=<error reading variable: value has been optimized out>) at /Users/tangjiang/Library/Arduino15/packages/esp32/hardware/esp32/3.3.11/libraries/Network/src/NetworkEvents.cpp:80
+#5  operator() (__closure=0x0, self=<optimized out>, self@entry=<error reading variable: value has been optimized out>) at /Users/tangjiang/Library/Arduino15/packages/esp32/hardware/esp32/3.3.11/libraries/Network/src/NetworkEvents.cpp:81
+#6  _FUN () at /Users/tangjiang/Library/Arduino15/packages/esp32/hardware/esp32/3.3.11/libraries/Network/src/NetworkEvents.cpp:82
+#7  0x4080c6a2 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:257
+
+Thread 7 (Thread 1082318432 "esp_timer" (Name: esp_timer)):
+#0  vPortClearInterruptMaskFromISR (prev_int_level=1) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:516
+#1  0x4080c888 in vPortExitCritical () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:626
+#2  0x4080e66a in ulTaskGenericNotifyTake (uxIndexToWait=uxIndexToWait@entry=0, xClearCountOnExit=xClearCountOnExit@entry=1, xTicksToWait=xTicksToWait@entry=4294967295) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5768
+#3  0x420de142 in timer_task (arg=<error reading variable: value has been optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/esp_timer/src/esp_timer.c:459
+#4  0x4080c6a2 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:257
+
+Thread 6 (Thread 1082425992 "wifi" (Name: wifi)):
+#0  0x4080c8d0 in vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+#1  vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:633
+#2  0x4080be04 in xQueueReceive (xQueue=0x40846074, pvBuffer=0x40848208, xTicksToWait=<optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:1659
+#3  0x42159f8a in ppTask ()
+Backtrace stopped: frame did not save the PC
+
+Thread 5 (Thread 1082323860 "buttons" (Name: buttons)):
+#0  0x4080c8d0 in vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+#1  vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:633
+#2  0x4200ee9e in hal::(anonymous namespace)::task () at /Users/tangjiang/My project/esp32-c6/Desk/DeskOS/src/hal/buttons.cpp:65
+#3  0x4080c6a2 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:257
+
+Thread 4 (Thread 1082399984 "tiT" (Name: tiT)):
+#0  crosscore_int_ll_get_state (core_id=0) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/hal/esp32c6/include/hal/crosscore_int_ll.h:46
+#1  vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+#2  vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:633
+#3  0x4080be04 in xQueueReceive (xQueue=0x40841b98, pvBuffer=pvBuffer@entry=0x4084363c, xTicksToWait=<optimized out>, xTicksToWait@entry=500) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:1659
+#4  0x420a50c2 in sys_arch_mbox_fetch (mbox=mbox@entry=0x4082a868 <tcpip_mbox>, msg=msg@entry=0x4084363c, timeout=timeout@entry=500) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/lwip/port/freertos/sys_arch.c:313
+#5  0x4208f192 in tcpip_timeouts_mbox_fetch (mbox=<optimized out>, msg=<optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/lwip/lwip/src/api/tcpip.c:104
+#6  tcpip_thread (arg=<error reading variable: value has been optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/lwip/lwip/src/api/tcpip.c:142
+#7  0x4080c6a2 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:257
+
+Thread 3 (Thread 1082445496 "mdns" (Name: mdns)):
+#0  0x4080c8d4 in vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:651
+#1  vPortYield () at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:633
+#2  0x4080be04 in xQueueReceive (xQueue=0x4084bb64, pvBuffer=pvBuffer@entry=0x4084ce4c, xTicksToWait=<optimized out>, xTicksToWait@entry=1000) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:1659
+#3  0x420cf4ce in service_task (pvParameters=<error reading variable: value has been optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/managed_components/espressif__mdns/mdns_service.c:235
+#4  0x4080c6a2 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /Users/tangjiang/Library/Caches/c6desk-toolchains/lib-builder/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:257
+
+Thread 2 (Thread 1082643472 "loopTask" (Name: loopTask)):
+#0  0x40000000 in ?? ()
+Backtrace stopped: previous frame identical to this frame (corrupt stack?)
+
+Thread 1 (Thread 1082327220 "IDLE" (Name: IDLE)):
+#0  0x40000000 in ?? ()
+Backtrace stopped: previous frame identical to this frame (corrupt stack?)
+[Inferior 1 (Remote target) detached]

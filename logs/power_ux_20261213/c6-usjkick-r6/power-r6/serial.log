@@ -1,0 +1,108 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x15 (USB_UART_HPSYS),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40806c5e
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875730,len:0x1278
+load:0x4086b910,len:0xc58
+load:0x4086e610,len:0x31c0
+entry 0x4086b910
+[OTA] running app0 (undefined)
+
+[BOOT] C6 Desk 0.1.0, reset: usb, streak 0
+[BOOT] running from app0 @0x010000
+[MEM] boot free=259140 max_alloc=241652 min_free=259036 loop_stack_free=30432
+[FS] total=3014656 used=163840
+[TIME] kept across reset: 1797298272
+[UI] 4 apps installed
+[NET] connecting to 'Laban'
+[WEB] listening on :80
+[TIMER] restore=rtc unknown=0 left_us=300000000
+[MEM] ready free=171632 max_alloc=155636 min_free=171632 loop_stack_free=29076
+[BOOT] ready in 592 ms
+[BOOT] app start-up 28 ms before setup
+[BOOT] reset=11 rtc_since_power_valid=0 setup=75194392 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+[help] keys: a/b click, A/B long, d/u = A down/up, D/U = B down/up
+[help] s screenshot, m memory, l list apps, p perf now, h help
+[help] :launch <id>  :stop  :home  :uninstall <id> [keep]  :addtoken <sha256hex>
+[help] :power-status  :power-test off|sleep [s]|idle-sleep (sleep: forced, timer wake 2s or s;
+[help]   idle-sleep: normal policy, no timer wake; a USB host keeps the board out of light sleep;
+[help]   keep <hex>: outputs driven through sleep, diagnostic, 0xff at boot)
+[help] :led  :ledfx <marker N|progress P|busy|flash ok|flash bad|alert|breathe|off>
+[help] :wifi <hexssid> <hexpass>  :panic  :hang (boot-guard tests)  :fs  :smoke (H3 self-check)
+[help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off
+[help] :crx <mac12> <hex>  (co-op USB test link)
+[NET] connected, ip 192.168.0.110 rssi -52
+[host] :smoke
+[SMOKE] BEGIN fw=0.1.0 uptime_s=3
+[SMOKE] PASS boot reset=usb streak=0 safe_mode=0 reset_failed=0
+[SMOKE] PASS appfs total=3014656 used=163840 free=2850816 (need >= 65536 free)
+[SMOKE] PASS settings schema=2 brightness=80 countdown_s=300 tz_name=Australia/Adelaide
+[SMOKE] PASS builtins desk.dino=1.1.0 desk.plane=1.1.0
+[APP desk.dino] best 2064
+[RT] start desk.dino 1.1.0: ok init=67260 us mem=46621/98304 heap 163476 -> 100592
+[RT] stop desk.dino (screen closed) heap 163488
+[SMOKE] PASS runtime desk.dino started=1 frames=30 in 1004 ms lua_peak=46621 stopped=1 heap 163476 -> 163508 (+32, limit +-1024)
+[SMOKE] PASS timer state=idle
+[SMOKE] PASS wifi state=connected ip=192.168.0.110 rssi=-52 ap=off
+[SMOKE] PASS web http server listening on :80
+[SMOKE] PASS catalog service=running configured=0 verified=0 busy=0
+[SMOKE] PASS ota slot=app0 state=undefined
+[SMOKE] PASS heap free=163508 max_alloc=92148 min_free=98972 (need free/min_free >= 61440, max_alloc >= 32768)
+[SMOKE] END passed=11 expected=11
+[host] :power-status
+[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0
+[BOOT] reset=11 rtc_since_power_valid=0 setup=75194392 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+[TIME] SNTP sync 1797298279
+[host] :power-test idle-sleep
+[POWER] accelerated test idle-sleep (normal policy, no timer wake)
+[POWER] light sleep held off: USB host attached (screen off; CPU, USB serial and Wi-Fi stay up)
+[POWER] stage=2
+[UI] screen off: backlight 0%
+[host] :power-status
+[POWER] status stage=2 off=1 backlight=0 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0
+[BOOT] reset=11 rtc_since_power_valid=0 setup=75194392 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+ the board out of light sleep;
+[help]   keep <hex>: outputs driven through sleep, diagnostic, 0xff at boot)
+[help] :led  :ledfx <marker N|progress P|busy|flash ok|flash bad|alert|breathe|off>
+[help] :wifi <hexssid> <hexpass>  :panic  :hang (boot-guard tests)  :fs  :smoke (H3 self-check)
+[help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off
+[help] :crx <mac12> <hex>  (co-op USB test link)
+[NET] connected, ip 192.168.0.110 rssi -51
+[host] :power-status
+[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0
+[BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+[host] :power-test sleep 25
+[POWER] accelerated test sleep (25s timer wake; forced even with a USB host)
+[POWER] stage=3
+[UI] screen off: backlight 0%
+[TIME] SNTP sync 1797298301
+[POWER] stage=4
+[POWER] light sleep; BOOT/PLUS to wake
+[host] :power-status
+[POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+[BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+[host] :net
+[NET] state connected ip 192.168.0.110 ssid 'Laban' ap off err ''
+[host] :smoke
+[SMOKE] BEGIN fw=0.1.0 uptime_s=45
+[SMOKE] PASS boot reset=usb streak=0 safe_mode=0 reset_failed=0
+[SMOKE] PASS appfs total=3014656 used=163840 free=2850816 (need >= 65536 free)
+[SMOKE] PASS settings schema=2 brightness=80 countdown_s=300 tz_name=Australia/Adelaide
+[SMOKE] PASS builtins desk.dino=1.1.0 desk.plane=1.1.0
+[APP desk.dino] best 2064
+[RT] start desk.dino 1.1.0: ok init=65890 us mem=46621/98304 heap 163744 -> 100888
+[RT] stop desk.dino (screen closed) heap 163724
+[SMOKE] PASS runtime desk.dino started=1 frames=30 in 1004 ms lua_peak=46621 stopped=1 heap 163744 -> 163744 (+0, limit +-1024)
+[SMOKE] PASS timer state=idle
+[SMOKE] PASS wifi state=connected ip=192.168.0.110 rssi=-50 ap=off
+[SMOKE] PASS web http server listening on :80
+[SMOKE] PASS catalog service=running configured=0 verified=0 busy=0
+[SMOKE] PASS ota slot=app0 state=undefined
+[SMOKE] PASS heap free=163744 max_alloc=147444 min_free=99240 (need free/min_free >= 61440, max_alloc >= 32768)
+[SMOKE] END passed=11 expected=11
+[host] :home
+[host] :power-status
+[POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0
+[BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
