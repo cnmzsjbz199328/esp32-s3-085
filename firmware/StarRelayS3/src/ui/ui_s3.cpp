@@ -36,11 +36,13 @@ bool s_hold_progress = false;
 uint8_t s_led_max = 80, s_brightness = 80;
 bool s_off=false, s_swallow_wake[2]={false,false};
 uint32_t s_activity=0;
-// A USB host keeps the screen on, as on common dev boards: no automatic screen
-// off while one is attached, and its arrival wakes the screen. Only a computer
-// is visible (SOF frames); a bare charger is not. HWCDC::isPlugged() follows SOF
-// and can flap for a few ms, so a host counts for 3 s after its last frame.
-// Losing it restarts the idle clock. A screen-off picked in the menu still holds.
+// A USB host keeps a lit screen on, as on common dev boards: no automatic screen
+// off while one is attached. Only a computer is visible (SOF frames); a bare
+// charger is not. HWCDC::isPlugged() follows SOF and can flap for a few ms, so a
+// host counts for 3 s after its last frame. Losing it restarts the idle clock.
+// Its return does not light a dark screen: a sleeping Mac resumes USB for its
+// maintenance wakes about every 15 min, which kept the screen lit most of the
+// night (2026-12-15). A key lights it. A screen-off picked in the menu holds.
 uint32_t s_usb_seen=0;
 bool s_usb_host=false;
 bool usbHostAttached(uint32_t now) {
@@ -349,8 +351,7 @@ void loop(uint32_t now) {
     const bool host=usbHostAttached(now);
     if(host!=s_usb_host) {
         s_usb_host=host;
-        Serial.println(host?"[POWER] USB host attached: screen stays on":"[POWER] USB host gone: idle timer restarts");
-        if(host)wake();
+        Serial.println(host?"[POWER] USB host attached: a lit screen stays on":"[POWER] USB host gone: idle timer restarts");
     }
     if(host)s_activity=now;
     if(sys::coopMode()!=sys::CoopMode::Off || sys::netConfigActive() || sys::netConfigBusy())wake();
