@@ -1,0 +1,2 @@
+652003e5786fab398a6db58caf01f2df897ccea7f26a423874d269200234aaca  build/usblit2/DeskOS.ino.bin
+334ede5601cf3864af82f8c7307754a1e07a6d981ae422215bd3b11dd4735aa0  /Users/tangjiang/My project/esp32-s3-085/build/StarRelayS3/StarRelayS3.ino.bin

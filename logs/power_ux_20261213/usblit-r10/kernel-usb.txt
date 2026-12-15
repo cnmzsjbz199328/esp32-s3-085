@@ -1,0 +1,7 @@
+Timestamp                 
+2026-12-16 00:22:06.645530stPipe::abortGated: device 7 (USB JTAG/serial debug unit@02113000) endpoint 0x81: aborting 16 requests
+2026-12-16 00:22:25.000047stPipe::abortGated: device 8 (USB JTAG/serial debug unit@02120000) endpoint 0x81: aborting 16 requests
+2026-12-16 00:22:27.356109stPipe::abortGated: device 7 (USB JTAG/serial debug unit@02113000) endpoint 0x81: aborting 16 requests
+2026-12-16 00:23:07.316161t@02120000: IOUSBHostDevice::setConfigurationGated: AppleUSBCDCCompositeDevice selected configuration 1
+2026-12-16 00:23:07.319340ostUserClient::openGated: failed to open USB JTAG/serial debug unit@02120000: provider is already opened for exclusive ac
+2026-12-16 00:23:07.529793leUSBHostUserClient::openGated: failed to open USB JTAG/serial debug unit@02120000: provider is already opened for exclus

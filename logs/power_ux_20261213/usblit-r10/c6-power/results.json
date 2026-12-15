@@ -1,0 +1,118 @@
+{
+ "passed": 20,
+ "total": 20,
+ "timings": {
+  "boot_after_setup_ms": {
+   "led": 4,
+   "screen": 363,
+   "launcher": 595
+  },
+  "timer_state": "idle",
+  "sleep_isolated_before_first_sleep": "0xbf",
+  "timer_wake_screen_lit_ms": 122,
+  "sleep_isolated_after_sleep": "0x00",
+  "resumed_line": "not captured (no host port open at the wake)"
+ },
+ "results": [
+  {
+   "name": "boot timeline printed",
+   "ok": true,
+   "detail": "[BOOT] reset=11 rtc_since_power_valid=0 setup=120229670 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +595 ms"
+  },
+  {
+   "name": "first LED <= 200 ms after setup",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "name": "Wi-Fi reconnects",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "timer idle (a running timer would also block sleep)",
+   "ok": true,
+   "detail": "timer state=idle"
+  },
+  {
+   "name": "awake, USB host seen",
+   "ok": true,
+   "detail": "[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=1 [BOOT] reset=11 rtc_since_power_valid=0 setup=120229670 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +595 ms"
+  },
+  {
+   "name": "USB host keeps the lit screen on",
+   "ok": true,
+   "detail": "[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=1 [BOOT] reset=11 rtc_since_power_valid=0 setup=120229670 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +595 ms"
+  },
+  {
+   "name": "idle test opts out of the USB keep-on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sleep held off for the USB host",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no light sleep in 15 s",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "screen-off stage, serial answers",
+   "ok": true,
+   "detail": "[POWER] status stage=2 off=1 backlight=0 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=0 [BOOT] reset=11 rtc_since_power_valid=0 setup=120229670 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +595 ms"
+  },
+  {
+   "name": "esptool connects while idle at screen-off",
+   "ok": true,
+   "detail": "exit 0"
+  },
+  {
+   "name": "fresh boot after esptool (no sleep since)",
+   "ok": true,
+   "detail": "[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=1 [BOOT] reset=11 rtc_since_power_valid=0 setup=120253939 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +594 ms"
+  },
+  {
+   "name": "before any sleep: LCD RST/CS pads set to float in sleep",
+   "ok": true,
+   "detail": "0xbf"
+  },
+  {
+   "name": "forced light sleep entered",
+   "ok": true,
+   "detail": "[POWER] light sleep; BOOT/PLUS to wake"
+  },
+  {
+   "name": "timer wake recorded after the sleep",
+   "ok": true,
+   "detail": "[POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1 [BOOT] reset=11 rtc_since_power_valid=0 setup=120253939 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +594 ms"
+  },
+  {
+   "name": "screen lit within 200 ms of the wake",
+   "ok": true,
+   "detail": "122"
+  },
+  {
+   "name": "LCD, SD, backlight and LED outputs were kept driven through the sleep",
+   "ok": true,
+   "detail": "0x00"
+  },
+  {
+   "name": "Wi-Fi back after the sleep",
+   "ok": true,
+   "detail": "[NET] state connected ip 192.168.0.110 ssid 'Laban' ap off err ''"
+  },
+  {
+   "name": "smoke all pass",
+   "ok": true,
+   "detail": "[SMOKE] END passed=11 expected=11"
+  },
+  {
+   "name": "final: awake, no forced test pending",
+   "ok": true,
+   "detail": "[POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1 [BOOT] reset=11 rtc_since_power_valid=0 setup=120253939 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +594 ms"
+  }
+ ]
+}

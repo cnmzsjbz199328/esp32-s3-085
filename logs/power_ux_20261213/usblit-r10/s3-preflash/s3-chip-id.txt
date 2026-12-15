@@ -1,0 +1,20 @@
+esptool v5.7.0
+Serial port /dev/cu.usbmodem21201:
+Connecting...
+Connected to ESP32-S3 on /dev/cu.usbmodem21201:
+Chip type:          ESP32-S3-PICO-1 (LGA56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded Flash 8MB (GD), Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                10:51:db:39:7f:60
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+
+MAC:                10:51:db:39:7f:60
+
+Hard resetting via RTS pin...
+WARNING: ESP32-S3 has no chip ID. Reading MAC address instead.
+
+[exit 0]

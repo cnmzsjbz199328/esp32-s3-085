@@ -1,0 +1,5 @@
+2026-12-16 00:22:20 ACDT
+[POWER] screen off (CPU and USB remain awake)
+[POWER] off=1 backlight=0 timeout=600 idle_ms=5 screen=home usb_keep_lit=1
+[POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+[POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
