@@ -36,6 +36,17 @@ bool s_hold_progress = false;
 uint8_t s_led_max = 80, s_brightness = 80;
 bool s_off=false, s_swallow_wake[2]={false,false};
 uint32_t s_activity=0;
+// A USB host keeps the screen on, as on common dev boards: no automatic screen
+// off while one is attached, and its arrival wakes the screen. Only a computer
+// is visible (SOF frames); a bare charger is not. HWCDC::isPlugged() follows SOF
+// and can flap for a few ms, so a host counts for 3 s after its last frame.
+// Losing it restarts the idle clock. A screen-off picked in the menu still holds.
+uint32_t s_usb_seen=0;
+bool s_usb_host=false;
+bool usbHostAttached(uint32_t now) {
+    if (HWCDC::isPlugged()) s_usb_seen = now | 1;
+    return s_usb_seen && (int32_t)(now - s_usb_seen) < 3000;
+}
 uint32_t s_release_at[2] = {0, 0};  // injected long presses
 PowerView s_power = PowerView::None;
 uint16_t s_power_q15 = 0;
@@ -302,8 +313,9 @@ void screenOffS3() {
     Serial.println("[POWER] screen off (CPU and USB remain awake)");
 }
 void powerStatus() {
-    Serial.printf("[POWER] off=%d backlight=%d timeout=%u idle_ms=%u screen=%s\n",s_off,
-                  hal::backlightPercent(),sys::settingsGet().dim_after_s,(unsigned)(millis()-s_activity),top()?top()->name():"none");
+    Serial.printf("[POWER] off=%d backlight=%d timeout=%u idle_ms=%u screen=%s usb_keep_lit=%d\n",s_off,
+                  hal::backlightPercent(),sys::settingsGet().dim_after_s,(unsigned)(millis()-s_activity),top()?top()->name():"none",
+                  (int)s_usb_host);
 }
 void powerTest(bool sleep) {
     if(sleep){Serial.println("[POWER] light sleep is not enabled");return;}
@@ -334,6 +346,13 @@ void loop(uint32_t now) {
         }
     handleEdges(now);
     const auto st=sys::settingsGet();
+    const bool host=usbHostAttached(now);
+    if(host!=s_usb_host) {
+        s_usb_host=host;
+        Serial.println(host?"[POWER] USB host attached: screen stays on":"[POWER] USB host gone: idle timer restarts");
+        if(host)wake();
+    }
+    if(host)s_activity=now;
     if(sys::coopMode()!=sys::CoopMode::Off || sys::netConfigActive() || sys::netConfigBusy())wake();
     else if(!s_off && st.dim_after_s && (int32_t)(now-s_activity)>=(int32_t)(st.dim_after_s*1000u))screenOffS3();
     if(s_off)return;
