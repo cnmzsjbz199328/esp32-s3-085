@@ -1,0 +1,8 @@
+# C6 left unplugged after the 00:22 ACDT hands-on test (user stopped before the C6 part)
+# Kernel: C6 port (@02113000) closed/unplugged about 00:22:27; S3 replugged 00:23:07; C6 not replugged.
+# Expected with 0b7a409 on battery: screen off about 00:32:30, light sleep (Wi-Fi off) about 01:02:30.
+00:31:02-00:31:21  curl http://192.168.0.110/api/info and .104: no reply (6 tries)
+00:31:40           ping 192.168.0.110: 3/3 lost
+# The C6 left the network 9 min after the unplug, earlier than its light sleep should start.
+# Cause undetermined: lost power (battery flat or absent), switched off by the user, or an early light sleep.
+# Next: replug without pressing keys and read :power-status (reset reason, sleeps, stage).
