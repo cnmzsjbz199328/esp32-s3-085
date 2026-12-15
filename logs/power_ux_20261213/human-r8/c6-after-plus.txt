@@ -1,0 +1,25 @@
+2026-12-15 18:04:33 ACDT
+>>> :power-status
+444 min_free=99240 loop_stack_free=26112
+[MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+[MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+[MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+[MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+[MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+[MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+[MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+[MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+[MEM] periodic free=163812 max_alloc=147444 min_free=99240 loop_stack_free=26112
+[POWER] stage=4
+[POWER] light sleep; BOOT/PLUS to wake
+[UI] wake: backlight 80%
+[NET] connecting to 'Laban'
+[POWER] resumed result=0 cause=7; LED at +0 ms, screen lit +122 ms, Wi-Fi resume started +133 ms
+[key] A down (wake only)
+[POWER] stage=0
+[MEM] periodic free=170636 max_alloc=147444 min_free=99240 loop_stack_free=26112
+[NET] connected, ip 192.168.0.104 rssi -50
+[POWER] status stage=0 off=0 backlight=80 sleeps=44 result=0 cause=7 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=6
+[BOOT] reset=11 rtc_since_power_valid=0 setup=75218729 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +593 ms
+
+{"product":"C6 Desk","fw":"0.1.0","api":2,"ap":false,"online":true,"paired_phones":2,"authorized":false}

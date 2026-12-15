@@ -1,0 +1,23 @@
+# kernel USB log for the C6 (USB JTAG/serial debug unit@02113000), 14:55-15:00:30 ACDT
+Timestamp                       Thread     Type        Activity             PID    TTL  
+2026-12-15 14:59:30.675113+1030 0x80f542   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x82: status 0xe00002ed (transaction error): 0 bytes transferred
+2026-12-15 14:59:30.678114+1030 0x80f542   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x82: status 0xe00002ed (transaction error): 0 bytes transferred
+2026-12-15 14:59:30.681109+1030 0x80f542   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x82: status 0xe00002ed (transaction error): 0 bytes transferred
+2026-12-15 14:59:30.684105+1030 0x80f542   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x82: status 0xe00002ed (transaction error): 0 bytes transferred
+2026-12-15 14:59:30.687107+1030 0x80f542   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x82: status 0xe00002ed (transaction error): 0 bytes transferred
+2026-12-15 14:59:30.690114+1030 0x80f542   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x82: status 0xe00002ed (transaction error): 0 bytes transferred
+2026-12-15 14:59:30.693108+1030 0x80f542   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x82: status 0xe00002ed (transaction error): 0 bytes transferred
+2026-12-15 14:59:30.696107+1030 0x80f542   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x82: status 0xe00002ed (transaction error): 0 bytes transferred
+2026-12-15 14:59:30.699107+1030 0x80f542   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x82: status 0xe00002ed (transaction error): 0 bytes transferred
+2026-12-15 14:59:30.702108+1030 0x80f542   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x82: status 0xe00002ed (transaction error): 0 bytes transferred
+2026-12-15 14:59:30.705104+1030 0x80f542   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x82: status 0xe00002ed (transaction error): 0 bytes transferred
+# transaction errors on ep 0x82 per hour, last 9 h
+691032 2026-12-15 09:00
+33703 2026-12-15 10:00
+13244 2026-12-15 11:00
+30246 2026-12-15 12:00
+7650 2026-12-15 14:00
+220586 2026-12-15 15:00
+298862 2026-12-15 16:00
+281897 2026-12-15 17:00
+31148 2026-12-15 18:00
