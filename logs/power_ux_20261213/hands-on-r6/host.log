@@ -1,0 +1,5 @@
+2026-12-14T22:59:11.261856+00:00 {'s3': '/dev/cu.usbmodem21201', 'c6': '/dev/cu.usbmodem211301'}
+2026-12-14T22:59:14.171777+00:00 note r6: is the C6 black-screen state persistent since the 2026-12-14 05:08 forced sleep?
+2026-12-14T22:59:14.171887+00:00 c6 :power-status
+2026-12-14T22:59:14.171954+00:00 s3 :power-status
+2026-12-14T23:11:42 capture stopped by agent to reopen the C6 port with the updated tool (C6 slept with this port open; user PLUS wake at ~23:00 UTC: LEDs lit, backlight seemed on, screen black). Continued in hands-on-r7.

@@ -1,0 +1,30 @@
+2026-12-14T23:22:41.252149+00:00 [host] {'s3': '/dev/cu.usbmodem21201', 'c6': '/dev/cu.usbmodem211301'}
+2026-12-14T23:22:41.258534+00:00 [c6]  the board out of light sleep)
+2026-12-14T23:22:41.258576+00:00 [c6] [help] :led  :ledfx <marker N|progress P|busy|flash ok|flash bad|alert|breathe|off>
+2026-12-14T23:22:41.258585+00:00 [c6] [help] :wifi <hexssid> <hexpass>  :panic  :hang (boot-guard tests)  :fs  :smoke (H3 self-check)
+2026-12-14T23:22:41.258592+00:00 [c6] [help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off
+2026-12-14T23:22:41.258598+00:00 [c6] [help] :crx <mac12> <hex>  (co-op USB test link)
+2026-12-14T23:22:41.258604+00:00 [c6] [NET] connected, ip 192.168.0.110 rssi -50
+2026-12-14T23:22:41.258610+00:00 [c6] [TIME] SNTP sync 1797290559
+2026-12-14T23:22:44.231350+00:00 [host] note r8: C6 now runs 82c8915 (app e98875e4, written + read back); first check before any sleep
+2026-12-14T23:22:44.231386+00:00 [host] c6 :power-status
+2026-12-14T23:22:44.237920+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf
+2026-12-14T23:22:44.238059+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=67471885 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +594 ms
+2026-12-14T23:22:56.993989+00:00 [host] note fix-check1: forced 2 s light sleep with timer wake; user then checks the picture
+2026-12-14T23:22:56.994014+00:00 [host] c6 :power-test sleep 2
+2026-12-14T23:22:57.000318+00:00 [c6] [POWER] accelerated test sleep (2s timer wake; forced even with a USB host)
+2026-12-14T23:22:57.000343+00:00 [c6] [POWER] stage=3
+2026-12-14T23:22:57.119993+00:00 [c6] [UI] screen off: backlight 0%
+2026-12-14T23:23:07.002670+00:00 [c6] [POWER] stage=4
+2026-12-14T23:23:07.102645+00:00 [host] c6 port lost: SerialException('read failed: [Errno 6] Device not configured')
+2026-12-14T23:23:07.102681+00:00 [c6] [POWER] light sleep; BOOT/PLUS to wake [partial line: no newline before the port change]
+2026-12-14T23:23:10.122374+00:00 [host] c6 port reopened
+2026-12-14T23:23:12.999907+00:00 [host] reopen c6
+2026-12-14T23:23:13.308711+00:00 [host] c6 port reopened
+2026-12-14T23:23:15.015017+00:00 [host] c6 :power-status
+2026-12-14T23:24:12.329240+00:00 [host] note user (fix-check1): after the forced 2 s sleep the C6 shows the desktop normally ("现在看见主界面了"); user is leaving, no further hands-on
+2026-12-14T23:24:12.329271+00:00 [host] c6 :power-status
+2026-12-14T23:24:46.600748+00:00 [host] note C6 web /api/info answers at 23:24:42 (online true): CPU and Wi-Fi alive, only USB serial silent
+2026-12-14T23:24:46.600770+00:00 [host] reopen c6
+2026-12-14T23:24:46.909077+00:00 [host] c6 port reopened
+2026-12-14T23:24:48.613926+00:00 [host] c6 :power-status

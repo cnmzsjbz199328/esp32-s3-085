@@ -1,0 +1,102 @@
+{
+ "passed": 12,
+ "total": 17,
+ "timings": {
+  "boot_after_setup_ms": {
+   "led": 4,
+   "screen": 363,
+   "launcher": 601
+  },
+  "timer_state": "running",
+  "esptool_during_sleep_exit": 0,
+  "timer_wake_screen_lit_ms": 0,
+  "resumed_line": "not captured (no host port open at the wake)"
+ },
+ "results": [
+  {
+   "name": "boot timeline printed",
+   "ok": true,
+   "detail": "[BOOT] reset=11 rtc_since_power_valid=0 setup=23475585 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +601 ms"
+  },
+  {
+   "name": "first LED <= 200 ms after setup",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "name": "Wi-Fi reconnects",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "timer idle (a running timer would also block sleep)",
+   "ok": false,
+   "detail": "timer state=running"
+  },
+  {
+   "name": "awake, USB host seen",
+   "ok": true,
+   "detail": "[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 [BOOT] reset=11 rtc_since_power_valid=0 setup=23475585 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +601 ms"
+  },
+  {
+   "name": "sleep held off for the USB host",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "name": "no light sleep in 15 s",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "screen-off stage, serial answers",
+   "ok": true,
+   "detail": "[POWER] status stage=2 off=1 backlight=0 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 [BOOT] reset=11 rtc_since_power_valid=0 setup=23475585 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +601 ms"
+  },
+  {
+   "name": "esptool connects while idle at screen-off",
+   "ok": true,
+   "detail": "exit 0"
+  },
+  {
+   "name": "fresh boot after esptool (no sleep since)",
+   "ok": true,
+   "detail": "[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 [BOOT] reset=11 rtc_since_power_valid=0 setup=23502918 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +590 ms"
+  },
+  {
+   "name": "forced light sleep entered",
+   "ok": false,
+   "detail": "None"
+  },
+  {
+   "name": "esptool cannot connect during light sleep (old failure mechanism)",
+   "ok": false,
+   "detail": "exit 0"
+  },
+  {
+   "name": "timer wake recorded after the sleep",
+   "ok": false,
+   "detail": "[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 [BOOT] reset=11 rtc_since_power_valid=0 setup=23522454 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +589 ms"
+  },
+  {
+   "name": "screen lit within 200 ms of the wake",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "Wi-Fi back after the sleep",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "smoke all pass",
+   "ok": true,
+   "detail": "[SMOKE] END passed=11 expected=11"
+  },
+  {
+   "name": "final: awake, no forced test pending",
+   "ok": true,
+   "detail": "[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 [BOOT] reset=11 rtc_since_power_valid=0 setup=23522454 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +589 ms"
+  }
+ ]
+}

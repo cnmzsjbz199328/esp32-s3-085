@@ -1,0 +1,91 @@
+2026-12-14T04:57:49.356913+00:00 [host] {'s3': '/dev/cu.usbmodem21201', 'c6': '/dev/cu.usbmodem211301'}
+2026-12-14T04:57:49.363317+00:00 [s3] ff requested 1125 ms ago)
+2026-12-14T04:57:52.244520+00:00 [host] note step1 S3 on USB: short press, 1 s hold, 3 s hold (Chinese prompt)
+2026-12-14T04:57:52.244545+00:00 [host] s3 :home
+2026-12-14T04:57:52.244580+00:00 [host] s3 :power-status
+2026-12-14T04:57:52.244639+00:00 [host] c6 :power-status
+2026-12-14T04:57:52.250991+00:00 [s3] [POWER] off=0 backlight=80 timeout=600 idle_ms=122271 screen=home
+2026-12-14T04:57:52.251023+00:00 [s3] [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+2026-12-14T04:57:52.251034+00:00 [s3] [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+2026-12-14T04:59:24.079171+00:00 [host] c6 port lost: SerialException('read failed: [Errno 6] Device not configured')
+2026-12-14T04:59:25.087131+00:00 [host] c6 port reopened
+2026-12-14T04:59:25.260675+00:00 [c6] [OTA] running app0 (undefined)
+2026-12-14T04:59:25.260785+00:00 [c6] 
+2026-12-14T04:59:25.260816+00:00 [c6] [BOOT] C6 Desk 0.1.0, reset: power-on, streak 0
+2026-12-14T04:59:25.260841+00:00 [c6] [BOOT] running from app0 @0x010000
+2026-12-14T04:59:25.260864+00:00 [c6] [MEM] boot free=259156 max_alloc=241652 min_free=259052 loop_stack_free=30432
+2026-12-14T04:59:25.341089+00:00 [c6] [FS] total=3014656 used=163840
+2026-12-14T04:59:25.408545+00:00 [c6] [UI] 4 apps installed
+2026-12-14T04:59:25.483928+00:00 [c6] [NET] connecting to 'Laban'
+2026-12-14T04:59:25.490532+00:00 [c6] [WEB] listening on :80
+2026-12-14T04:59:25.490641+00:00 [c6] [TIMER] restore=nvs-paused unknown=0 left_us=300000000
+2026-12-14T04:59:25.490692+00:00 [c6] [MEM] ready free=171648 max_alloc=155636 min_free=171576 loop_stack_free=29124
+2026-12-14T04:59:25.490748+00:00 [c6] [BOOT] ready in 597 ms
+2026-12-14T04:59:25.490789+00:00 [c6] [BOOT] app start-up 28 ms before setup
+2026-12-14T04:59:25.490830+00:00 [c6] [BOOT] reset=1 rtc_since_power_valid=1 setup=28 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +597 ms
+2026-12-14T04:59:25.490871+00:00 [c6] [help] keys: a/b click, A/B long, d/u = A down/up, D/U = B down/up
+2026-12-14T04:59:25.490910+00:00 [c6] [help] s screenshot, m memory, l list apps, p perf now, h help
+2026-12-14T04:59:25.490960+00:00 [c6] [help] :launch <id>  :stop  :home  :uninstall <id> [keep]  :addtoken <sha256hex>
+2026-12-14T04:59:25.491000+00:00 [c6] [help] :power-status  :power-test off|sleep [s]|idle-sleep (sleep: forced, timer wake 2s or s;
+2026-12-14T04:59:25.491039+00:00 [c6] [help]   idle-sleep: normal policy, no timer wake; a USB host keeps the board out of light sleep)
+2026-12-14T04:59:25.491075+00:00 [c6] [help] :led  :ledfx <marker N|progress P|busy|flash ok|flash bad|alert|breathe|off>
+2026-12-14T04:59:25.491111+00:00 [c6] [help] :wifi <hexssid> <hexpass>  :panic  :hang (boot-guard tests)  :fs  :smoke (H3 self-check)
+2026-12-14T04:59:25.497678+00:00 [c6] [help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off
+2026-12-14T04:59:25.497782+00:00 [c6] [help] :crx <mac12> <hex>  (co-op USB test link)
+2026-12-14T04:59:28.660293+00:00 [c6] [NET] connected, ip 192.168.0.102 rssi -49
+2026-12-14T04:59:33.130679+00:00 [c6] [TIME] SNTP sync 1797224373
+2026-12-14T04:59:51.336234+00:00 [s3] [POWER] PWR short press: hint shown
+2026-12-14T04:59:51.565483+00:00 [s3] [POWER] PWR short press: hint shown
+2026-12-14T04:59:51.768370+00:00 [s3] [POWER] PWR short press: hint shown
+2026-12-14T04:59:57.840613+00:00 [s3] [POWER] PWR released before 2 s: power-off cancelled
+2026-12-14T05:00:02.868850+00:00 [s3] [POWER] PWR released before 2 s: power-off cancelled
+2026-12-14T05:00:11.585248+00:00 [s3] [POWER] PWR held 2 s: co-op stopped, LEDs off, latch released; waiting for release
+2026-12-14T05:00:12.678889+00:00 [s3] [POWER] still running 800 ms after release with the latch off: external (USB) power; latch held again (power-off requested 1095 ms ago)
+2026-12-14T05:00:24.871081+00:00 [c6] [MEM] periodic free=163848 max_alloc=147444 min_free=160656 loop_stack_free=29124
+2026-12-14T05:01:24.865258+00:00 [c6] [MEM] periodic free=163848 max_alloc=147444 min_free=160656 loop_stack_free=29124
+2026-12-14T05:02:07.890686+00:00 [host] note user: C6 was dark before the 15:29 press; user pressed PLUS once and the screen lit; log shows a power-on reset (reset=1), not a light-sleep wake
+2026-12-14T05:02:07.890716+00:00 [host] note user: S3 USB a/b/c presses all as expected
+2026-12-14T05:02:07.890731+00:00 [host] c6 :power-status
+2026-12-14T05:02:07.890765+00:00 [host] note step2 S3 dark-screen PWR hold 3 s must only wake
+2026-12-14T05:02:07.890777+00:00 [host] s3 :power-test
+2026-12-14T05:02:07.897145+00:00 [s3] [POWER] screen off (CPU and USB remain awake)
+2026-12-14T05:02:07.897212+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0
+2026-12-14T05:02:07.897228+00:00 [c6] [BOOT] reset=1 rtc_since_power_valid=1 setup=28 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +597 ms
+2026-12-14T05:02:12.566312+00:00 [host] note c6 sleep loop: forced sleep 60 s, re-armed after each timer wake until a key wake
+2026-12-14T05:02:12.566330+00:00 [host] c6 :power-test sleep 60
+2026-12-14T05:02:12.572670+00:00 [c6] [POWER] accelerated test sleep (60s timer wake; forced even with a USB host)
+2026-12-14T05:02:12.572696+00:00 [c6] [POWER] stage=3
+2026-12-14T05:02:12.691487+00:00 [c6] [UI] screen off: backlight 0%
+2026-12-14T05:02:22.574271+00:00 [c6] [POWER] stage=4
+2026-12-14T05:04:50.226594+00:00 [host] c6 port lost: SerialException('read failed: [Errno 6] Device not configured')
+2026-12-14T05:05:03.264799+00:00 [host] c6 port reopened
+2026-12-14T05:05:03.277354+00:00 [c6] [POWER] light sleep; BOOT/PLUS to wakehelp] :led  :ledfx <marker N|progress P|busy|flash ok|flash bad|alert|breathe|off>
+2026-12-14T05:05:03.277469+00:00 [c6] [help] :wifi <hexssid> <hexpass>  :panic  :hang (boot-guard tests)  :fs  :smoke (H3 self-check)
+2026-12-14T05:05:03.277517+00:00 [c6] [help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off
+2026-12-14T05:05:03.277560+00:00 [c6] [help] :crx <mac12> <hex>  (co-op USB test link)
+2026-12-14T05:05:05.355433+00:00 [c6] [NET] connected, ip 192.168.0.102 rssi -55
+2026-12-14T05:05:08.151349+00:00 [s3] [POWER] awake (screen only)
+2026-12-14T05:05:08.151460+00:00 [s3] [POWER] PWR: screen on; this press is consumed until release
+2026-12-14T05:05:09.261650+00:00 [c6] [TIME] SNTP sync 1797224709
+2026-12-14T05:05:13.011048+00:00 [s3] [POWER] PWR released (consumed press ended)
+2026-12-14T05:05:17.656646+00:00 [s3] [POWER] PWR short press: hint shown
+2026-12-14T05:05:18.588098+00:00 [s3] [key] B click
+2026-12-14T05:05:19.212527+00:00 [s3] [key] B click
+2026-12-14T05:05:22.830269+00:00 [s3] [POWER] PWR released before 2 s: power-off cancelled
+2026-12-14T05:06:02.299967+00:00 [c6] [MEM] periodic free=163848 max_alloc=147444 min_free=160656 loop_stack_free=29140
+2026-12-14T05:06:33.536774+00:00 [host] note user: S3 dark-screen 3 s hold only woke the screen (as expected); C6 PLUS press while dark: "directly back to desktop"; user says the 15:29 press may have hit PWR
+2026-12-14T05:06:33.536802+00:00 [host] note c6 forced sleep 60 s never woke by timer; port lost 05:04:50 then fresh boot output
+2026-12-14T05:06:33.536816+00:00 [host] c6 :power-status
+2026-12-14T05:06:33.543158+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0
+2026-12-14T05:06:33.543191+00:00 [c6] [BOOT] reset=1 rtc_since_power_valid=1 setup=28 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +600 ms
+2026-12-14T05:06:33.612314+00:00 [host] note c6 sleep loop: C6 rebooted, loop stopped
+2026-12-14T05:07:02.298199+00:00 [c6] [MEM] periodic free=163848 max_alloc=147444 min_free=160656 loop_stack_free=29140
+2026-12-14T05:08:02.302089+00:00 [c6] [MEM] periodic free=163880 max_alloc=147444 min_free=160656 loop_stack_free=29140
+2026-12-14T05:08:22.373343+00:00 [host] note sleep-step: forced light sleep 2 s with the port held open
+2026-12-14T05:08:22.373368+00:00 [host] c6 :power-test sleep 2
+2026-12-14T05:08:22.379698+00:00 [c6] [POWER] accelerated test sleep (2s timer wake; forced even with a USB host)
+2026-12-14T05:08:22.379727+00:00 [c6] [POWER] stage=3
+2026-12-14T05:08:22.498193+00:00 [c6] [UI] screen off: backlight 0%
+2026-12-14T05:08:32.379045+00:00 [c6] [POWER] stage=4
+2026-12-14T05:08:57.203354+00:00 [host] c6 :power-status
+2026-12-14T05:15:22.821778+00:00 [s3] [POWER] screen off (CPU and USB remain awake)

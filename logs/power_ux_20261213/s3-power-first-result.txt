@@ -1,0 +1,33 @@
+[PASS] boot timeline printed [BOOT] since reset: latch 62849058 ms, app start 11 ms, first LED 62849061 ms, first screen 62849559 ms, home 62849609 ms; PWR held at boot=0
+[FAIL] latch held within 1 s of reset {'_latch': 62849058, '_app_start': 11, '_first_LED': 62849061, '_first_screen': 62849559, '_home': 62849609}
+[FAIL] first LED <= 200 ms after the latch {'_latch': 62849058, '_app_start': 11, '_first_LED': 62849061, '_first_screen': 62849559, '_home': 62849609}
+[FAIL] first screen <= 200 ms after the latch {'_latch': 62849058, '_app_start': 11, '_first_LED': 62849061, '_first_screen': 62849559, '_home': 62849609}
+[PASS] PWR not held at a USB reset [BOOT] since reset: latch 62849058 ms, app start 11 ms, first LED 62849061 ms, first screen 62849559 ms, home 62849609 ms; PWR held at boot=0
+[PASS] ESP32-S3, MAC 10:51:db:39:7f:60 [INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60 [INFO] fw 0.2.0, co-op protocol 1.0, config v3/9ed99135 [NET] connected (credentials hidden)
+[PASS] config v3/9ed99135 [INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60 [INFO] fw 0.2.0, co-op protocol 1.0, config v3/9ed99135 [NET] connected (credentials hidden)
+[PASS] idle, latch on, USB host seen [POWER] off=0 backlight=80 timeout=600 idle_ms=2570 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+[PASS] short press shows the power-off hint 
+[PASS] short press does not power off 
+[PASS] serial answers while PWR is held [POWER] off=0 backlight=80 timeout=600 idle_ms=6 screen=home [POWER] pwr=pressed raw=1 latch=1 boot_held=0 injected=1 usb_host=1
+[PASS] release before 2 s cancels 
+[PASS] no power-off on a cancelled hold 
+[PASS] latch still on after cancel [POWER] off=0 backlight=80 timeout=600 idle_ms=376 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1
+[PASS] practice lobby open 
+[PASS] power-off at about 2 s 2.037
+[PASS] latch released while PWR still held [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=coop [POWER] pwr=off_hold raw=1 latch=0 boot_held=0 injected=1 usb_host=1
+[PASS] co-op stopped on power-off 
+[PASS] no repeated power-off while held 
+[PASS] USB power detected after release [POWER] still running 800 ms after release with the latch off: external (USB) power; latch held again (power-off requested 2823 ms ago)
+[PASS] latch on again, key idle [POWER] off=0 backlight=80 timeout=600 idle_ms=37 screen=coop [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1
+[PASS] page back after the notice, screen on [POWER] off=0 backlight=80 timeout=600 idle_ms=4605 screen=coop [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1
+[PASS] exactly one power-off for the press 
+[PASS] screen off (backlight 0) [POWER] off=1 backlight=0 timeout=600 idle_ms=5824 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1
+[PASS] PWR press wakes the screen 
+[PASS] awake at saved brightness [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home [POWER] pwr=wake_hold raw=1 latch=1 boot_held=0 injected=1 usb_host=1
+[PASS] wake press consumed to release 
+[PASS] wake hold never powered off or hinted 
+[PASS] next press is a normal press 
+[PASS] KEY wakes, home not changed [POWER] off=0 backlight=80 timeout=600 idle_ms=609 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1
+[PASS] real key restored, idle, latch on [POWER] off=0 backlight=80 timeout=600 idle_ms=1335 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+[PASS] PWR not physically pressed [KEYS] KEY(A)=0 BOOT(B)=0 PWR=0 (1 = pressed)
+RESULT 29/32 timings={'boot': {'_latch': 62849058, '_app_start': 11, '_first_LED': 62849061, '_first_screen': 62849559, '_home': 62849609}, 'status_reply_during_hold_s': 0.405, 'hold_to_poweroff_s': 2.037, 'release_to_usb_detect_s': 0.837}

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/tangjiang/My project/esp32-s3-085/logs/power_ux_20261213/radio-power-first/scenario.py", line 24, in <module>
+    d=p.Dev(port,str(root/name));d.s.exclusive=True;dev[name]=d
+  File "/Users/tangjiang/My project/esp32-c6/Desk/tools/coop_peer.py", line 138, in __init__
+    self.log = open(os.path.join(outdir, "serial.log"), "ab", buffering=0)
+FileNotFoundError: [Errno 2] No such file or directory: 'logs/power_ux_20261213/radio-power-first/s3/serial.log'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/tangjiang/My project/esp32-s3-085/logs/power_ux_20261213/radio-power-first/scenario.py", line 55, in <module>
+    dev['s3'].send(':wifi\n',.3);dev['c6'].send(':net\n',.3)
+KeyError: 's3'

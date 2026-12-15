@@ -1,0 +1,9 @@
+ the board out of light sleep)
+[help] :led  :ledfx <marker N|progress P|busy|flash ok|flash bad|alert|breathe|off>
+[help] :wifi <hexssid> <hexpass>  :panic  :hang (boot-guard tests)  :fs  :smoke (H3 self-check)
+[help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off
+[help] :crx <mac12> <hex>  (co-op USB test link)
+[NET] connected, ip 192.168.0.108 rssi -52
+[TIME] SNTP sync 1797143893
+[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0
+[BOOT] reset=11 rtc_since_power_valid=0 setup=23377058 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +592 ms

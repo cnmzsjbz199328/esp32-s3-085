@@ -1,0 +1,209 @@
+ree=163868 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163868 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163868 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[POWER] stage=1
+[POWER] stage=2
+[UI] screen off: backlight 0%
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[UI] wake: backlight 80%
+[key] B down (wake only)
+[POWER] stage=0
+[key] B click
+[UI] launcher -> TIMER
+[key] B click
+[UI] launcher -> GAMES
+[key] B click
+[UI] launcher -> APPS
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163872 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[key] A click
+[UI] launcher -> APPS
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=123
+[BOOT] reset=1 rtc_since_power_valid=1 setup=28 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +600 ms
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[POWER] stage=1
+[POWER] stage=2
+[UI] screen off: backlight 0%
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163680 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163720 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[POWER] light sleep held off: USB host attached (screen off; CPU, USB serial and Wi-Fi stay up)
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163672 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163672 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163672 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163672 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163672 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163704 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[TIME] SNTP sync 1797235511
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163672 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140
+[MEM] periodic free=163716 max_alloc=147444 min_free=160620 loop_stack_free=29140

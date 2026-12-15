@@ -1,0 +1,28 @@
+2026-12-14T23:11:42.236798+00:00 [host] {'s3': '/dev/cu.usbmodem21201', 'c6': '/dev/cu.usbmodem211301'}
+2026-12-14T23:11:45.225305+00:00 [host] note r7: C6 after natural light sleep + PLUS wake; user sees backlight on, black screen
+2026-12-14T23:11:45.225387+00:00 [host] c6 :power-status
+2026-12-14T23:11:45.231890+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=2 result=0 cause=7 usb_host=1 last_wake_lit_ms=122
+2026-12-14T23:11:45.231974+00:00 [c6] [BOOT] reset=1 rtc_since_power_valid=1 setup=28 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +600 ms
+2026-12-14T23:11:59.087604+00:00 [host] note exp1: broken panel state; plain screen-off then injected wake (no light sleep)
+2026-12-14T23:11:59.087625+00:00 [host] c6 :power-test off
+2026-12-14T23:11:59.093944+00:00 [c6] [POWER] accelerated test screen off
+2026-12-14T23:11:59.093965+00:00 [c6] [POWER] stage=1
+2026-12-14T23:12:03.187422+00:00 [c6] [MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+2026-12-14T23:12:04.097662+00:00 [c6] [POWER] stage=2
+2026-12-14T23:12:04.214586+00:00 [c6] [UI] screen off: backlight 0%
+2026-12-14T23:12:06.545708+00:00 [host] c6 b
+2026-12-14T23:12:06.675532+00:00 [c6] [UI] wake: backlight 80%
+2026-12-14T23:12:06.675663+00:00 [c6] [key] B click (injected)
+2026-12-14T23:12:06.675714+00:00 [c6] [POWER] stage=0
+2026-12-14T23:12:08.056806+00:00 [host] c6 :power-status
+2026-12-14T23:12:08.063311+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=2 result=0 cause=7 usb_host=1 last_wake_lit_ms=122
+2026-12-14T23:12:08.063393+00:00 [c6] [BOOT] reset=1 rtc_since_power_valid=1 setup=28 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +600 ms
+2026-12-14T23:13:03.188275+00:00 [c6] [MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+2026-12-14T23:14:03.192657+00:00 [c6] [MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+2026-12-14T23:15:03.197593+00:00 [c6] [MEM] periodic free=163668 max_alloc=147444 min_free=160424 loop_stack_free=29140
+2026-12-14T23:16:03.196690+00:00 [c6] [MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+2026-12-14T23:17:03.167635+00:00 [c6] [MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+2026-12-14T23:18:03.158017+00:00 [c6] [MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+2026-12-14T23:19:03.157331+00:00 [c6] [MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+2026-12-14T23:20:03.153990+00:00 [c6] [MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+2026-12-14T23:21:03.156298+00:00 [c6] [MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140

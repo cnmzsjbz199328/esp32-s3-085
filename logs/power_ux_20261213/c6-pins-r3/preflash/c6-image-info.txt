@@ -1,0 +1,48 @@
+esptool v5.7.0
+Image size: 1953792 bytes
+
+ESP32-C6 Image Header
+=====================
+Image version: 1
+Entry point: 0x4080083c
+Segments: 7
+Flash size: 8MB
+Flash freq: 80m
+Flash mode: DIO
+
+ESP32-C6 Extended Image Header
+==============================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 13 (ESP32-C6)
+Minimal chip revision: v0.0, (legacy min_rev = 0)
+Maximal chip revision: v655.35
+
+Segments Information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x57718  0x42170020  0x00000018  DROM, IROM
+      1  0x088d8  0x40800000  0x00057738  DRAM, BYTE_ACCESSIBLE, IRAM
+      2  0x168a00  0x42000020  0x00060018  DROM, IROM
+      3  0x0fc1c  0x408088d8  0x001c8a20  DRAM, BYTE_ACCESSIBLE, IRAM
+      4  0x04918  0x40818500  0x001d8644  DRAM, BYTE_ACCESSIBLE, IRAM
+      5  0x00044  0x50000000  0x001dcf64  RTC_IRAM, RTC_DRAM
+      6  0x00020  0x500000b0  0x001dcfb0  RTC_IRAM, RTC_DRAM
+
+ESP32-C6 Image Footer
+=====================
+Checksum: 0x31 (valid)
+Validation hash: 4bcfc6ca6de93c9baeab406eecf22564be41a9958f6bc8bfb16c73a78cb094ee (valid)
+
+Application Information
+=======================
+Project name: arduino-lib-builder
+App version: idf-master-113-gee57070
+Compile time: Dec 12 2026 07:59:57
+ELF file SHA256: 2952ee32b577866e5ed4ef67e12f7289f6392993d9aac1105c760c777a2d7f92
+ESP-IDF: v5.5.5
+Minimal eFuse block revision: 0.0
+Maximal eFuse block revision: 0.99
+MMU page size: 64 KB
+Secure version: 0

@@ -1,0 +1,18 @@
+2026-12-13T23:17:37.965172+00:00 [host] {'s3': '/dev/cu.usbmodem21201', 'c6': '/dev/cu.usbmodem211301'}
+2026-12-13T23:17:37.971497+00:00 [c6] help] :led  :ledfx <marker N|progress P|busy|flash ok|flash bad|alert|breathe|off>
+2026-12-13T23:17:37.971531+00:00 [c6] [help] :wifi <hexssid> <hexpass>  :panic  :hang (boot-guard tests)  :fs  :smoke (H3 self-check)
+2026-12-13T23:17:37.971540+00:00 [c6] [help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off
+2026-12-13T23:17:37.971548+00:00 [c6] [help] :crx <mac12> <hex>  (co-op USB test link)
+2026-12-13T23:17:37.971555+00:00 [c6] [NET] connected, ip 192.168.0.102 rssi -54
+2026-12-13T23:17:37.971561+00:00 [c6] [TIME] SNTP sync 1797203843
+2026-12-13T23:17:38.404320+00:00 [host] c6 :power-status
+2026-12-13T23:17:38.404422+00:00 [host] s3 :power-status
+2026-12-13T23:17:38.410890+00:00 [s3] [POWER] off=0 backlight=80 timeout=600 idle_ms=31128 screen=home
+2026-12-13T23:17:38.410953+00:00 [s3] [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+2026-12-13T23:17:38.410971+00:00 [s3] [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+2026-12-13T23:17:38.411028+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0
+2026-12-13T23:17:38.411045+00:00 [c6] [BOOT] reset=1 rtc_since_power_valid=1 setup=28 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +592 ms
+2026-12-13T23:17:42.419733+00:00 [host] c6 :info
+2026-12-13T23:17:42.426267+00:00 [c6] [help] unknown command ':info'
+2026-12-13T23:17:45.432887+00:00 [host] quit
+2026-12-13T23:17:45.439476+00:00 [host] capture ended

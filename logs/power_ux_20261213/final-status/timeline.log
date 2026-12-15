@@ -1,0 +1,20 @@
+2026-12-15T00:11:51.268020+00:00 [host] {'s3': '/dev/cu.usbmodem21201', 'c6': '/dev/cu.usbmodem211301'}
+2026-12-15T00:11:52.744392+00:00 [host] s3 :power-status
+2026-12-15T00:11:52.744530+00:00 [host] c6 :power-status
+2026-12-15T00:11:52.751578+00:00 [s3] [POWER] off=1 backlight=0 timeout=600 idle_ms=68789711 screen=home
+2026-12-15T00:11:52.751653+00:00 [s3] [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+2026-12-15T00:11:52.751675+00:00 [s3] [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+2026-12-15T00:11:52.751778+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=5 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00
+2026-12-15T00:11:52.751797+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=70281289 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +594 ms
+2026-12-15T00:11:55.762961+00:00 [host] reopen c6
+2026-12-15T00:11:56.066863+00:00 [host] c6 port reopened
+2026-12-15T00:11:57.274936+00:00 [host] c6 :power-status
+2026-12-15T00:11:57.275019+00:00 [host] c6 :net
+2026-12-15T00:11:57.275060+00:00 [host] s3 :info
+2026-12-15T00:11:57.281416+00:00 [s3] [INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60
+2026-12-15T00:11:57.281471+00:00 [s3] [INFO] fw 0.2.0, co-op protocol 1.0, config v3/9ed99135
+2026-12-15T00:11:57.281523+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=5 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00
+2026-12-15T00:11:57.281542+00:00 [c6] [BOOT] reset=11 rtc_since_power_valid=0 setup=70281289 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +594 ms
+2026-12-15T00:11:57.281561+00:00 [c6] [NET] state connected ip 192.168.0.110 ssid 'Laban' ap off err ''
+2026-12-15T00:12:00.285869+00:00 [host] quit
+2026-12-15T00:12:00.293469+00:00 [host] capture ended

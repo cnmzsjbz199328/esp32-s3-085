@@ -1,0 +1,23 @@
+       0 ms | ESP-ROM:esp32s3-20210327
+       0 ms | Build:Mar 27 2021
+       0 ms | rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+       0 ms | Saved PC:0x4037af02
+       0 ms | SPIWP:0xee
+       0 ms | mode:DIO, clock div:1
+       0 ms | load:0x3fce2820,len:0x10cc
+       0 ms | load:0x403c8700,len:0xc2c
+       0 ms | load:0x403cb700,len:0x30b0
+       0 ms | entry 0x403c88b8
+     681 ms | [NET] connecting (credentials hidden)
+     681 ms | 
+     681 ms | [BOOT] Star Relay S3 0.2.0, reset 11
+     681 ms | [INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60
+     681 ms | [INFO] fw 0.2.0, co-op protocol 1.0, config v3/9ed99135
+     681 ms | [MEM] ready free=234552 max_alloc=192500 min_free=234108 psram_free=8348520 loop_stack_free=5560
+     681 ms | [BOOT] ready in 549 ms
+     686 ms | [help] keys: a/b click, A/B long, d/u = A down/up, D/U = B down/up; s screenshot, m memory, h help
+     686 ms | [help] :home  :info  :keys  :lcdcal  :led  :ledfx <marker N|progress P|flash ok|flash bad|off>
+     686 ms | [help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off
+     686 ms | [help] :crx <mac12> <hex>  (co-op USB test link)
+    3005 ms | [NET] connected (credentials hidden)
+    5009 ms | [POWER] off=0 backlight=80 timeout=600 idle_ms=4326 screen=home

@@ -1,0 +1,14 @@
+PASS remembered real-radio pair starts {'s3': {'seq': 2, 'ms': 1023, 'frames': 31, 'render_max_us': 2043, 'flush_max_us': 8222, 'key_lat_max_ms': 0, 'level': 0, 'paused': 1, 'phase_name': 'playing', 'host': 1, 'slot': 0,
+PASS same session and epoch {'s3': {'seq': 2, 'ms': 1023, 'frames': 31, 'render_max_us': 2043, 'flush_max_us': 8222, 'key_lat_max_ms': 0, 'level': 0, 'paused': 1, 'phase_name': 'playing', 'host': 1, 'slot': 0, 'epoch': 2
+PASS stable slot S3 Nova / C6 Echo 
+PASS s3 actual screenshot 
+PASS c6 actual screenshot 
+PASS S3 Nova local / Echo partner 
+PASS C6 Echo local / Nova partner 
+PASS same physical hero on opposite viewpoints 
+PASS both actually receive radio packets {'s3': {'seq': 2, 'ms': 1023, 'frames': 31, 'render_max_us': 2043, 'flush_max_us': 8222, 'key_lat_max_ms': 0, 'level': 0, 'paused': 1, 'phase_name': 'playing', 'host': 1, 'slot': 
+PASS pause stays synchronized {'s3': {'host': 1, 'slot': 0, 'epoch': 3, 'session': 3272596973, 'link_lost': 0, 'rtt': 0, 'off': 0, 'level': 0, 'seg': 0, 'attempt': 0, 'charge': 0, 'resolved': 0, 'peers': 1, 'phase_name':
+PASS S3 power-off stops co-op once 
+PASS C6 leaves the session after S3 power-off ended
+PASS S3 on USB: latch held again 
+PASS no autoplay or duo clear 

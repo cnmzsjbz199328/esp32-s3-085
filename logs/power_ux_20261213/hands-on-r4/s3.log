@@ -1,0 +1,20 @@
+ff requested 1125 ms ago)
+[POWER] off=0 backlight=80 timeout=600 idle_ms=122271 screen=home
+[POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[POWER] PWR short press: hint shown
+[POWER] PWR short press: hint shown
+[POWER] PWR short press: hint shown
+[POWER] PWR released before 2 s: power-off cancelled
+[POWER] PWR released before 2 s: power-off cancelled
+[POWER] PWR held 2 s: co-op stopped, LEDs off, latch released; waiting for release
+[POWER] still running 800 ms after release with the latch off: external (USB) power; latch held again (power-off requested 1095 ms ago)
+[POWER] screen off (CPU and USB remain awake)
+[POWER] awake (screen only)
+[POWER] PWR: screen on; this press is consumed until release
+[POWER] PWR released (consumed press ended)
+[POWER] PWR short press: hint shown
+[key] B click
+[key] B click
+[POWER] PWR released before 2 s: power-off cancelled
+[POWER] screen off (CPU and USB remain awake)

@@ -1,0 +1,8 @@
+2026-12-14T23:11:42.236671+00:00 {'s3': '/dev/cu.usbmodem21201', 'c6': '/dev/cu.usbmodem211301'}
+2026-12-14T23:11:45.225160+00:00 note r7: C6 after natural light sleep + PLUS wake; user sees backlight on, black screen
+2026-12-14T23:11:45.225359+00:00 c6 :power-status
+2026-12-14T23:11:59.087571+00:00 note exp1: broken panel state; plain screen-off then injected wake (no light sleep)
+2026-12-14T23:11:59.087618+00:00 c6 :power-test off
+2026-12-14T23:12:06.545593+00:00 c6 b
+2026-12-14T23:12:08.056726+00:00 c6 :power-status
+2026-12-14T23:21:33 capture stopped by agent for the C6 pre-flash checks and app0 write (fix 82c8915). Observations in this run: exp1 plain screen-off + injected wake kept the black picture; a short (<0.5 s) C6 PWR press on USB had no effect (no reset, no port loss).

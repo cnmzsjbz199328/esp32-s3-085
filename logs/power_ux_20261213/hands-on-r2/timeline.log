@@ -1,0 +1,8 @@
+2026-12-13T12:03:43.929872+00:00 [host] {'s3': '/dev/cu.usbmodem21201', 'c6': '/dev/cu.usbmodem211301'}
+2026-12-13T12:03:46.219118+00:00 [host] s3 :power-status
+2026-12-13T12:03:46.219161+00:00 [host] c6 :power-status
+2026-12-13T12:03:46.225527+00:00 [s3] [POWER] off=0 backlight=80 timeout=600 idle_ms=162153 screen=home
+2026-12-13T12:03:46.225575+00:00 [s3] [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+2026-12-13T12:03:46.225586+00:00 [s3] [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+2026-12-13T12:11:04.074995+00:00 [s3] [POWER] screen off (CPU and USB remain awake)
+2026-12-13T13:33:43.917923+00:00 [host] capture ended

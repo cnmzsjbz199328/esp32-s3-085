@@ -1,0 +1,3 @@
+[INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60
+[INFO] fw 0.2.0, co-op protocol 1.0, config v3/9ed99135
+[POWER] off=0 backlight=80 timeout=600 idle_ms=318177 screen=home

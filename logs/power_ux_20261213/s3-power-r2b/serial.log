@@ -1,0 +1,128 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037af02
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10cc
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x30b0
+entry 0x403c88b8
+[NET] connecting (credentials hidden)
+
+[BOOT] Star Relay S3 0.2.0, reset 11
+[INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60
+[INFO] fw 0.2.0, co-op protocol 1.0, config v3/9ed99135
+[MEM] ready free=234324 max_alloc=192500 min_free=234076 psram_free=8348520 loop_stack_free=5160
+[BOOT] ready in 340 ms (app start-up 11 ms before setup)
+[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[help] keys: a/b click, A/B long, d/u = A down/up, D/U = B down/up; s screenshot, m memory, h help
+[help] :home  :info  :keys  :lcdcal  :led  :ledfx <marker N|progress P|flash ok|flash bad|off>
+[help] :power-status  :power-test  :pwr down|up|real (test hook)  :settings [field value]
+[help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off
+[help] :crx <mac12> <hex>  (co-op USB test link)
+[host] :info
+[INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60
+[INFO] fw 0.2.0, co-op protocol 1.0, config v3/9ed99135
+[NET] connected (credentials hidden)
+[host] :power-status
+[POWER] off=0 backlight=80 timeout=600 idle_ms=2559 screen=home
+[POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[host] :pwr down
+[POWER] PWR injected down (serial test hook, not a physical press)
+[host] :pwr up
+[POWER] PWR injected up (serial test hook, not a physical press)
+[POWER] PWR short press: hint shown
+
+[SHOT] END
+[host] :pwr down
+[POWER] PWR injected down (serial test hook, not a physical press)
+
+[SHOT] END
+[host] :power-status
+[POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home
+[POWER] pwr=pressed raw=1 latch=1 boot_held=0 injected=1 usb_host=1
+[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[host] :pwr up
+[POWER] PWR injected up (serial test hook, not a physical press)
+[POWER] PWR released before 2 s: power-off cancelled
+[host] :power-status
+[POWER] off=0 backlight=80 timeout=600 idle_ms=376 screen=home
+[POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1
+[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[host] :coop practice
+[COOP] start mode=practice self=10:51:db:39:7f:60 proto=1.0 config=v3/9ed99135 fw=s3-0.2.0
+[COOP] journey off
+[COOP] phase discover -> inviting epoch=0 host=0
+[COOP] note pair_confirmed a=0 b=0 epoch=1
+[COOP] phase inviting -> lobby epoch=1 host=0
+[host] :pwr down
+[POWER] PWR injected down (serial test hook, not a physical press)
+[COOP] status mode=off phase=ended host=0 slot=1 epoch=1 session=3930651344 link_lost=0 rtt=11 off=-1 level=0 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=12 tx=10 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/0 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=0 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=0 tx_ok=22 tx_fail=0 tx_err=0 peers=0 starts=1 stops=1 radio_lent=0
+[COOP] stop mode=practice why="power off" tx=10 rx=12 retx=0 sync=0 link_lost=0 hash=0/0
+[POWER] PWR held 2 s: co-op stopped, LEDs off, latch released; waiting for release
+[host] :power-status
+[POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=coop
+[POWER] pwr=off_hold raw=1 latch=0 boot_held=0 injected=1 usb_host=1
+[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+
+[SHOT] END
+[host] :pwr up
+[POWER] PWR injected up (serial test hook, not a physical press)
+[POWER] still running 800 ms after release with the latch off: external (USB) power; latch held again (power-off requested 2832 ms ago)
+[host] :power-status
+[POWER] off=0 backlight=80 timeout=600 idle_ms=47 screen=coop
+[POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1
+[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+
+[SHOT] END
+
+[SHOT] END
+[host] :power-status
+[POWER] off=0 backlight=80 timeout=600 idle_ms=4593 screen=coop
+[POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1
+[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[host] :home
+[host] :power-test
+[POWER] screen off (CPU and USB remain awake)
+[host] :power-status
+[POWER] off=1 backlight=0 timeout=600 idle_ms=5811 screen=home
+[POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1
+[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[host] :pwr down
+[POWER] PWR injected down (serial test hook, not a physical press)
+[POWER] awake (screen only)
+[POWER] PWR: screen on; this press is consumed until release
+[host] :power-status
+[POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home
+[POWER] pwr=wake_hold raw=1 latch=1 boot_held=0 injected=1 usb_host=1
+[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[host] :pwr up
+[POWER] PWR injected up (serial test hook, not a physical press)
+[POWER] PWR released (consumed press ended)
+[host] :pwr down
+[POWER] PWR injected down (serial test hook, not a physical press)
+[host] :pwr up
+[POWER] PWR injected up (serial test hook, not a physical press)
+[POWER] PWR short press: hint shown
+[host] :power-test
+[POWER] screen off (CPU and USB remain awake)
+[host] a
+[POWER] awake (screen only)
+[host] :power-status
+[POWER] off=0 backlight=80 timeout=600 idle_ms=625 screen=home
+[POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1
+[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[host] :pwr real
+[POWER] PWR back to the real key (serial test hook, not a physical press)
+[host] :power-status
+[POWER] off=0 backlight=80 timeout=600 idle_ms=1334 screen=home
+[POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[host] :keys
+[KEYS] KEY(A)=0 BOOT(B)=0 PWR=0 (1 = pressed)
+
+[SHOT] END

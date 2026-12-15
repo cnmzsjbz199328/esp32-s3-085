@@ -1,0 +1,11 @@
+[COOP] status mode=off phase=idle host=0 slot=0 epoch=0 session=0 link_lost=0 rtt=0 off=0 level=0 seg=0 attempt=0 charge=0 resolved=0 peers=0
+[COOP] stats rx=0 tx=0 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/0 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=0 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=0 tx_ok=0 tx_fail=0 tx_err=0 peers=0 starts=0 stops=0 radio_lent=0
+[NET] state connected ip 192.168.0.108 ssid 'Laban' ap off err ''
+[SMOKE] BEGIN fw=0.1.0 uptime_s=497
+[SMOKE] PASS boot reset=power-on streak=0 safe_mode=0 reset_failed=0
+[SMOKE] PASS appfs total=3014656 used=163840 free=2850816 (need >= 65536 free)
+[SMOKE] PASS settings schema=2 brightness=80 countdown_s=300 tz_name=Australia/Adelaide
+[SMOKE] PASS builtins desk.dino=1.1.0 desk.plane=1.1.0
+[APP desk.dino] best 2064
+[RT] start desk.dino 1.1.0: ok init=69080 us mem=46621/98304 heap 163960 -> 101092

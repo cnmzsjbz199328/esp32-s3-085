@@ -1,0 +1,179 @@
+{
+ "passed": 32,
+ "total": 32,
+ "timings": {
+  "boot": {
+   "reset": 11,
+   "rtc_valid": 0,
+   "latch": 63072714,
+   "led": 3,
+   "screen": 292,
+   "home": 341
+  },
+  "status_reply_during_hold_s": 0.407,
+  "hold_to_poweroff_s": 2.063,
+  "release_to_usb_detect_s": 0.85
+ },
+ "results": [
+  {
+   "name": "boot timeline printed",
+   "ok": true,
+   "detail": "[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0"
+  },
+  {
+   "name": "boot timeline parsed",
+   "ok": true,
+   "detail": "[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0"
+  },
+  {
+   "name": "first LED <= 200 ms after the latch",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "name": "first screen <= 300 ms after the latch (panel needs 120+120 ms)",
+   "ok": true,
+   "detail": "292"
+  },
+  {
+   "name": "PWR not held at a USB reset",
+   "ok": true,
+   "detail": "[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0"
+  },
+  {
+   "name": "ESP32-S3, MAC 10:51:db:39:7f:60",
+   "ok": true,
+   "detail": "[INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60 [INFO] fw 0.2.0, co-op protocol 1.0, config v3/9ed99135 [NET] connected (credentials hidden)"
+  },
+  {
+   "name": "config v3/9ed99135",
+   "ok": true,
+   "detail": "[INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60 [INFO] fw 0.2.0, co-op protocol 1.0, config v3/9ed99135 [NET] connected (credentials hidden)"
+  },
+  {
+   "name": "idle, latch on, USB host seen",
+   "ok": true,
+   "detail": "[POWER] off=0 backlight=80 timeout=600 idle_ms=2559 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0"
+  },
+  {
+   "name": "short press shows the power-off hint",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "short press does not power off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "serial answers while PWR is held",
+   "ok": true,
+   "detail": "[POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home [POWER] pwr=pressed raw=1 latch=1 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0"
+  },
+  {
+   "name": "release before 2 s cancels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no power-off on a cancelled hold",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "latch still on after cancel",
+   "ok": true,
+   "detail": "[POWER] off=0 backlight=80 timeout=600 idle_ms=376 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0"
+  },
+  {
+   "name": "practice lobby open",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "power-off at about 2 s",
+   "ok": true,
+   "detail": "2.063"
+  },
+  {
+   "name": "latch released while PWR still held",
+   "ok": true,
+   "detail": "[POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=coop [POWER] pwr=off_hold raw=1 latch=0 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0"
+  },
+  {
+   "name": "co-op stopped on power-off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no repeated power-off while held",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "USB power detected after release",
+   "ok": true,
+   "detail": "[POWER] still running 800 ms after release with the latch off: external (USB) power; latch held again (power-off requested 2832 ms ago)"
+  },
+  {
+   "name": "latch on again, key idle",
+   "ok": true,
+   "detail": "[POWER] off=0 backlight=80 timeout=600 idle_ms=47 screen=coop [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0"
+  },
+  {
+   "name": "page back after the notice, screen on",
+   "ok": true,
+   "detail": "[POWER] off=0 backlight=80 timeout=600 idle_ms=4593 screen=coop [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0"
+  },
+  {
+   "name": "exactly one power-off for the press",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "screen off (backlight 0)",
+   "ok": true,
+   "detail": "[POWER] off=1 backlight=0 timeout=600 idle_ms=5811 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0"
+  },
+  {
+   "name": "PWR press wakes the screen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "awake at saved brightness",
+   "ok": true,
+   "detail": "[POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home [POWER] pwr=wake_hold raw=1 latch=1 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0"
+  },
+  {
+   "name": "wake press consumed to release",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "wake hold never powered off or hinted",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "next press is a normal press",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "KEY wakes, home not changed",
+   "ok": true,
+   "detail": "[POWER] off=0 backlight=80 timeout=600 idle_ms=625 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0"
+  },
+  {
+   "name": "real key restored, idle, latch on",
+   "ok": true,
+   "detail": "[POWER] off=0 backlight=80 timeout=600 idle_ms=1334 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0"
+  },
+  {
+   "name": "PWR not physically pressed",
+   "ok": true,
+   "detail": "[KEYS] KEY(A)=0 BOOT(B)=0 PWR=0 (1 = pressed)"
+  }
+ ]
+}

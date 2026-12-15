@@ -1,0 +1,34 @@
+       0 ms | ESP-ROM:esp32c6-20220919
+       0 ms | Build:Sep 19 2022
+       0 ms | rst:0x15 (USB_UART_HPSYS),boot:0xd (SPI_FAST_FLASH_BOOT)
+       0 ms | Saved PC:0x40806c5e
+       0 ms | SPIWP:0xee
+       0 ms | mode:DIO, clock div:2
+       0 ms | load:0x40875730,len:0x1278
+       0 ms | load:0x4086b910,len:0xc58
+       0 ms | load:0x4086e610,len:0x31c0
+       0 ms | entry 0x4086b910
+     679 ms | [OTA] running app0 (undefined)
+     679 ms | 
+     679 ms | [BOOT] C6 Desk 0.1.0, reset: usb, streak 0
+     679 ms | [BOOT] running from app0 @0x010000
+     684 ms | [MEM] boot free=259220 max_alloc=241652 min_free=259116 loop_stack_free=30448
+     761 ms | [FS] total=3014656 used=163840
+     765 ms | [TIME] kept across reset: 1797121836
+     833 ms | [UI] 4 apps installed
+     911 ms | [NET] connecting to 'Laban'
+     916 ms | [WEB] listening on :80
+     916 ms | [TIMER] restore=rtc unknown=0 left_us=300000000
+     916 ms | [MEM] ready free=171712 max_alloc=155636 min_free=171712 loop_stack_free=29140
+     916 ms | [BOOT] ready in 601 ms
+     916 ms | [help] keys: a/b click, A/B long, d/u = A down/up, D/U = B down/up
+     916 ms | [help] s screenshot, m memory, l list apps, p perf now, h help
+     916 ms | [help] :launch <id>  :stop  :home  :uninstall <id> [keep]  :addtoken <sha256hex>
+     920 ms | [help] :power-status  :power-test off|sleep (accelerated, sleep uses 2s timer wake)
+     920 ms | [help] :led  :ledfx <marker N|progress P|busy|flash ok|flash bad|alert|breathe|off>
+     920 ms | [help] :wifi <hexssid> <hexpass>  :panic  :hang (boot-guard tests)  :fs  :smoke (H3 self-check)
+     920 ms | [help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off
+     920 ms | [help] :crx <mac12> <hex>  (co-op USB test link)
+    3339 ms | [NET] connected, ip 192.168.0.108 rssi -56
+    3835 ms | [TIME] SNTP sync 1797121851
+    8008 ms | [POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0

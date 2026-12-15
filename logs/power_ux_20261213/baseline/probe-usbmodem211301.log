@@ -1,0 +1,14 @@
+ap|ready|autoplay on|off
+[help] :crx <mac12> <hex>  (co-op USB test link)
+[NET] connected, ip 192.168.0.108 rssi -52
+[TIME] SNTP sync 1797120973
+[MEM] periodic free=163896 max_alloc=147444 min_free=160724 loop_stack_free=29156
+[MEM] periodic free=163928 max_alloc=147444 min_free=158924 loop_stack_free=29156
+[MEM] periodic free=163960 max_alloc=147444 min_free=158924 loop_stack_free=29156
+[MEM] periodic free=163960 max_alloc=147444 min_free=158924 loop_stack_free=29156
+[MEM] periodic free=163960 max_alloc=147444 min_free=158924 loop_stack_free=29156
+[MEM] periodic free=163960 max_alloc=147444 min_free=158924 loop_stack_free=29156
+[MEM] periodic free=163960 max_alloc=147444 min_free=158924 loop_stack_free=29156
+[MEM] periodic free=163960 max_alloc=147444 min_free=158924 loop_stack_free=29156
+[help] unknown command ':info'
+[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0

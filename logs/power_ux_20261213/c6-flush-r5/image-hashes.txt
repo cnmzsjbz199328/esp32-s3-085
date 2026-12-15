@@ -1,0 +1,3 @@
+01ebf12efd08e4ca5240b1278905b48c6f33b85255e97e8428b6fa98704dfaa9  build/DeskOS/DeskOS.ino.bin
+654baea18131045d7a14fb96c2900c4872356be7c89b03d004ed8eb9adbab7e9  build/DeskOS/DeskOS.ino.partitions.bin
+01ebf12efd08e4ca5240b1278905b48c6f33b85255e97e8428b6fa98704dfaa9  build/backup/power_ux_20261215_c6_flush/app0_readback.bin

@@ -1,0 +1,8 @@
+{
+ "board": "c6",
+ "port": "/dev/cu.usbmodem211301",
+ "chip_id_ok": false,
+ "mac": null,
+ "backup_ok": false,
+ "backup_sha256": null
+}

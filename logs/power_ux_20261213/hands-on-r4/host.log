@@ -1,0 +1,24 @@
+2026-12-14T04:57:49.356763+00:00 {'s3': '/dev/cu.usbmodem21201', 'c6': '/dev/cu.usbmodem211301'}
+2026-12-14T04:57:52.244477+00:00 note step1 S3 on USB: short press, 1 s hold, 3 s hold (Chinese prompt)
+2026-12-14T04:57:52.244537+00:00 s3 :home
+2026-12-14T04:57:52.244571+00:00 s3 :power-status
+2026-12-14T04:57:52.244629+00:00 c6 :power-status
+2026-12-14T04:59:24.079029+00:00 c6 port lost: SerialException('read failed: [Errno 6] Device not configured')
+2026-12-14T04:59:25.087020+00:00 c6 port reopened
+2026-12-14T05:02:07.890620+00:00 note user: C6 was dark before the 15:29 press; user pressed PLUS once and the screen lit; log shows a power-on reset (reset=1), not a light-sleep wake
+2026-12-14T05:02:07.890707+00:00 note user: S3 USB a/b/c presses all as expected
+2026-12-14T05:02:07.890724+00:00 c6 :power-status
+2026-12-14T05:02:07.890758+00:00 note step2 S3 dark-screen PWR hold 3 s must only wake
+2026-12-14T05:02:07.890771+00:00 s3 :power-test
+2026-12-14T05:02:12.566274+00:00 note c6 sleep loop: forced sleep 60 s, re-armed after each timer wake until a key wake
+2026-12-14T05:02:12.566324+00:00 c6 :power-test sleep 60
+2026-12-14T05:04:50.226525+00:00 c6 port lost: SerialException('read failed: [Errno 6] Device not configured')
+2026-12-14T05:05:03.264665+00:00 c6 port reopened
+2026-12-14T05:06:33.536739+00:00 note user: S3 dark-screen 3 s hold only woke the screen (as expected); C6 PLUS press while dark: "directly back to desktop"; user says the 15:29 press may have hit PWR
+2026-12-14T05:06:33.536795+00:00 note c6 forced sleep 60 s never woke by timer; port lost 05:04:50 then fresh boot output
+2026-12-14T05:06:33.536810+00:00 c6 :power-status
+2026-12-14T05:06:33.612295+00:00 note c6 sleep loop: C6 rebooted, loop stopped
+2026-12-14T05:08:22.373293+00:00 note sleep-step: forced light sleep 2 s with the port held open
+2026-12-14T05:08:22.373361+00:00 c6 :power-test sleep 2
+2026-12-14T05:08:57.203298+00:00 c6 :power-status
+capture stopped by agent at 05:36:43 UTC to reopen the C6 port (C6 silent since 05:08:32 after a forced 2 s sleep; user PLUS press at ~05:35 changed the LEDs, screen stayed dark). Continued in hands-on-r5.

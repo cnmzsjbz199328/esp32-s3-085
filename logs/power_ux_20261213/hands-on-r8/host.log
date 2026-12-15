@@ -1,0 +1,17 @@
+2026-12-14T23:22:41.251992+00:00 {'s3': '/dev/cu.usbmodem21201', 'c6': '/dev/cu.usbmodem211301'}
+2026-12-14T23:22:44.231270+00:00 note r8: C6 now runs 82c8915 (app e98875e4, written + read back); first check before any sleep
+2026-12-14T23:22:44.231374+00:00 c6 :power-status
+2026-12-14T23:22:56.993952+00:00 note fix-check1: forced 2 s light sleep with timer wake; user then checks the picture
+2026-12-14T23:22:56.994005+00:00 c6 :power-test sleep 2
+2026-12-14T23:23:07.102542+00:00 c6 port lost: SerialException('read failed: [Errno 6] Device not configured')
+2026-12-14T23:23:10.122244+00:00 c6 port reopened
+2026-12-14T23:23:12.999812+00:00 reopen c6
+2026-12-14T23:23:13.308599+00:00 c6 port reopened
+2026-12-14T23:23:15.014938+00:00 c6 :power-status
+2026-12-14T23:24:12.329191+00:00 note user (fix-check1): after the forced 2 s sleep the C6 shows the desktop normally ("现在看见主界面了"); user is leaving, no further hands-on
+2026-12-14T23:24:12.329263+00:00 c6 :power-status
+2026-12-14T23:24:46.600707+00:00 note C6 web /api/info answers at 23:24:42 (online true): CPU and Wi-Fi alive, only USB serial silent
+2026-12-14T23:24:46.600762+00:00 reopen c6
+2026-12-14T23:24:46.908965+00:00 c6 port reopened
+2026-12-14T23:24:48.613843+00:00 c6 :power-status
+2026-12-14T23:28:16 capture stopped by agent for the next C6 app0 write (ffc6481 keep-mask diagnostic). State at stop: C6 serial silent since the 23:23:07 sleep (port dropped at sleep entry, re-enumerated after the wake, two reopens without reply); web /api/info answered online=true; user saw the desktop.

@@ -1,0 +1,5 @@
+2026-12-13T23:18:12.746372+00:00 {'s3': '/dev/cu.usbmodem21201', 'c6': '/dev/cu.usbmodem211301'}
+2026-12-13T23:18:16.566691+00:00 note step1 S3 on USB: short press, 1 s hold, 3 s hold
+2026-12-13T23:18:16.566836+00:00 s3 :home
+2026-12-13T23:18:16.566920+00:00 s3 :power-status
+2026-12-14T02:16:32.750939+00:00 capture ended

@@ -1,0 +1,2 @@
+cd17bc0ddedb86215eaf6eeed6f80666cfece33e6b57cc6bdf60a2a2ca7abc1e  /Users/tangjiang/My project/esp32-c6/build/DeskOS-power-r1/DeskOS.ino.bin
+70be59b17766ccf98df8a3aec038bdb140fdb23bfda7a39df81bb191ca09aa12  build/StarRelayS3-power-r1/StarRelayS3.ino.bin

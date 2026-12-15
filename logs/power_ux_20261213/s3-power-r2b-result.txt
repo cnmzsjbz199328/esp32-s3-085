@@ -1,0 +1,33 @@
+[PASS] boot timeline printed [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[PASS] boot timeline parsed [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[PASS] first LED <= 200 ms after the latch 3
+[PASS] first screen <= 300 ms after the latch (panel needs 120+120 ms) 292
+[PASS] PWR not held at a USB reset [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[PASS] ESP32-S3, MAC 10:51:db:39:7f:60 [INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60 [INFO] fw 0.2.0, co-op protocol 1.0, config v3/9ed99135 [NET] connected (credentials hidden)
+[PASS] config v3/9ed99135 [INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60 [INFO] fw 0.2.0, co-op protocol 1.0, config v3/9ed99135 [NET] connected (credentials hidden)
+[PASS] idle, latch on, USB host seen [POWER] off=0 backlight=80 timeout=600 idle_ms=2559 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[PASS] short press shows the power-off hint 
+[PASS] short press does not power off 
+[PASS] serial answers while PWR is held [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home [POWER] pwr=pressed raw=1 latch=1 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[PASS] release before 2 s cancels 
+[PASS] no power-off on a cancelled hold 
+[PASS] latch still on after cancel [POWER] off=0 backlight=80 timeout=600 idle_ms=376 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[PASS] practice lobby open 
+[PASS] power-off at about 2 s 2.063
+[PASS] latch released while PWR still held [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=coop [POWER] pwr=off_hold raw=1 latch=0 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[PASS] co-op stopped on power-off 
+[PASS] no repeated power-off while held 
+[PASS] USB power detected after release [POWER] still running 800 ms after release with the latch off: external (USB) power; latch held again (power-off requested 2832 ms ago)
+[PASS] latch on again, key idle [POWER] off=0 backlight=80 timeout=600 idle_ms=47 screen=coop [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[PASS] page back after the notice, screen on [POWER] off=0 backlight=80 timeout=600 idle_ms=4593 screen=coop [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[PASS] exactly one power-off for the press 
+[PASS] screen off (backlight 0) [POWER] off=1 backlight=0 timeout=600 idle_ms=5811 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[PASS] PWR press wakes the screen 
+[PASS] awake at saved brightness [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home [POWER] pwr=wake_hold raw=1 latch=1 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[PASS] wake press consumed to release 
+[PASS] wake hold never powered off or hinted 
+[PASS] next press is a normal press 
+[PASS] KEY wakes, home not changed [POWER] off=0 backlight=80 timeout=600 idle_ms=625 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=1 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[PASS] real key restored, idle, latch on [POWER] off=0 backlight=80 timeout=600 idle_ms=1334 screen=home [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1 [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[PASS] PWR not physically pressed [KEYS] KEY(A)=0 BOOT(B)=0 PWR=0 (1 = pressed)
+RESULT 32/32 timings={'boot': {'reset': 11, 'rtc_valid': 0, 'latch': 63072714, 'led': 3, 'screen': 292, 'home': 341}, 'status_reply_during_hold_s': 0.407, 'hold_to_poweroff_s': 2.063, 'release_to_usb_detect_s': 0.85}

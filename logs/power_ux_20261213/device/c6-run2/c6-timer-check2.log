@@ -1,0 +1,2 @@
+[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0
+[BOOT] reset=11 rtc_since_power_valid=0 setup=23377058 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +592 ms

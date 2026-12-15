@@ -1,0 +1,7 @@
+2026-12-14T22:59:11.262008+00:00 [host] {'s3': '/dev/cu.usbmodem21201', 'c6': '/dev/cu.usbmodem211301'}
+2026-12-14T22:59:14.171856+00:00 [host] note r6: is the C6 black-screen state persistent since the 2026-12-14 05:08 forced sleep?
+2026-12-14T22:59:14.171898+00:00 [host] c6 :power-status
+2026-12-14T22:59:14.171965+00:00 [host] s3 :power-status
+2026-12-14T22:59:14.178376+00:00 [s3] [POWER] off=1 backlight=0 timeout=600 idle_ms=64431110 screen=home
+2026-12-14T22:59:14.178447+00:00 [s3] [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+2026-12-14T22:59:14.178463+00:00 [s3] [BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0

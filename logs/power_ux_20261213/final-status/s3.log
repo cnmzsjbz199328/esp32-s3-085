@@ -1,0 +1,5 @@
+[POWER] off=1 backlight=0 timeout=600 idle_ms=68789711 screen=home
+[POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+[BOOT] reset=11 rtc_since_power_valid=0 latch=63072714 ms; after latch: first LED +3 ms, first screen +292 ms, home +341 ms; PWR held at boot=0
+[INFO] ESP32-S3 rev 2, 2 cores, flash 8388608 B, psram 8388608 B, sta 10:51:db:39:7f:60
+[INFO] fw 0.2.0, co-op protocol 1.0, config v3/9ed99135

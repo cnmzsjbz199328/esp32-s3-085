@@ -1,0 +1,4 @@
+2026-12-14T05:36:47.937085+00:00 {'s3': '/dev/cu.usbmodem21201', 'c6': '/dev/cu.usbmodem211301'}
+2026-12-14T05:36:50.913537+00:00 note r5: C6 port reopened (no reset) after the r4 silence; is the loop alive?
+2026-12-14T05:36:50.913659+00:00 c6 :power-status
+2026-12-14T08:23:28.000879+00:00 capture ended

@@ -1,0 +1,3 @@
+e98875e4e6f32188040362b2635f83930de9d619401ba8eb0567074730f91316  ../esp32-c6/build/DeskOS/DeskOS.ino.bin
+654baea18131045d7a14fb96c2900c4872356be7c89b03d004ed8eb9adbab7e9  ../esp32-c6/build/DeskOS/DeskOS.ino.partitions.bin
+e98875e4e6f32188040362b2635f83930de9d619401ba8eb0567074730f91316  build/backup/power_ux_20261215_c6_pins/app0_readback.bin

@@ -1,0 +1,5 @@
+[POWER] status stage=0 off=0 backlight=80 sleeps=5 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00
+[BOOT] reset=11 rtc_since_power_valid=0 setup=70281289 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +594 ms
+[POWER] status stage=0 off=0 backlight=80 sleeps=5 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00
+[BOOT] reset=11 rtc_since_power_valid=0 setup=70281289 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +594 ms
+[NET] state connected ip 192.168.0.110 ssid 'Laban' ap off err ''

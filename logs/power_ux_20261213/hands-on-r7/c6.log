@@ -1,0 +1,21 @@
+[POWER] status stage=0 off=0 backlight=80 sleeps=2 result=0 cause=7 usb_host=1 last_wake_lit_ms=122
+[BOOT] reset=1 rtc_since_power_valid=1 setup=28 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +600 ms
+[POWER] accelerated test screen off
+[POWER] stage=1
+[MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+[POWER] stage=2
+[UI] screen off: backlight 0%
+[UI] wake: backlight 80%
+[key] B click (injected)
+[POWER] stage=0
+[POWER] status stage=0 off=0 backlight=80 sleeps=2 result=0 cause=7 usb_host=1 last_wake_lit_ms=122
+[BOOT] reset=1 rtc_since_power_valid=1 setup=28 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +600 ms
+[MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+[MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+[MEM] periodic free=163668 max_alloc=147444 min_free=160424 loop_stack_free=29140
+[MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+[MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+[MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+[MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+[MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140
+[MEM] periodic free=163708 max_alloc=147444 min_free=160424 loop_stack_free=29140

@@ -1,0 +1,246 @@
+[
+ {
+  "t": 0.303,
+  "k": "sent_power_test"
+ },
+ {
+  "text": "[POWER] accelerated test sleep (2s timer wake)",
+  "t": 0.31,
+  "k": "line"
+ },
+ {
+  "text": "[POWER] stage=3",
+  "t": 0.31,
+  "k": "line"
+ },
+ {
+  "present": true,
+  "t": 9.305,
+  "k": "sent_status"
+ },
+ {
+  "text": "[POWER] status stage=3 off=1 backlight=0 sleeps=0 result=-1 cause=0",
+  "t": 9.312,
+  "k": "line"
+ },
+ {
+  "present": true,
+  "t": 9.561,
+  "k": "sent_status"
+ },
+ {
+  "text": "[POWER] status stage=3 off=1 backlight=0 sleeps=0 result=-1 cause=0",
+  "t": 9.566,
+  "k": "line"
+ },
+ {
+  "present": true,
+  "t": 9.813,
+  "k": "sent_status"
+ },
+ {
+  "text": "[POWER] status stage=3 off=1 backlight=0 sleeps=0 result=-1 cause=0",
+  "t": 9.821,
+  "k": "line"
+ },
+ {
+  "present": true,
+  "t": 10.068,
+  "k": "sent_status"
+ },
+ {
+  "text": "[POWER] status stage=3 off=1 backlight=0 sleeps=0 result=-1 cause=0",
+  "t": 10.075,
+  "k": "line"
+ },
+ {
+  "text": "[POWER] stage=4",
+  "t": 10.315,
+  "k": "line"
+ },
+ {
+  "present": true,
+  "t": 10.323,
+  "k": "sent_status"
+ },
+ {
+  "text": "[POWER] light sleep; BOOT/PLUS to wake",
+  "t": 10.35,
+  "k": "line"
+ },
+ {
+  "present": true,
+  "t": 10.58,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 10.835,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 11.093,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 11.349,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 11.601,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 11.856,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 12.113,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 12.365,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 12.617,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 12.874,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 13.127,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 13.381,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 13.637,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 13.893,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 14.148,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 14.402,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 14.653,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 14.904,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 15.161,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 15.418,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 15.67,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 15.923,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 16.174,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 16.428,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 16.682,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 16.94,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 17.197,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 17.451,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 17.706,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 17.962,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 18.218,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 18.474,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 18.732,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 18.987,
+  "k": "sent_status"
+ },
+ {
+  "present": true,
+  "t": 19.239,
+  "k": "sent_status"
+ }
+]

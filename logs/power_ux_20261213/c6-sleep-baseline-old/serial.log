@@ -1,0 +1,9 @@
+[POWER] accelerated test sleep (2s timer wake)
+[POWER] stage=3
+[MEM] periodic free=163960 max_alloc=147444 min_free=99444 loop_stack_free=26112
+[POWER] status stage=3 off=1 backlight=0 sleeps=0 result=-1 cause=0
+[POWER] status stage=3 off=1 backlight=0 sleeps=0 result=-1 cause=0
+[POWER] status stage=3 off=1 backlight=0 sleeps=0 result=-1 cause=0
+[POWER] status stage=3 off=1 backlight=0 sleeps=0 result=-1 cause=0
+[POWER] stage=4
+[POWER] light sleep; BOOT/PLUS to wake

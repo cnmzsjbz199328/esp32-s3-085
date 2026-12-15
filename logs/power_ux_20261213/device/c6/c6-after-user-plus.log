@@ -1,0 +1,77 @@
+e=29140
+[MEM] periodic free=163952 max_alloc=147444 min_free=158960 loop_stack_free=29140
+[MEM] periodic free=163952 max_alloc=147444 min_free=158960 loop_stack_free=29140
+[MEM] periodic free=163952 max_alloc=147444 min_free=158960 loop_stack_free=29140
+[MEM] periodic free=163908 max_alloc=147444 min_free=158960 loop_stack_free=29140
+[MEM] periodic free=163952 max_alloc=147444 min_free=158960 loop_stack_free=29140
+[MEM] periodic free=163952 max_alloc=147444 min_free=158960 loop_stack_free=29140
+[MEM] periodic free=163952 max_alloc=147444 min_free=158960 loop_stack_free=29140
+[MEM] periodic free=163952 max_alloc=147444 min_free=158960 loop_stack_free=29140
+[MEM] periodic free=163952 max_alloc=147444 min_free=158960 loop_stack_free=29140
+[MEM] periodic free=163952 max_alloc=147444 min_free=158960 loop_stack_free=29140
+[MEM] periodic free=163952 max_alloc=147444 min_free=158960 loop_stack_free=29140
+[POWER] stage=3
+[MEM] periodic free=163952 max_alloc=147444 min_free=158960 loop_stack_free=29140
+[POWER] stage=4
+[POWER] light sleep; BOOT/PLUS to wake
+[NET] connecting to 'Laban'
+[POWER] resumed result=0 cause=7
+[UI] wake: backlight 80%
+[key] A down (wake only)
+[POWER] stage=0
+[MEM] periodic free=170716 max_alloc=147444 min_free=158960 loop_stack_free=29140
+[NET] connected, ip 192.168.0.108 rssi -59
+[key] A click
+[UI] launcher -> CLOCK
+[key] A long
+[key] A click
+[key] A click
+[TIMER] action=start mono_us=22428797326 left_us=300000000
+[key] A click
+[TIMER] action=start mono_us=22429014447 left_us=299782879
+[key] A click
+[TIMER] action=start mono_us=22429190339 left_us=299782879
+[key] A long
+[TIMER] action=cancel mono_us=22430684324 left_us=300000000
+[key] A click
+[TIMER] action=start mono_us=22432166325 left_us=300000000
+[key] A click
+[TIMER] action=start mono_us=22432664325 left_us=299502000
+[key] A click
+[TIMER] action=start mono_us=22433112332 left_us=299502000
+[key] A click
+[TIMER] action=start mono_us=22433345346 left_us=299268986
+[key] A click
+[TIMER] action=start mono_us=22433727332 left_us=299268986
+[key] A click
+[TIMER] action=start mono_us=22434015368 left_us=298980950
+[key] A long
+[TIMER] action=cancel mono_us=22434731330 left_us=300000000
+[key] B click
+[TIMER] action=pomodoro mono_us=22436627344 left_us=1500000000
+[key] B click
+[TIMER] action=countdown mono_us=22437047427 left_us=300000000
+[key] A click
+[TIMER] action=start mono_us=22437447325 left_us=300000000
+[key] A click
+[TIMER] action=start mono_us=22437990354 left_us=299456971
+[key] A click
+[TIMER] action=start mono_us=22438550353 left_us=299456971
+[key] A click
+[TIMER] action=start mono_us=22440088332 left_us=297918992
+[key] A click
+[TIMER] action=start mono_us=22440507416 left_us=297918992
+[key] A click
+[TIMER] action=start mono_us=22448531326 left_us=289895082
+[key] A click
+[TIMER] action=start mono_us=22449014338 left_us=289895082
+[key] A click
+[TIMER] action=start mono_us=22449469329 left_us=289440091
+[key] A click
+[TIMER] action=start mono_us=22449902326 left_us=289440091
+[key] A click
+[TIMER] action=start mono_us=22450279326 left_us=289063091
+[key] A click
+[TIMER] action=start mono_us=22450677326 left_us=289063091
+[POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=7
+[NET] state connected ip 192.168.0.108 ssid 'Laban' ap off err ''

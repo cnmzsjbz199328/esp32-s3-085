@@ -1,0 +1,49 @@
+[OTA] running app0 (undefined)
+
+[BOOT] C6 Desk 0.1.0, reset: power-on, streak 0
+[BOOT] running from app0 @0x010000
+[MEM] boot free=259156 max_alloc=241652 min_free=259052 loop_stack_free=30432
+[FS] total=3014656 used=163840
+[UI] 4 apps installed
+[NET] connecting to 'Laban'
+[WEB] listening on :80
+[TIMER] restore=nvs-paused unknown=0 left_us=300000000
+[MEM] ready free=171648 max_alloc=155636 min_free=171576 loop_stack_free=29124
+[BOOT] ready in 597 ms
+[BOOT] app start-up 28 ms before setup
+[BOOT] reset=1 rtc_since_power_valid=1 setup=28 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +597 ms
+[help] keys: a/b click, A/B long, d/u = A down/up, D/U = B down/up
+[help] s screenshot, m memory, l list apps, p perf now, h help
+[help] :launch <id>  :stop  :home  :uninstall <id> [keep]  :addtoken <sha256hex>
+[help] :power-status  :power-test off|sleep [s]|idle-sleep (sleep: forced, timer wake 2s or s;
+[help]   idle-sleep: normal policy, no timer wake; a USB host keeps the board out of light sleep)
+[help] :led  :ledfx <marker N|progress P|busy|flash ok|flash bad|alert|breathe|off>
+[help] :wifi <hexssid> <hexpass>  :panic  :hang (boot-guard tests)  :fs  :smoke (H3 self-check)
+[help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off
+[help] :crx <mac12> <hex>  (co-op USB test link)
+[NET] connected, ip 192.168.0.102 rssi -49
+[TIME] SNTP sync 1797224373
+[MEM] periodic free=163848 max_alloc=147444 min_free=160656 loop_stack_free=29124
+[MEM] periodic free=163848 max_alloc=147444 min_free=160656 loop_stack_free=29124
+[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0
+[BOOT] reset=1 rtc_since_power_valid=1 setup=28 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +597 ms
+[POWER] accelerated test sleep (60s timer wake; forced even with a USB host)
+[POWER] stage=3
+[UI] screen off: backlight 0%
+[POWER] stage=4
+[POWER] light sleep; BOOT/PLUS to wakehelp] :led  :ledfx <marker N|progress P|busy|flash ok|flash bad|alert|breathe|off>
+[help] :wifi <hexssid> <hexpass>  :panic  :hang (boot-guard tests)  :fs  :smoke (H3 self-check)
+[help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off
+[help] :crx <mac12> <hex>  (co-op USB test link)
+[NET] connected, ip 192.168.0.102 rssi -55
+[TIME] SNTP sync 1797224709
+[MEM] periodic free=163848 max_alloc=147444 min_free=160656 loop_stack_free=29140
+[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0
+[BOOT] reset=1 rtc_since_power_valid=1 setup=28 ms; after setup: first LED +3 ms, first screen +363 ms, launcher +600 ms
+[MEM] periodic free=163848 max_alloc=147444 min_free=160656 loop_stack_free=29140
+[MEM] periodic free=163880 max_alloc=147444 min_free=160656 loop_stack_free=29140
+[POWER] accelerated test sleep (2s timer wake; forced even with a USB host)
+[POWER] stage=3
+[UI] screen off: backlight 0%
+[POWER] stage=4
+[POWER] light sleep; BOOT/PLUS to wake

@@ -1,0 +1,6 @@
+1797293448.513 run 0: sleep command
+1797293463.658 run 0: {"run": 0, "wifi_went_down": true, "wake_to_online_s": 3.1}
+1797293467.709 run 1: sleep command
+1797293482.809 run 1: {"run": 1, "wifi_went_down": true, "wake_to_online_s": 3.05}
+1797293486.855 run 2: sleep command
+1797293501.952 run 2: {"run": 2, "wifi_went_down": true, "wake_to_online_s": 3.04}
