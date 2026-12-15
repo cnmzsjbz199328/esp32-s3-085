@@ -1,0 +1,68 @@
+# macOS gave up on the C6 port while the board was in the forced 25 s sleep (power_usb_test step 3, esptool opened the port)
+Timestamp                       Thread     Type        Activity             PID    TTL  
+2026-12-15 22:57:48.361524+1030 0x80f542   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x81: status 0xe0005000 (pipe stalled): 0 bytes transferred
+2026-12-15 22:57:48.361543+1030 0x80f542   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBXHCIPipe: IOUSBHostPipe::abortGated: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x81: aborting 15 requests
+2026-12-15 22:57:48.362921+1030 0xa04f23   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x00: status 0xe0005000 (pipe stalled): 0 bytes transferred
+2026-12-15 22:57:48.363586+1030 0x9f996e   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x00: status 0xe0005000 (pipe stalled): 0 bytes transferred
+2026-12-15 22:57:48.364268+1030 0xa04f23   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x00: status 0xe0005000 (pipe stalled): 0 bytes transferred
+2026-12-15 22:57:48.364938+1030 0x9f996e   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x00: status 0xe0005000 (pipe stalled): 0 bytes transferred
+2026-12-15 22:57:48.407295+1030 0x80f542   Default     0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSB20HubPort@02113000: AppleUSBHostPort::createDevice: failed to create device (0xe00002bc)
+2026-12-15 22:57:48.407301+1030 0x80f542   Default     0x0                  0      0    kernel: (AppleUSBHub) AppleUSB20HubPort@02113000: AppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:48.407381+1030 0x80f542   Default     0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSB20HubPort@02113000: AppleUSBHostPort::terminateDevice: destroying 0x303a/1001/0102 (USB JTAG/serial debug unit): hardware port disabled
+2026-12-15 22:57:48.410777+1030 0xa07bec   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBXHCIPipe: IOUSBHostPipe::abortGated: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x81: aborting 11 requests
+2026-12-15 22:57:48.411405+1030 0xa04f23   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x81: status 0xe0005000 (pipe stalled): 0 bytes transferred
+2026-12-15 22:57:48.411495+1030 0xa04f23   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x81: status 0xe0005000 (pipe stalled): 0 bytes transferred
+2026-12-15 22:57:48.411593+1030 0xa04f23   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x81: status 0xe0005000 (pipe stalled): 0 bytes transferred
+2026-12-15 22:57:48.411626+1030 0x9f996f   Error       0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSBIORequest: AppleUSBIORequest::complete: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x81: status 0xe0005000 (pipe stalled): 0 bytes transferred
+2026-12-15 22:57:49.464190+1030 0x80f542   Default     0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSB20HubPort@02113000: AppleUSBHostPort::createDevice: failed to create device (0xe00002bc)
+2026-12-15 22:57:49.464195+1030 0x80f542   Default     0x0                  0      0    kernel: (AppleUSBHub) AppleUSB20HubPort@02113000: AppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:50.528212+1030 0x80f542   Default     0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSB20HubPort@02113000: AppleUSBHostPort::createDevice: failed to create device (0xe00002bc)
+2026-12-15 22:57:50.528219+1030 0x80f542   Default     0x0                  0      0    kernel: (AppleUSBHub) AppleUSB20HubPort@02113000: AppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:51.602198+1030 0x80f542   Default     0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSB20HubPort@02113000: AppleUSBHostPort::createDevice: failed to create device (0xe00002bc)
+2026-12-15 22:57:51.602207+1030 0x80f542   Default     0x0                  0      0    kernel: (AppleUSBHub) AppleUSB20HubPort@02113000: AppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:52.685817+1030 0x80f542   Default     0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSB20HubPort@02113000: AppleUSBHostPort::createDevice: failed to create device (0xe00002bc)
+2026-12-15 22:57:52.685824+1030 0x80f542   Default     0x0                  0      0    kernel: (AppleUSBHub) AppleUSB20HubPort@02113000: AppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:53.779154+1030 0x80f542   Default     0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSB20HubPort@02113000: AppleUSBHostPort::createDevice: failed to create device (0xe00002bc)
+2026-12-15 22:57:53.779159+1030 0x80f542   Default     0x0                  0      0    kernel: (AppleUSBHub) AppleUSB20HubPort@02113000: AppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:54.883261+1030 0x80f542   Default     0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSB20HubPort@02113000: AppleUSBHostPort::createDevice: failed to create device (0xe00002bc)
+2026-12-15 22:57:54.883271+1030 0x80f542   Default     0x0                  0      0    kernel: (AppleUSBHub) AppleUSB20HubPort@02113000: AppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:55.996632+1030 0x80f542   Default     0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSB20HubPort@02113000: AppleUSBHostPort::createDevice: failed to create device (0xe00002bc)
+2026-12-15 22:57:55.996637+1030 0x80f542   Default     0x0                  0      0    kernel: (AppleUSBHub) AppleUSB20HubPort@02113000: AppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:55.996739+1030 0x80f542   Default     0x0                  0      0    kernel: (IOUSBHostFamily) AppleUSB20HubPort@02113000: AppleUSBHostPort::disconnect: persistent enumeration failures
+# earlier 'disabling port' lines in the last 14 days (shorter forced sleeps recovered)
+Timestamp                       
+2026-12-15 09:53:07.107011+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 09:53:08.164958+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 10:36:54.704893+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 10:36:55.764461+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 10:39:04.618053+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 10:39:05.679695+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 10:55:52.519378+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 10:55:53.578546+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 10:57:02.861114+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 10:57:03.919328+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 11:12:19.611489+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 11:12:20.670855+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 11:47:17.377799+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 11:47:18.438104+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 12:21:54.253069+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 12:21:55.311271+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 12:34:38.977682+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 12:34:40.035848+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 12:37:11.199870+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 12:37:12.257389+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 12:38:09.843444+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 12:38:10.901708+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 12:39:08.558245+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 12:39:09.615126+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 12:40:38.385093+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 12:40:39.444909+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:48.407301+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:49.464195+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:50.528219+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:51.602207+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:52.685824+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:53.779159+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:54.883271+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:55.996637+1030 ppleUSB20HubPort::resetAndCreateDevice: failed to address device, disabling port
+2026-12-15 22:57:55.996739+1030 0: AppleUSBHostPort::disconnect: persistent enumeration failures

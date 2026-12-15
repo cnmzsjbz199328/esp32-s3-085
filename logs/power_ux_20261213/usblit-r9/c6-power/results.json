@@ -1,0 +1,91 @@
+{
+ "passed": 14,
+ "total": 15,
+ "timings": {
+  "boot_after_setup_ms": {
+   "led": 4,
+   "screen": 363,
+   "launcher": 591
+  },
+  "timer_state": "idle",
+  "sleep_isolated_before_first_sleep": "0xbf",
+  "esptool_during_sleep_exit": 2
+ },
+ "results": [
+  {
+   "name": "boot timeline printed",
+   "ok": true,
+   "detail": "[BOOT] reset=11 rtc_since_power_valid=0 setup=115219458 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +591 ms"
+  },
+  {
+   "name": "first LED <= 200 ms after setup",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "name": "Wi-Fi reconnects",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "timer idle (a running timer would also block sleep)",
+   "ok": true,
+   "detail": "timer state=idle"
+  },
+  {
+   "name": "awake, USB host seen",
+   "ok": true,
+   "detail": "[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=1 [BOOT] reset=11 rtc_since_power_valid=0 setup=115219458 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +591 ms"
+  },
+  {
+   "name": "USB host keeps the screen on",
+   "ok": true,
+   "detail": "[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=1 [BOOT] reset=11 rtc_since_power_valid=0 setup=115219458 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +591 ms"
+  },
+  {
+   "name": "idle test opts out of the USB keep-on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sleep held off for the USB host",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no light sleep in 15 s",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "screen-off stage, serial answers",
+   "ok": true,
+   "detail": "[POWER] status stage=2 off=1 backlight=0 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=0 [BOOT] reset=11 rtc_since_power_valid=0 setup=115219458 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +591 ms"
+  },
+  {
+   "name": "esptool connects while idle at screen-off",
+   "ok": true,
+   "detail": "exit 0"
+  },
+  {
+   "name": "fresh boot after esptool (no sleep since)",
+   "ok": true,
+   "detail": "[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=1 [BOOT] reset=11 rtc_since_power_valid=0 setup=115243730 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +591 ms"
+  },
+  {
+   "name": "before any sleep: LCD RST/CS pads set to float in sleep",
+   "ok": true,
+   "detail": "0xbf"
+  },
+  {
+   "name": "forced light sleep entered",
+   "ok": true,
+   "detail": "[POWER] light sleep; BOOT/PLUS to wake"
+  },
+  {
+   "name": "esptool cannot connect during light sleep (old failure mechanism)",
+   "ok": false,
+   "detail": "exit 2"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+[PASS] boot timeline printed [BOOT] reset=11 rtc_since_power_valid=0 setup=115219458 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +591 ms
+[PASS] first LED <= 200 ms after setup 4
+[PASS] Wi-Fi reconnects 
+[PASS] timer idle (a running timer would also block sleep) timer state=idle
+[PASS] awake, USB host seen [POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=1 [BOOT] reset=11 rtc_since_power_valid=0 setup=115219458 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +591 ms
+[PASS] USB host keeps the screen on [POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=1 [BOOT] reset=11 rtc_since_power_valid=0 setup=115219458 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +591 ms
+[PASS] idle test opts out of the USB keep-on 
+[PASS] sleep held off for the USB host 
+[PASS] no light sleep in 15 s 
+[PASS] screen-off stage, serial answers [POWER] status stage=2 off=1 backlight=0 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=0 [BOOT] reset=11 rtc_since_power_valid=0 setup=115219458 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +591 ms
+[PASS] esptool connects while idle at screen-off exit 0
+[PASS] fresh boot after esptool (no sleep since) [POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=1 [BOOT] reset=11 rtc_since_power_valid=0 setup=115243730 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +591 ms
+[PASS] before any sleep: LCD RST/CS pads set to float in sleep 0xbf
+[PASS] forced light sleep entered [POWER] light sleep; BOOT/PLUS to wake
+[FAIL] esptool cannot connect during light sleep (old failure mechanism) exit 2
+RESULT 14/15 timings={'boot_after_setup_ms': {'led': 4, 'screen': 363, 'launcher': 591}, 'timer_state': 'idle', 'sleep_isolated_before_first_sleep': '0xbf', 'esptool_during_sleep_exit': 2}
+Traceback (most recent call last):
+  File "/Users/tangjiang/.venvs/esp32-c6/lib/python3.10/site-packages/serial/serialposix.py", line 322, in open
+    self.fd = os.open(self.portstr, os.O_RDWR | os.O_NOCTTY | os.O_NONBLOCK)
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/cu.usbmodem211301'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/tangjiang/My project/esp32-c6/Desk/test/power_usb_test.py", line 175, in <module>
+    main()
+  File "/Users/tangjiang/My project/esp32-c6/Desk/test/power_usb_test.py", line 131, in main
+    d = peer.Dev(a.port, str(a.outdir))
+  File "/Users/tangjiang/My project/esp32-c6/Desk/tools/coop_peer.py", line 135, in __init__
+    self.s = shot.open_port(port)
+  File "/Users/tangjiang/My project/esp32-c6/SelfTest/tools/serial_screenshot.py", line 33, in open_port
+    s.open()
+  File "/Users/tangjiang/.venvs/esp32-c6/lib/python3.10/site-packages/serial/serialposix.py", line 325, in open
+    raise SerialException(msg.errno, "could not open port {}: {}".format(self._port, msg))
+serial.serialutil.SerialException: [Errno 2] could not open port /dev/cu.usbmodem211301: [Errno 2] No such file or directory: '/dev/cu.usbmodem211301'

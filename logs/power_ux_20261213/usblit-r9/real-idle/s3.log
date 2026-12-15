@@ -1,0 +1,42 @@
+23:04:10 [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home usb_keep_lit=1
+23:04:10 [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+23:04:10 [BOOT] reset=11 rtc_since_power_valid=0 latch=17120920 ms; after latch: first LED +3 ms, first screen +293 ms, home +341 ms; PWR held at boot=0
+23:05:10 [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home usb_keep_lit=1
+23:05:10 [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+23:05:10 [BOOT] reset=11 rtc_since_power_valid=0 latch=17120920 ms; after latch: first LED +3 ms, first screen +293 ms, home +341 ms; PWR held at boot=0
+23:06:10 [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home usb_keep_lit=1
+23:06:10 [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+23:06:10 [BOOT] reset=11 rtc_since_power_valid=0 latch=17120920 ms; after latch: first LED +3 ms, first screen +293 ms, home +341 ms; PWR held at boot=0
+23:07:10 [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home usb_keep_lit=1
+23:07:10 [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+23:07:10 [BOOT] reset=11 rtc_since_power_valid=0 latch=17120920 ms; after latch: first LED +3 ms, first screen +293 ms, home +341 ms; PWR held at boot=0
+23:08:10 [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home usb_keep_lit=1
+23:08:10 [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+23:08:10 [BOOT] reset=11 rtc_since_power_valid=0 latch=17120920 ms; after latch: first LED +3 ms, first screen +293 ms, home +341 ms; PWR held at boot=0
+23:09:10 [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home usb_keep_lit=1
+23:09:10 [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+23:09:10 [BOOT] reset=11 rtc_since_power_valid=0 latch=17120920 ms; after latch: first LED +3 ms, first screen +293 ms, home +341 ms; PWR held at boot=0
+23:10:10 [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home usb_keep_lit=1
+23:10:10 [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+23:10:10 [BOOT] reset=11 rtc_since_power_valid=0 latch=17120920 ms; after latch: first LED +3 ms, first screen +293 ms, home +341 ms; PWR held at boot=0
+23:11:10 [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home usb_keep_lit=1
+23:11:10 [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+23:11:10 [BOOT] reset=11 rtc_since_power_valid=0 latch=17120920 ms; after latch: first LED +3 ms, first screen +293 ms, home +341 ms; PWR held at boot=0
+23:12:10 [POWER] off=0 backlight=80 timeout=600 idle_ms=16 screen=home usb_keep_lit=1
+23:12:10 [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+23:12:10 [BOOT] reset=11 rtc_since_power_valid=0 latch=17120920 ms; after latch: first LED +3 ms, first screen +293 ms, home +341 ms; PWR held at boot=0
+23:13:10 [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home usb_keep_lit=1
+23:13:10 [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+23:13:10 [BOOT] reset=11 rtc_since_power_valid=0 latch=17120920 ms; after latch: first LED +3 ms, first screen +293 ms, home +341 ms; PWR held at boot=0
+23:13:46 [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home usb_keep_lit=1
+23:13:46 [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+23:13:46 [BOOT] reset=11 rtc_since_power_valid=0 latch=17120920 ms; after latch: first LED +3 ms, first screen +293 ms, home +341 ms; PWR held at boot=0
+23:14:46 [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home usb_keep_lit=1
+23:14:46 [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+23:14:46 [BOOT] reset=11 rtc_since_power_valid=0 latch=17120920 ms; after latch: first LED +3 ms, first screen +293 ms, home +341 ms; PWR held at boot=0
+23:15:46 [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home usb_keep_lit=1
+23:15:46 [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+23:15:46 [BOOT] reset=11 rtc_since_power_valid=0 latch=17120920 ms; after latch: first LED +3 ms, first screen +293 ms, home +341 ms; PWR held at boot=0
+23:16:46 [POWER] off=0 backlight=80 timeout=600 idle_ms=5 screen=home usb_keep_lit=1
+23:16:46 [POWER] pwr=idle raw=0 latch=1 boot_held=0 injected=0 usb_host=1
+23:16:46 [BOOT] reset=11 rtc_since_power_valid=0 latch=17120920 ms; after latch: first LED +3 ms, first screen +293 ms, home +341 ms; PWR held at boot=0

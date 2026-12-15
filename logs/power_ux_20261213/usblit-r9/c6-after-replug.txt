@@ -1,0 +1,3 @@
+2026-12-15 23:01:54 ACDT
+[POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+[BOOT] reset=11 rtc_since_power_valid=0 setup=115243730 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +591 ms

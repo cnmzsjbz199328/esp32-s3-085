@@ -1,0 +1,20 @@
+{
+ "board": "s3",
+ "port": "/dev/cu.usbmodem21201",
+ "chip_id_ok": true,
+ "mac": "10:51:db:39:7f:60",
+ "backup_ok": true,
+ "backup_sha256": "665f1f97c894add26db3a13c83637fab24052153aed698750e6ad69fadc0f854",
+ "partition_matches": true,
+ "app0": "0x10000",
+ "app0_size": 3342336,
+ "boot_slot": "seq 1 -> app0",
+ "old_app_sha256": "d532b86d0f1631673bfc80820681715cd0934c72cda29cc4ee21f81c6a47baed",
+ "old_app_matches_expected": true,
+ "new_app_sha256": "a45cb1782e294c51fe314715af2765d4c12222607faf505b56509209c6650109",
+ "new_app_size": 1111248,
+ "new_fits_app0": true,
+ "new_chip_id_ok": true,
+ "old_app_note": "matches the expected previous image",
+ "all_ok": true
+}

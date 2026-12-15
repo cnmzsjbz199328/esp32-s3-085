@@ -1,0 +1,2 @@
+fddf7ddcabdfa6e22b51c87f437e21aa82d17fb75893933b163560c0c84af998  build/usblit/DeskOS.ino.bin
+a45cb1782e294c51fe314715af2765d4c12222607faf505b56509209c6650109  build/StarRelayS3/StarRelayS3.ino.bin

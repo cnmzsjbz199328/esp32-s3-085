@@ -1,0 +1,41 @@
+23:04:10 [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+23:04:10 [BOOT] reset=11 rtc_since_power_valid=0 setup=115539971 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +596 ms
+23:04:30 [MEM] periodic free=163756 max_alloc=147444 min_free=98372 loop_stack_free=26112
+23:05:10 [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+23:05:10 [BOOT] reset=11 rtc_since_power_valid=0 setup=115539971 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +596 ms
+23:05:30 [MEM] periodic free=163820 max_alloc=147444 min_free=98372 loop_stack_free=26112
+23:06:10 [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+23:06:10 [BOOT] reset=11 rtc_since_power_valid=0 setup=115539971 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +596 ms
+23:06:30 [MEM] periodic free=163820 max_alloc=147444 min_free=98372 loop_stack_free=26112
+23:07:10 [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+23:07:10 [BOOT] reset=11 rtc_since_power_valid=0 setup=115539971 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +596 ms
+23:07:30 [MEM] periodic free=163820 max_alloc=147444 min_free=98372 loop_stack_free=26112
+23:08:10 [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+23:08:10 [BOOT] reset=11 rtc_since_power_valid=0 setup=115539971 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +596 ms
+23:08:30 [MEM] periodic free=163820 max_alloc=147444 min_free=98372 loop_stack_free=26112
+23:09:10 [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+23:09:10 [BOOT] reset=11 rtc_since_power_valid=0 setup=115539971 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +596 ms
+23:09:30 [MEM] periodic free=163820 max_alloc=147444 min_free=98372 loop_stack_free=26112
+23:10:10 [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+23:10:10 [BOOT] reset=11 rtc_since_power_valid=0 setup=115539971 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +596 ms
+23:10:30 [MEM] periodic free=163820 max_alloc=147444 min_free=98372 loop_stack_free=26112
+23:11:10 [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+23:11:10 [BOOT] reset=11 rtc_since_power_valid=0 setup=115539971 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +596 ms
+23:11:30 [MEM] periodic free=163820 max_alloc=147444 min_free=98372 loop_stack_free=26112
+23:12:10 [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+23:12:10 [BOOT] reset=11 rtc_since_power_valid=0 setup=115539971 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +596 ms
+23:12:30 [MEM] periodic free=163820 max_alloc=147444 min_free=98372 loop_stack_free=26112
+23:13:10 [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+23:13:10 [BOOT] reset=11 rtc_since_power_valid=0 setup=115539971 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +596 ms
+23:13:30 [MEM] periodic free=163820 max_alloc=147444 min_free=98372 loop_stack_free=26112
+23:13:46 [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+23:13:46 [BOOT] reset=11 rtc_since_power_valid=0 setup=115539971 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +596 ms
+23:14:30 [MEM] periodic free=163820 max_alloc=147444 min_free=98372 loop_stack_free=26112
+23:14:46 [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+23:14:46 [BOOT] reset=11 rtc_since_power_valid=0 setup=115539971 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +596 ms
+23:15:30 [MEM] periodic free=163820 max_alloc=147444 min_free=98372 loop_stack_free=26112
+23:15:46 [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+23:15:46 [BOOT] reset=11 rtc_since_power_valid=0 setup=115539971 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +596 ms
+23:16:30 [MEM] periodic free=163820 max_alloc=147444 min_free=98372 loop_stack_free=26112
+23:16:46 [POWER] status stage=0 off=0 backlight=80 sleeps=1 result=0 cause=4 usb_host=1 last_wake_lit_ms=122 sleep_isolated=0x00 usj_kicks=0 usb_keep_lit=1
+23:16:46 [BOOT] reset=11 rtc_since_power_valid=0 setup=115539971 ms; after setup: first LED +4 ms, first screen +363 ms, launcher +596 ms

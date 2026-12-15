@@ -1,0 +1,10 @@
+esptool v5.7.0
+Serial port /dev/cu.usbmodem211301:
+
+ERROR: A fatal error occurred: Could not open /dev/cu.usbmodem211301, the port is busy or doesn't exist.
+([Errno 2] could not open port /dev/cu.usbmodem211301: [Errno 2] No such file or directory: '/dev/cu.usbmodem211301')
+
+Hint: Check if the port is correct and ESP connected
+
+
+[exit 2]

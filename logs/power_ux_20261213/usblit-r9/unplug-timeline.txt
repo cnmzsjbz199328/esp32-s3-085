@@ -1,0 +1,17 @@
+# Mac power events 23:15-00:15 ACDT (pmset -g log). caffeinate of the real-idle watch ended 23:16:51.
+2026-12-15 23:17:48 +1030 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=active Using AC (Charge:0%) 106 secs  
+2026-12-15 23:19:34 +1030 DarkWake            	DarkWake from Deep Idle [CDNP] : due to smc.sysState.Wake(0x70070000) wifibt SMC.OutboxNotEmpty E_RX_IP_PACKET ARPT/ Using AC (Charge:0%) 45 secs   
+2026-12-15 23:20:19 +1030 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Using AC (Charge:0%) 975 secs  
+2026-12-15 23:36:34 +1030 DarkWake            	DarkWake from Deep Idle [CDNPB] : due to smc.sysState.USBPlugEvent(0x70200000) NUB.SPMI0.SW3 nub-spmi0.0x02 rtc/Maintenance Using AC (Charge:0%) 45 secs   
+2026-12-15 23:37:19 +1030 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Using AC (Charge:0%) 926 secs  
+2026-12-15 23:52:45 +1030 DarkWake            	DarkWake from Deep Idle [CDNPB] : due to smc.sysState.USBPlugEvent(0x70200000) NUB.SPMI0.SW3 nub-spmi0.0x02 rtc/Maintenance Using AC (Charge:0%) 180 secs  
+2026-12-15 23:55:45 +1030 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Using AC (Charge:0%) 911 secs  
+2026-12-16 00:10:56 +1030 DarkWake            	DarkWake from Deep Idle [CDNPB] : due to smc.sysState.USBPlugEvent(0x70200000) NUB.SPMI0.SW3 nub-spmi0.0x02 rtc/SleepService Using AC (Charge:0%) 45 secs   
+2026-12-16 00:11:41 +1030 Sleep               	Entering Sleep state due to 'Sleep Service Back to Sleep':TCPKeepAlive=active Using AC (Charge:0%) 45 secs   
+2026-12-16 00:12:26 +1030 Wake                	Wake from Deep Idle [CDNVA] : due to smc.sysState.USBPlugEvent(0x70200000) ATC2.USBWakeup/UserActivity Assertion Using AC (Charge:0%)           
+# kernel: device numbers swapped between 23:17 and 00:15 (S3 @02120000 7->8, C6 @02113000 8->7): both re-enumerated (user unplug/replug)
+Timestamp                 
+2026-12-15 23:17:06.490239stPipe::abortGated: device 7 (USB JTAG/serial debug unit@02120000) endpoint 0x81: aborting 16 requests
+2026-12-15 23:17:08.858341stPipe::abortGated: device 8 (USB JTAG/serial debug unit@02113000) endpoint 0x81: aborting 16 requests
+2026-12-16 00:15:03.766124stPipe::abortGated: device 8 (USB JTAG/serial debug unit@02120000) endpoint 0x81: aborting 16 requests
+2026-12-16 00:15:06.118547stPipe::abortGated: device 7 (USB JTAG/serial debug unit@02113000) endpoint 0x81: aborting 16 requests
