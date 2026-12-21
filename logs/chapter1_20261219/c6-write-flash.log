@@ -1,0 +1,98 @@
+esptool v5.7.0
+Serial port /dev/cu.usbmodem211301:
+Connecting....
+Connected to ESP32-C6 on /dev/cu.usbmodem211301:
+Chip type:          ESP32-C6FH8 (QFN32) (revision v0.2)
+Features:           Wi-Fi 6, BT 5 (LE), IEEE802.15.4, Single Core + LP Core, 160MHz, Embedded Flash 8MB
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                b0:a6:04:ff:fe:8a:ce:dc
+BASE MAC:           b0:a6:04:8a:ce:dc
+MAC_EXT:            ff:fe
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+
+Configuring flash size...
+Flash will be erased from 0x00010000 to 0x001f1fff...
+Compressed 1972704 bytes to 1198865...
+Writing at 0x00019a5e                                  1.4% 16.00kB/1.14MB [0s] 
+Writing at 0x000275cd ╸                                2.7% 32.00kB/1.14MB [0s] 
+Writing at 0x00034741 ━                                4.1% 48.00kB/1.14MB [0s] 
+Writing at 0x0003da1b ━╸                               5.5% 64.00kB/1.14MB [0s] 
+Writing at 0x0004610a ━━                               6.8% 80.00kB/1.14MB [1s] 
+Writing at 0x0004d928 ━━                               8.2% 96.00kB/1.14MB [1s] 
+Writing at 0x000571e1 ━━╸                              9.6% 112.00kB/1.14MB [1s] 
+Writing at 0x00060b10 ━━━                             10.9% 128.00kB/1.14MB [1s] 
+Writing at 0x00069861 ━━━╸                            12.3% 144.00kB/1.14MB [2s] 
+Writing at 0x0006f281 ━━━━                            13.7% 160.00kB/1.14MB [2s] 
+Writing at 0x00074d60 ━━━━╸                           15.0% 176.00kB/1.14MB [2s] 
+Writing at 0x0007a723 ━━━━╸                           16.4% 192.00kB/1.14MB [2s] 
+Writing at 0x00080a36 ━━━━━                           17.8% 208.00kB/1.14MB [3s] 
+Writing at 0x00086d36 ━━━━━╸                          19.1% 224.00kB/1.14MB [3s] 
+Writing at 0x0008c460 ━━━━━━                          20.5% 240.00kB/1.14MB [3s] 
+Writing at 0x000923a5 ━━━━━━╸                         21.9% 256.00kB/1.14MB [3s] 
+Writing at 0x00097e43 ━━━━━━╸                         23.2% 272.00kB/1.14MB [3s] 
+Writing at 0x0009e66b ━━━━━━━                         24.6% 288.00kB/1.14MB [3s] 
+Writing at 0x000a5762 ━━━━━━━╸                        26.0% 304.00kB/1.14MB [3s] 
+Writing at 0x000abc90 ━━━━━━━━                        27.3% 320.00kB/1.14MB [3s] 
+Writing at 0x000b2b38 ━━━━━━━━╸                       28.7% 336.00kB/1.14MB [3s] 
+Writing at 0x000bac38 ━━━━━━━━━                       30.1% 352.00kB/1.14MB [3s] 
+Writing at 0x000c0c6c ━━━━━━━━━                       31.4% 368.00kB/1.14MB [4s] 
+Writing at 0x000c67e6 ━━━━━━━━━╸                      32.8% 384.00kB/1.14MB [4s] 
+Writing at 0x000cca73 ━━━━━━━━━━                      34.2% 400.00kB/1.14MB [4s] 
+Writing at 0x000d2574 ━━━━━━━━━━╸                     35.5% 416.00kB/1.14MB [4s] 
+Writing at 0x000d8834 ━━━━━━━━━━━                     36.9% 432.00kB/1.14MB [4s] 
+Writing at 0x000de386 ━━━━━━━━━━━                     38.3% 448.00kB/1.14MB [4s] 
+Writing at 0x000e4577 ━━━━━━━━━━━╸                    39.6% 464.00kB/1.14MB [4s] 
+Writing at 0x000ea93e ━━━━━━━━━━━━                    41.0% 480.00kB/1.14MB [4s] 
+Writing at 0x000f1522 ━━━━━━━━━━━━╸                   42.4% 496.00kB/1.14MB [4s] 
+Writing at 0x000f7a8c ━━━━━━━━━━━━━                   43.7% 512.00kB/1.14MB [4s] 
+Writing at 0x000fde58 ━━━━━━━━━━━━━╸                  45.1% 528.00kB/1.14MB [4s] 
+Writing at 0x00103eac ━━━━━━━━━━━━━╸                  46.5% 544.00kB/1.14MB [4s] 
+Writing at 0x0010a141 ━━━━━━━━━━━━━━                  47.8% 560.00kB/1.14MB [4s] 
+Writing at 0x001104e0 ━━━━━━━━━━━━━━╸                 49.2% 576.00kB/1.14MB [4s] 
+Writing at 0x001164c1 ━━━━━━━━━━━━━━━                 50.6% 592.00kB/1.14MB [4s] 
+Writing at 0x0011c5c8 ━━━━━━━━━━━━━━━╸                51.9% 608.00kB/1.14MB [4s] 
+Writing at 0x0012258f ━━━━━━━━━━━━━━━╸                53.3% 624.00kB/1.14MB [4s] 
+Writing at 0x001280b4 ━━━━━━━━━━━━━━━━                54.7% 640.00kB/1.14MB [5s] 
+Writing at 0x0012da84 ━━━━━━━━━━━━━━━━╸               56.0% 656.00kB/1.14MB [5s] 
+Writing at 0x0013364b ━━━━━━━━━━━━━━━━━               57.4% 672.00kB/1.14MB [5s] 
+Writing at 0x0013a201 ━━━━━━━━━━━━━━━━━╸              58.8% 688.00kB/1.14MB [5s] 
+Writing at 0x001402ec ━━━━━━━━━━━━━━━━━━              60.1% 704.00kB/1.14MB [5s] 
+Writing at 0x00146515 ━━━━━━━━━━━━━━━━━━              61.5% 720.00kB/1.14MB [5s] 
+Writing at 0x0014c63b ━━━━━━━━━━━━━━━━━━╸             62.9% 736.00kB/1.14MB [5s] 
+Writing at 0x00152364 ━━━━━━━━━━━━━━━━━━━             64.2% 752.00kB/1.14MB [5s] 
+Writing at 0x001587f5 ━━━━━━━━━━━━━━━━━━━╸            65.6% 768.00kB/1.14MB [5s] 
+Writing at 0x0015ddd6 ━━━━━━━━━━━━━━━━━━━━            67.0% 784.00kB/1.14MB [5s] 
+Writing at 0x001635c1 ━━━━━━━━━━━━━━━━━━━━            68.3% 800.00kB/1.14MB [5s] 
+Writing at 0x00169194 ━━━━━━━━━━━━━━━━━━━━╸           69.7% 816.00kB/1.14MB [5s] 
+Writing at 0x0016ef4a ━━━━━━━━━━━━━━━━━━━━━           71.1% 832.00kB/1.14MB [5s] 
+Writing at 0x00174a0f ━━━━━━━━━━━━━━━━━━━━━╸          72.4% 848.00kB/1.14MB [5s] 
+Writing at 0x0017a84b ━━━━━━━━━━━━━━━━━━━━━━          73.8% 864.00kB/1.14MB [5s] 
+Writing at 0x001810c6 ━━━━━━━━━━━━━━━━━━━━━━╸         75.2% 880.00kB/1.14MB [5s] 
+Writing at 0x00186c76 ━━━━━━━━━━━━━━━━━━━━━━╸         76.5% 896.00kB/1.14MB [5s] 
+Writing at 0x0018cbd5 ━━━━━━━━━━━━━━━━━━━━━━━         77.9% 912.00kB/1.14MB [6s] 
+Writing at 0x00192930 ━━━━━━━━━━━━━━━━━━━━━━━╸        79.3% 928.00kB/1.14MB [6s] 
+Writing at 0x00198df8 ━━━━━━━━━━━━━━━━━━━━━━━━        80.6% 944.00kB/1.14MB [6s] 
+Writing at 0x0019f080 ━━━━━━━━━━━━━━━━━━━━━━━━╸       82.0% 960.00kB/1.14MB [6s] 
+Writing at 0x001a4edb ━━━━━━━━━━━━━━━━━━━━━━━━━       83.4% 976.00kB/1.14MB [6s] 
+Writing at 0x001aad48 ━━━━━━━━━━━━━━━━━━━━━━━━━       84.7% 992.00kB/1.14MB [6s] 
+Writing at 0x001b0d03 ━━━━━━━━━━━━━━━━━━━━━━━━━╸      86.1% 1008.00kB/1.14MB [6s] 
+Writing at 0x001b7d06 ━━━━━━━━━━━━━━━━━━━━━━━━━━      87.5% 1.00MB/1.14MB [6s] 
+Writing at 0x001bddac ━━━━━━━━━━━━━━━━━━━━━━━━━━╸     88.8% 1.02MB/1.14MB [6s] 
+Writing at 0x001c3901 ━━━━━━━━━━━━━━━━━━━━━━━━━━━     90.2% 1.03MB/1.14MB [6s] 
+Writing at 0x001c988a ━━━━━━━━━━━━━━━━━━━━━━━━━━━     91.6% 1.05MB/1.14MB [6s] 
+Writing at 0x001cf6f8 ━━━━━━━━━━━━━━━━━━━━━━━━━━━╸    92.9% 1.06MB/1.14MB [6s] 
+Writing at 0x001d576d ━━━━━━━━━━━━━━━━━━━━━━━━━━━━    94.3% 1.08MB/1.14MB [6s] 
+Writing at 0x001dc3cf ━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸   95.7% 1.09MB/1.14MB [6s] 
+Writing at 0x001e2575 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   97.0% 1.11MB/1.14MB [6s] 
+Writing at 0x001e838f ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸  98.4% 1.12MB/1.14MB [6s] 
+Writing at 0x001f0129 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸  99.8% 1.14MB/1.14MB [7s] 
+Writing at 0x001f19e0 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.0% 1.14MB/1.14MB [7s] 
+Wrote 1972704 bytes (1198865 compressed) at 0x00010000 in 7.1 seconds (2228.0 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Hard resetting via RTS pin...

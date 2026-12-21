@@ -1,0 +1,9 @@
+all 27 reused files match the C6 copy
+Sketch uses 1121595 bytes (33%) of program storage space. Maximum is 3342336 bytes.
+Global variables use 70848 bytes (21%) of dynamic memory, leaving 256832 bytes for local variables. Maximum is 327680 bytes.
+app image: 1121744 bytes (S3 app slot: 3342336)
+Chip ID: 9 (ESP32-S3)
+Validation hash: 9db076eb5f9cfb76f9f4cbd5700167332fb1b33f1b118e0ccbdee58c5b8c0cbe (valid)
+e0d36d1bc4a37935b956fbbaca91c65dd43ae0daf70ff346882d15677ac94e42  build/StarRelayS3-chapter1-r3/StarRelayS3.ino.bin
+e0d36d1bc4a37935b956fbbaca91c65dd43ae0daf70ff346882d15677ac94e42  build/StarRelayS3-chapter1-r3/StarRelayS3.ino.bin
+s3 build exit 0

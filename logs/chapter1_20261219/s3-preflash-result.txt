@@ -1,0 +1,21 @@
+# stdout of tools/preflash_check.py --board s3 (2026-12-19 10:03 ACDT), copied from the session transcript
+{
+ "board": "s3",
+ "port": "/dev/cu.usbmodem21201",
+ "chip_id_ok": true,
+ "mac": "10:51:db:39:7f:60",
+ "backup_ok": true,
+ "backup_sha256": "ce1ded3cea8fd8b76a2d432f4b5953ec9fffc6c46c63eb7f3ca60491ec188cff",
+ "partition_matches": true,
+ "app0": "0x10000",
+ "app0_size": 3342336,
+ "boot_slot": "seq 1 -> app0",
+ "old_app_sha256": "e71f19712c69e91535557cc0d76074b5ac21d50f22e3b9cff404a203df5360e5",
+ "old_app_matches_expected": true,
+ "new_app_sha256": "e0d36d1bc4a37935b956fbbaca91c65dd43ae0daf70ff346882d15677ac94e42",
+ "new_app_size": 1121744,
+ "new_fits_app0": true,
+ "new_chip_id_ok": true,
+ "old_app_note": "matches the expected previous image",
+ "all_ok": true
+}

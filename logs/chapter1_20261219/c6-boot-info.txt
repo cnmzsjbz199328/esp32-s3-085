@@ -1,0 +1,25 @@
+s the board out of light sleep;
+[help]   keep <hex>: outputs driven through sleep, diagnostic, 0xff at boot)
+[help] :led  :ledfx <marker N|progress P|busy|flash ok|flash bad|alert|breathe|off>
+[help] :wifi <hexssid> <hexpass>  :panic  :hang (boot-guard tests)  :fs  :smoke (H3 self-check)
+[help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off
+[help] :crx <mac12> <hex>  (co-op USB test link)
+[POWER] USB host attached: a lit screen stays on
+[NET] connected, ip 192.168.0.104 rssi -52
+[TIME] SNTP sync 1797666930
+[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=1
+[BOOT] reset=11 rtc_since_power_valid=0 setup=155370783 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +589 ms
+[COOP] status mode=off phase=idle host=0 slot=0 epoch=0 session=0 link_lost=0 rtt=0 off=0 level=0 seg=0 attempt=0 charge=0 resolved=0 peers=0
+[COOP] stats rx=0 tx=0 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/0 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=0 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=0 tx_ok=0 tx_fail=0 tx_err=0 peers=0 starts=0 stops=0 radio_lent=0
+[help] keys: a/b click, A/B long, d/u = A down/up, D/U = B down/up
+[help] s screenshot, m memory, l list apps, p perf now, h help
+[help] :launch <id>  :stop  :home  :uninstall <id> [keep]  :addtoken <sha256hex>
+[help] :power-status  :power-test off|sleep [s]|idle-sleep (sleep: forced, timer wake 2s or s;
+[help]   idle-sleep: normal policy, no timer wake; a USB host keeps the board out of light sleep;
+[help]   keep <hex>: outputs driven through sleep, diagnostic, 0xff at boot)
+[help] :led  :ledfx <marker N|progress P|busy|flash ok|flash bad|alert|breathe|off>
+[help] :wifi <hexssid> <hexpass>  :panic  :hang (boot-guard tests)  :fs  :smoke (H3 self-check)
+[help] :coop open|practice|radio|serial|stop|status|invite <mac12>|accept|decline|level|swap|ready|autoplay on|off
+[help] :crx <mac12> <hex>  (co-op USB test link)
+

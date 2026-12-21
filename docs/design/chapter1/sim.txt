@@ -1,0 +1,47 @@
+delay = call to key, +-20%; means of 200 games per row
+delay 0.25 s
+  1 HOLD         ok 200/200    9.1 s  falls 0.00  pulled back 0.00  presses 1.0/2.0  held 79%/81%  key matters 31%/32%  longest without a key change 7.1/4.3 s
+  2 LET GO       ok 200/200   20.0 s  falls 0.00  pulled back 0.00  presses 5.0/4.0  held 82%/66%  key matters 49%/47%  longest without a key change 4.6/4.3 s
+  3 WAIT FOR IT  ok 200/200   21.7 s  falls 0.00  pulled back 0.00  presses 5.0/6.0  held 79%/68%  key matters 48%/43%  longest without a key change 4.4/3.9 s
+  4 YOU FIRST    ok 200/200   20.1 s  falls 0.00  pulled back 0.00  presses 4.0/4.0  held 64%/77%  key matters 21%/22%  longest without a key change 6.3/6.3 s
+  5 TOGETHER     ok 200/200   15.9 s  falls 0.00  pulled back 0.00  presses 4.0/5.0  held 75%/74%  key matters 47%/49%  longest without a key change 4.6/4.1 s
+  total 87 s, 0.00 falls
+delay 0.80 s
+  1 HOLD         ok 200/200    9.1 s  falls 0.00  pulled back 0.00  presses 1.0/2.0  held 79%/81%  key matters 31%/32%  longest without a key change 7.1/4.3 s
+  2 LET GO       ok 200/200   20.3 s  falls 0.00  pulled back 0.00  presses 5.0/4.0  held 79%/65%  key matters 50%/47%  longest without a key change 4.6/4.3 s
+  3 WAIT FOR IT  ok 200/200   22.2 s  falls 0.00  pulled back 0.00  presses 5.0/6.0  held 77%/67%  key matters 49%/45%  longest without a key change 3.9/3.9 s
+  4 YOU FIRST    ok 200/200   20.1 s  falls 0.00  pulled back 0.00  presses 4.0/4.0  held 61%/71%  key matters 26%/28%  longest without a key change 5.8/5.8 s
+  5 TOGETHER     ok 200/200   17.0 s  falls 0.00  pulled back 0.00  presses 4.0/5.0  held 76%/75%  key matters 50%/52%  longest without a key change 5.2/4.2 s
+  total 89 s, 0.00 falls
+delay 1.20 s
+  1 HOLD         ok 200/200    9.1 s  falls 0.00  pulled back 0.00  presses 1.0/2.0  held 76%/78%  key matters 31%/32%  longest without a key change 6.9/4.0 s
+  2 LET GO       ok 200/200   21.9 s  falls 0.00  pulled back 0.00  presses 5.0/4.0  held 72%/60%  key matters 53%/50%  longest without a key change 4.6/4.3 s
+  3 WAIT FOR IT  ok 200/200   25.7 s  falls 1.14  pulled back 0.00  presses 6.5/5.7  held 73%/57%  key matters 42%/36%  longest without a key change 4.8/7.1 s
+  4 YOU FIRST    ok 200/200   21.1 s  falls 0.00  pulled back 0.42  presses 4.0/4.4  held 63%/71%  key matters 25%/28%  longest without a key change 6.1/5.9 s
+  5 TOGETHER     ok 200/200   17.9 s  falls 0.00  pulled back 0.00  presses 4.0/5.0  held 78%/76%  key matters 53%/54%  longest without a key change 5.6/4.2 s
+  total 96 s, 1.14 falls
+delay 1.60 s
+  1 HOLD         ok 200/200    9.1 s  falls 0.00  pulled back 0.00  presses 1.0/2.0  held 71%/74%  key matters 31%/32%  longest without a key change 6.5/3.6 s
+  2 LET GO       ok 200/200   28.2 s  falls 1.37  pulled back 0.00  presses 6.6/5.4  held 62%/52%  key matters 51%/48%  longest without a key change 5.0/5.5 s
+  3 WAIT FOR IT  ok 200/200   30.9 s  falls 6.95  pulled back 0.00  presses 11.2/11.5  held 76%/54%  key matters 26%/21%  longest without a key change 4.8/7.1 s
+  4 YOU FIRST    ok 200/200   22.6 s  falls 0.00  pulled back 1.00  presses 4.0/5.0  held 68%/78%  key matters 16%/19%  longest without a key change 6.7/6.5 s
+  5 TOGETHER     ok 200/200   19.3 s  falls 0.04  pulled back 0.00  presses 4.0/5.0  held 80%/78%  key matters 56%/56%  longest without a key change 6.2/4.2 s
+  total 110 s, 8.36 falls
+random keys for 40 s, then a 0.8 s team (500 games per section)
+  1 HOLD         finished 500/500, slowest 51 s, pulled back 0 times
+  2 LET GO       finished 500/500, slowest 62 s, pulled back 0 times
+  3 WAIT FOR IT  finished 500/500, slowest 62 s, pulled back 0 times
+  4 YOU FIRST    finished 500/500, slowest 60 s, pulled back 258 times
+  5 TOGETHER     finished 500/500, slowest 59 s, pulled back 0 times
+no keys / keys always held for 5 min
+  1 HOLD         none: stuck, falls 0/0
+  1 HOLD         held: FINISHED, falls 0/0
+  2 LET GO       none: stuck, falls 3/3
+  2 LET GO       held: stuck, falls 0/0
+  3 WAIT FOR IT  none: stuck, falls 3/3
+  3 WAIT FOR IT  held: stuck, falls 0/0
+  4 YOU FIRST    none: stuck, falls 0/3
+  4 YOU FIRST    held: stuck, falls 0/0
+  5 TOGETHER     none: stuck, falls 3/3
+  5 TOGETHER     held: stuck, falls 0/0
+all checks passed

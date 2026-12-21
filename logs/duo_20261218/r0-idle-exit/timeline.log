@@ -1,0 +1,1104 @@
+2026-12-17T13:40:09.655013+00:00 [host] {'s3': '/dev/cu.usbmodem21201', 'c6': '/dev/cu.usbmodem211301'}
+2026-12-17T13:40:09.661496+00:00 [s3] evel=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:09.661531+00:00 [s3] [COOP] phase countdown -> playing epoch=52 host=1
+2026-12-17T13:40:09.661544+00:00 [s3] [CPF] seq=234 ms=1010 frames=32 render_max_us=2184 flush_max_us=8218 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:09.661551+00:00 [s3] [CPF] seq=235 ms=1017 frames=31 render_max_us=2024 flush_max_us=8214 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:09.661557+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=52
+2026-12-17T13:40:09.661562+00:00 [s3] [COOP] phase playing -> run_end epoch=52 host=1
+2026-12-17T13:40:09.661574+00:00 [s3] [COOP] note run_start a=2 b=32 epoch=53
+2026-12-17T13:40:09.661582+00:00 [s3] [COOP] phase run_end -> preparing epoch=53 host=1
+2026-12-17T13:40:09.661589+00:00 [s3] [COOP] phase preparing -> countdown epoch=53 host=1
+2026-12-17T13:40:09.661594+00:00 [s3] [CPF] seq=236 ms=1015 frames=32 render_max_us=2476 flush_max_us=8220 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:09.661599+00:00 [s3] [COOP] phase countdown -> playing epoch=53 host=1
+2026-12-17T13:40:09.661603+00:00 [s3] [CPF] seq=237 ms=1005 frames=32 render_max_us=2184 flush_max_us=8218 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:09.661608+00:00 [s3] [CPF] seq=238 ms=1011 frames=31 render_max_us=2021 flush_max_us=8231 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:09.661638+00:00 [c6] ames=34 render_max_us=1959 flush_max_us=9461 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:09.661644+00:00 [c6] [MEM] periodic free=165408 max_alloc=143348 min_free=156040 loop_stack_free=29000
+2026-12-17T13:40:09.661649+00:00 [c6] [CPF] seq=197 ms=1023 frames=32 render_max_us=2053 flush_max_us=9419 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:09.661654+00:00 [c6] [COOP] phase playing -> run_end epoch=52 host=0
+2026-12-17T13:40:09.661659+00:00 [c6] [CPF] seq=198 ms=1000 frames=33 render_max_us=2209 flush_max_us=9460 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:09.661663+00:00 [c6] [COOP] phase run_end -> preparing epoch=53 host=0
+2026-12-17T13:40:09.661668+00:00 [c6] [COOP] phase preparing -> countdown epoch=53 host=0
+2026-12-17T13:40:09.661672+00:00 [c6] [CPF] seq=199 ms=1009 frames=34 render_max_us=1956 flush_max_us=9717 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:09.661677+00:00 [c6] [COOP] phase countdown -> playing epoch=53 host=0
+2026-12-17T13:40:09.661681+00:00 [c6] [CPF] seq=200 ms=1013 frames=32 render_max_us=1917 flush_max_us=9483 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:09.661686+00:00 [c6] [COOP] phase playing -> run_end epoch=53 host=0
+2026-12-17T13:40:09.668010+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=53
+2026-12-17T13:40:09.668028+00:00 [s3] [COOP] phase playing -> run_end epoch=53 host=1
+2026-12-17T13:40:09.668033+00:00 [s3] [CPF] seq=239 ms=1033 frames=32 render_max_us=2225 flush_max_us=8211 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:09.668038+00:00 [s3] [COOP] note run_start a=2 b=33 epoch=54
+2026-12-17T13:40:09.668056+00:00 [s3] [COOP] phase run_end -> preparing epoch=54 host=1
+2026-12-17T13:40:09.668061+00:00 [s3] [COOP] phase preparing -> countdown epoch=54 host=1
+2026-12-17T13:40:09.668066+00:00 [s3] [CPF] seq=240 ms=1021 frames=33 render_max_us=2441 flush_max_us=8218 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:09.668071+00:00 [s3] [COOP] phase countdown -> playing epoch=54 host=1
+2026-12-17T13:40:09.668076+00:00 [s3] [CPF] seq=241 ms=1026 frames=32 render_max_us=2178 flush_max_us=8215 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:09.668081+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=54
+2026-12-17T13:40:09.668086+00:00 [s3] [COOP] phase playing -> run_end epoch=54 host=1
+2026-12-17T13:40:09.668094+00:00 [s3] [CPF] seq=242 ms=1001 frames=31 render_max_us=2215 flush_max_us=8223 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:09.668099+00:00 [s3] [COOP] note run_start a=2 b=34 epoch=55
+2026-12-17T13:40:09.668104+00:00 [s3] [COOP] phase run_end -> preparing epoch=55 host=1
+2026-12-17T13:40:09.668108+00:00 [s3] [COOP] phase preparing -> countdown epoch=55 host=1
+2026-12-17T13:40:09.668120+00:00 [c6] [CPF] seq=201 ms=1029 frames=33 render_max_us=2227 flush_max_us=9485 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:09.668125+00:00 [c6] [COOP] phase run_end -> preparing epoch=54 host=0
+2026-12-17T13:40:09.668130+00:00 [c6] [COOP] phase preparing -> countdown epoch=54 host=0
+2026-12-17T13:40:09.668134+00:00 [c6] [CPF] seq=202 ms=1004 frames=34 render_max_us=2161 flush_max_us=9573 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:09.668139+00:00 [c6] [COOP] phase countdown -> playing epoch=54 host=0
+2026-12-17T13:40:09.668143+00:00 [c6] [CPF] seq=203 ms=1028 frames=33 render_max_us=2158 flush_max_us=9473 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:09.668147+00:00 [c6] [CPF] seq=204 ms=1021 frames=32 render_max_us=1822 flush_max_us=9428 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:09.668152+00:00 [c6] [COOP] phase playing -> run_end epoch=54 host=0
+2026-12-17T13:40:09.668156+00:00 [c6] [COOP] phase run_end -> preparing epoch=55 host=0
+2026-12-17T13:40:09.668160+00:00 [c6] [COOP] phase preparing -> countdown epoch=55 host=0
+2026-12-17T13:40:09.668164+00:00 [c6] [CPF] seq=205 ms=1014 frames=34 render_max_us=2218 flush_max_us=9704 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:09.668171+00:00 [c6] [COOP] phase countdown -> playing epoch=55 host=0
+2026-12-17T13:40:09.674491+00:00 [s3] [CPF] seq=243 ms=1022 frames=33 render_max_us=2379 flush_max_us=8267 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:09.674510+00:00 [s3] [COOP] phase countdown -> playing epoch=55 host=1
+2026-12-17T13:40:09.674515+00:00 [s3] [CPF] seq=244 ms=1012 frames=32 render_max_us=2394 flush_max_us=8212 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:09.674520+00:00 [s3] [CPF] seq=245 ms=1011 frames=31 render_max_us=2130 flush_max_us=8227 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:09.674524+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=55
+2026-12-17T13:40:09.674528+00:00 [s3] [COOP] phase playing -> run_end epoch=55 host=1
+2026-12-17T13:40:09.674532+00:00 [s3] [CPF] seq=246 ms=1030 frames=32 render_max_us=2219 flush_max_us=8215 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:09.674536+00:00 [s3] [COOP] note run_start a=2 b=35 epoch=56
+2026-12-17T13:40:09.674540+00:00 [s3] [COOP] phase run_end -> preparing epoch=56 host=1
+2026-12-17T13:40:09.674544+00:00 [s3] [COOP] phase preparing -> countdown epoch=56 host=1
+2026-12-17T13:40:09.674554+00:00 [c6] [CPF] seq=206 ms=1012 frames=34 render_max_us=1963 flush_max_us=9499 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:09.674558+00:00 [c6] [CPF] seq=207 ms=1001 frames=32 render_max_us=1825 flush_max_us=9473 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:09.674562+00:00 [c6] [COOP] phase playing -> run_end epoch=55 host=0
+2026-12-17T13:40:09.674566+00:00 [c6] [CPF] seq=208 ms=1030 frames=33 render_max_us=2177 flush_max_us=9476 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:09.674570+00:00 [c6] [COOP] phase run_end -> preparing epoch=56 host=0
+2026-12-17T13:40:09.674574+00:00 [c6] [COOP] phase preparing -> countdown epoch=56 host=0
+2026-12-17T13:40:09.674578+00:00 [c6] [CPF] seq=209 ms=1030 frames=35 render_max_us=2135 flush_max_us=9474 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:09.687174+00:00 [s3] [CPF] seq=247 ms=1014 frames=33 render_max_us=2491 flush_max_us=8506 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:09.712404+00:00 [s3] [COOP] phase countdown -> playing epoch=56 host=1
+2026-12-17T13:40:09.718757+00:00 [c6] [COOP] phase countdown -> playing epoch=56 host=0
+2026-12-17T13:40:10.490643+00:00 [c6] [CPF] seq=210 ms=1029 frames=33 render_max_us=1959 flush_max_us=9524 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:10.727225+00:00 [s3] [CPF] seq=248 ms=1009 frames=31 render_max_us=2244 flush_max_us=8240 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:11.473537+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=56
+2026-12-17T13:40:11.473600+00:00 [s3] [COOP] phase playing -> run_end epoch=56 host=1
+2026-12-17T13:40:11.479981+00:00 [c6] [COOP] phase playing -> run_end epoch=56 host=0
+2026-12-17T13:40:11.549411+00:00 [c6] [CPF] seq=211 ms=1029 frames=33 render_max_us=2191 flush_max_us=9535 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:11.779272+00:00 [s3] [CPF] seq=249 ms=1022 frames=32 render_max_us=2226 flush_max_us=8230 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:12.270698+00:00 [s3] [COOP] note run_start a=2 b=36 epoch=57
+2026-12-17T13:40:12.270820+00:00 [s3] [COOP] phase run_end -> preparing epoch=57 host=1
+2026-12-17T13:40:12.277306+00:00 [c6] [COOP] phase run_end -> preparing epoch=57 host=0
+2026-12-17T13:40:12.290205+00:00 [s3] [COOP] phase preparing -> countdown epoch=57 host=1
+2026-12-17T13:40:12.296788+00:00 [c6] [COOP] phase preparing -> countdown epoch=57 host=0
+2026-12-17T13:40:12.582040+00:00 [c6] [CPF] seq=212 ms=1000 frames=34 render_max_us=2329 flush_max_us=9611 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:12.811473+00:00 [s3] [CPF] seq=250 ms=1004 frames=32 render_max_us=2369 flush_max_us=8217 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:13.305173+00:00 [s3] [COOP] phase countdown -> playing epoch=57 host=1
+2026-12-17T13:40:13.305367+00:00 [c6] [COOP] phase countdown -> playing epoch=57 host=0
+2026-12-17T13:40:13.630454+00:00 [c6] [CPF] seq=213 ms=1020 frames=34 render_max_us=2189 flush_max_us=9488 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:13.849327+00:00 [s3] [CPF] seq=251 ms=1007 frames=32 render_max_us=2187 flush_max_us=8237 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:14.678224+00:00 [c6] [CPF] seq=214 ms=1013 frames=32 render_max_us=2001 flush_max_us=9472 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:14.890907+00:00 [s3] [CPF] seq=252 ms=1003 frames=31 render_max_us=2018 flush_max_us=8228 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:15.066155+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=57
+2026-12-17T13:40:15.066281+00:00 [s3] [COOP] phase playing -> run_end epoch=57 host=1
+2026-12-17T13:40:15.066380+00:00 [c6] [COOP] phase playing -> run_end epoch=57 host=0
+2026-12-17T13:40:15.734406+00:00 [c6] [CPF] seq=215 ms=1026 frames=33 render_max_us=2188 flush_max_us=9526 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:15.865774+00:00 [s3] [COOP] note run_start a=2 b=37 epoch=58
+2026-12-17T13:40:15.865913+00:00 [s3] [COOP] phase run_end -> preparing epoch=58 host=1
+2026-12-17T13:40:15.872431+00:00 [c6] [COOP] phase run_end -> preparing epoch=58 host=0
+2026-12-17T13:40:15.885310+00:00 [s3] [COOP] phase preparing -> countdown epoch=58 host=1
+2026-12-17T13:40:15.885423+00:00 [c6] [COOP] phase preparing -> countdown epoch=58 host=0
+2026-12-17T13:40:15.953568+00:00 [s3] [CPF] seq=253 ms=1027 frames=33 render_max_us=2594 flush_max_us=8226 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:16.792340+00:00 [c6] [CPF] seq=216 ms=1030 frames=35 render_max_us=2195 flush_max_us=9572 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:16.896524+00:00 [s3] [COOP] phase countdown -> playing epoch=58 host=1
+2026-12-17T13:40:16.896696+00:00 [c6] [COOP] phase countdown -> playing epoch=58 host=0
+2026-12-17T13:40:17.004274+00:00 [s3] [CPF] seq=254 ms=1021 frames=33 render_max_us=2185 flush_max_us=8221 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:17.830371+00:00 [c6] [CPF] seq=217 ms=1007 frames=32 render_max_us=1946 flush_max_us=9248 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:18.034544+00:00 [s3] [CPF] seq=255 ms=1002 frames=31 render_max_us=2164 flush_max_us=8238 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:18.640886+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=58
+2026-12-17T13:40:18.640981+00:00 [s3] [COOP] phase playing -> run_end epoch=58 host=1
+2026-12-17T13:40:18.646220+00:00 [c6] [COOP] phase playing -> run_end epoch=58 host=0
+2026-12-17T13:40:18.872052+00:00 [c6] [CPF] seq=218 ms=1012 frames=32 render_max_us=2179 flush_max_us=9463 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:19.086826+00:00 [s3] [CPF] seq=256 ms=1019 frames=32 render_max_us=2215 flush_max_us=8230 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:19.440559+00:00 [s3] [COOP] note run_start a=2 b=38 epoch=59
+2026-12-17T13:40:19.440626+00:00 [s3] [COOP] phase run_end -> preparing epoch=59 host=1
+2026-12-17T13:40:19.447032+00:00 [c6] [COOP] phase run_end -> preparing epoch=59 host=0
+2026-12-17T13:40:19.458719+00:00 [s3] [COOP] phase preparing -> countdown epoch=59 host=1
+2026-12-17T13:40:19.458856+00:00 [c6] [COOP] phase preparing -> countdown epoch=59 host=0
+2026-12-17T13:40:19.931470+00:00 [c6] [CPF] seq=219 ms=1026 frames=35 render_max_us=2209 flush_max_us=9582 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:20.140472+00:00 [s3] [CPF] seq=257 ms=1022 frames=33 render_max_us=2460 flush_max_us=8262 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:20.459063+00:00 [s3] [COOP] phase countdown -> playing epoch=59 host=1
+2026-12-17T13:40:20.471840+00:00 [c6] [COOP] phase countdown -> playing epoch=59 host=0
+2026-12-17T13:40:20.971550+00:00 [c6] [CPF] seq=220 ms=1009 frames=33 render_max_us=2102 flush_max_us=9603 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:21.174095+00:00 [s3] [CPF] seq=258 ms=1001 frames=31 render_max_us=2185 flush_max_us=8233 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:22.011686+00:00 [c6] [CPF] seq=221 ms=1009 frames=32 render_max_us=2067 flush_max_us=9465 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:22.211341+00:00 [s3] [CPF] seq=259 ms=1011 frames=31 render_max_us=2016 flush_max_us=8221 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:22.224200+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=59
+2026-12-17T13:40:22.224320+00:00 [s3] [COOP] phase playing -> run_end epoch=59 host=1
+2026-12-17T13:40:22.230775+00:00 [c6] [COOP] phase playing -> run_end epoch=59 host=0
+2026-12-17T13:40:23.025602+00:00 [s3] [COOP] note run_start a=2 b=39 epoch=60
+2026-12-17T13:40:23.025704+00:00 [s3] [COOP] phase run_end -> preparing epoch=60 host=1
+2026-12-17T13:40:23.025791+00:00 [c6] [COOP] phase run_end -> preparing epoch=60 host=0
+2026-12-17T13:40:23.038489+00:00 [s3] [COOP] phase preparing -> countdown epoch=60 host=1
+2026-12-17T13:40:23.045066+00:00 [c6] [COOP] phase preparing -> countdown epoch=60 host=0
+2026-12-17T13:40:23.051565+00:00 [c6] [CPF] seq=222 ms=1008 frames=34 render_max_us=2197 flush_max_us=9715 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:23.246249+00:00 [s3] [CPF] seq=260 ms=1013 frames=32 render_max_us=2320 flush_max_us=8226 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:24.036705+00:00 [c6] [COOP] phase countdown -> playing epoch=60 host=0
+2026-12-17T13:40:24.043210+00:00 [s3] [COOP] phase countdown -> playing epoch=60 host=1
+2026-12-17T13:40:24.109601+00:00 [c6] [CPF] seq=223 ms=1023 frames=34 render_max_us=1946 flush_max_us=9477 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:24.284172+00:00 [s3] [CPF] seq=261 ms=1007 frames=32 render_max_us=2257 flush_max_us=8243 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:25.161492+00:00 [c6] [CPF] seq=224 ms=1025 frames=32 render_max_us=1823 flush_max_us=9248 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:25.321549+00:00 [s3] [CPF] seq=262 ms=1002 frames=31 render_max_us=2019 flush_max_us=8214 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:25.803375+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=60
+2026-12-17T13:40:25.803482+00:00 [s3] [COOP] phase playing -> run_end epoch=60 host=1
+2026-12-17T13:40:25.809950+00:00 [c6] [COOP] phase playing -> run_end epoch=60 host=0
+2026-12-17T13:40:26.199386+00:00 [c6] [CPF] seq=225 ms=1002 frames=32 render_max_us=2199 flush_max_us=9487 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:26.373504+00:00 [s3] [CPF] seq=263 ms=1025 frames=32 render_max_us=2218 flush_max_us=8220 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:26.611487+00:00 [s3] [COOP] note run_start a=2 b=40 epoch=61
+2026-12-17T13:40:26.611577+00:00 [s3] [COOP] phase run_end -> preparing epoch=61 host=1
+2026-12-17T13:40:26.617680+00:00 [c6] [COOP] phase run_end -> preparing epoch=61 host=0
+2026-12-17T13:40:26.630156+00:00 [s3] [COOP] phase preparing -> countdown epoch=61 host=1
+2026-12-17T13:40:26.636162+00:00 [c6] [COOP] phase preparing -> countdown epoch=61 host=0
+2026-12-17T13:40:27.233616+00:00 [c6] [CPF] seq=226 ms=1004 frames=34 render_max_us=2093 flush_max_us=9713 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:27.411446+00:00 [s3] [CPF] seq=264 ms=1003 frames=33 render_max_us=2422 flush_max_us=8234 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:27.630331+00:00 [c6] [COOP] phase countdown -> playing epoch=61 host=0
+2026-12-17T13:40:27.643221+00:00 [s3] [COOP] phase countdown -> playing epoch=61 host=1
+2026-12-17T13:40:28.279636+00:00 [c6] [CPF] seq=227 ms=1016 frames=33 render_max_us=2052 flush_max_us=9485 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:28.450850+00:00 [s3] [CPF] seq=265 ms=1011 frames=32 render_max_us=2186 flush_max_us=8239 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:29.336425+00:00 [c6] [CPF] seq=228 ms=1029 frames=32 render_max_us=2042 flush_max_us=9412 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:29.385890+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=61
+2026-12-17T13:40:29.385997+00:00 [s3] [COOP] phase playing -> run_end epoch=61 host=1
+2026-12-17T13:40:29.386080+00:00 [c6] [COOP] phase playing -> run_end epoch=61 host=0
+2026-12-17T13:40:29.496484+00:00 [s3] [CPF] seq=266 ms=1011 frames=31 render_max_us=2216 flush_max_us=8218 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:30.186583+00:00 [s3] [COOP] note run_start a=2 b=41 epoch=62
+2026-12-17T13:40:30.186690+00:00 [s3] [COOP] phase run_end -> preparing epoch=62 host=1
+2026-12-17T13:40:30.193148+00:00 [c6] [COOP] phase run_end -> preparing epoch=62 host=0
+2026-12-17T13:40:30.199591+00:00 [s3] [COOP] phase preparing -> countdown epoch=62 host=1
+2026-12-17T13:40:30.205078+00:00 [c6] [COOP] phase preparing -> countdown epoch=62 host=0
+2026-12-17T13:40:30.367517+00:00 [c6] [CPF] seq=229 ms=1001 frames=34 render_max_us=2189 flush_max_us=9703 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:30.535864+00:00 [s3] [CPF] seq=267 ms=1011 frames=32 render_max_us=2340 flush_max_us=8229 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:31.204846+00:00 [s3] [COOP] phase countdown -> playing epoch=62 host=1
+2026-12-17T13:40:31.217748+00:00 [c6] [COOP] phase countdown -> playing epoch=62 host=0
+2026-12-17T13:40:31.423534+00:00 [c6] [CPF] seq=230 ms=1020 frames=34 render_max_us=1965 flush_max_us=9464 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:31.573190+00:00 [s3] [CPF] seq=268 ms=1009 frames=32 render_max_us=2334 flush_max_us=8246 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:32.473659+00:00 [c6] [CPF] seq=231 ms=1018 frames=32 render_max_us=1826 flush_max_us=9465 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:32.624124+00:00 [s3] [CPF] seq=269 ms=1017 frames=31 render_max_us=2023 flush_max_us=8211 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:32.959055+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=62
+2026-12-17T13:40:32.959165+00:00 [s3] [COOP] phase playing -> run_end epoch=62 host=1
+2026-12-17T13:40:32.971850+00:00 [c6] [COOP] phase playing -> run_end epoch=62 host=0
+2026-12-17T13:40:33.509665+00:00 [c6] [CPF] seq=232 ms=1011 frames=33 render_max_us=2192 flush_max_us=9259 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:33.671193+00:00 [s3] [CPF] seq=270 ms=1015 frames=31 render_max_us=2229 flush_max_us=8209 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:33.759426+00:00 [s3] [COOP] note run_start a=2 b=42 epoch=63
+2026-12-17T13:40:33.759512+00:00 [s3] [COOP] phase run_end -> preparing epoch=63 host=1
+2026-12-17T13:40:33.771876+00:00 [c6] [COOP] phase run_end -> preparing epoch=63 host=0
+2026-12-17T13:40:33.778418+00:00 [s3] [COOP] phase preparing -> countdown epoch=63 host=1
+2026-12-17T13:40:33.790782+00:00 [c6] [COOP] phase preparing -> countdown epoch=63 host=0
+2026-12-17T13:40:34.571847+00:00 [c6] [CPF] seq=233 ms=1026 frames=35 render_max_us=2264 flush_max_us=9535 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:34.709953+00:00 [s3] [CPF] seq=271 ms=1006 frames=33 render_max_us=2272 flush_max_us=8233 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:34.778160+00:00 [s3] [COOP] phase countdown -> playing epoch=63 host=1
+2026-12-17T13:40:34.778302+00:00 [c6] [COOP] phase countdown -> playing epoch=63 host=0
+2026-12-17T13:40:35.604234+00:00 [c6] [CPF] seq=234 ms=1005 frames=32 render_max_us=2035 flush_max_us=9397 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:35.761513+00:00 [s3] [CPF] seq=272 ms=1018 frames=32 render_max_us=2173 flush_max_us=8212 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:36.541227+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=63
+2026-12-17T13:40:36.541316+00:00 [s3] [COOP] phase playing -> run_end epoch=63 host=1
+2026-12-17T13:40:36.546609+00:00 [c6] [COOP] phase playing -> run_end epoch=63 host=0
+2026-12-17T13:40:36.648099+00:00 [c6] [CPF] seq=235 ms=1010 frames=32 render_max_us=2175 flush_max_us=9608 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:36.819429+00:00 [s3] [CPF] seq=273 ms=1023 frames=32 render_max_us=2218 flush_max_us=8239 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:37.345508+00:00 [s3] [COOP] note run_start a=2 b=43 epoch=64
+2026-12-17T13:40:37.345601+00:00 [s3] [COOP] phase run_end -> preparing epoch=64 host=1
+2026-12-17T13:40:37.345665+00:00 [c6] [COOP] phase run_end -> preparing epoch=64 host=0
+2026-12-17T13:40:37.357437+00:00 [s3] [COOP] phase preparing -> countdown epoch=64 host=1
+2026-12-17T13:40:37.363876+00:00 [c6] [COOP] phase preparing -> countdown epoch=64 host=0
+2026-12-17T13:40:37.678162+00:00 [c6] [CPF] seq=236 ms=1003 frames=34 render_max_us=2181 flush_max_us=9694 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:37.846317+00:00 [s3] [CPF] seq=274 ms=1000 frames=32 render_max_us=2252 flush_max_us=8271 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:38.369842+00:00 [c6] [COOP] phase countdown -> playing epoch=64 host=0
+2026-12-17T13:40:38.376199+00:00 [s3] [COOP] phase countdown -> playing epoch=64 host=1
+2026-12-17T13:40:38.732535+00:00 [c6] [CPF] seq=237 ms=1020 frames=34 render_max_us=1956 flush_max_us=9476 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:38.879618+00:00 [s3] [CPF] seq=275 ms=1002 frames=32 render_max_us=2349 flush_max_us=8220 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:39.768697+00:00 [c6] [CPF] seq=238 ms=1009 frames=32 render_max_us=2031 flush_max_us=9428 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:39.924068+00:00 [s3] [CPF] seq=276 ms=1011 frames=31 render_max_us=2026 flush_max_us=8237 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:40.134442+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=64
+2026-12-17T13:40:40.134550+00:00 [s3] [COOP] phase playing -> run_end epoch=64 host=1
+2026-12-17T13:40:40.140967+00:00 [c6] [COOP] phase playing -> run_end epoch=64 host=0
+2026-12-17T13:40:40.804515+00:00 [c6] [CPF] seq=239 ms=1003 frames=33 render_max_us=2196 flush_max_us=9491 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:40.933520+00:00 [s3] [COOP] note run_start a=2 b=44 epoch=65
+2026-12-17T13:40:40.933610+00:00 [s3] [COOP] phase run_end -> preparing epoch=65 host=1
+2026-12-17T13:40:40.940097+00:00 [c6] [COOP] phase run_end -> preparing epoch=65 host=0
+2026-12-17T13:40:40.952894+00:00 [s3] [COOP] phase preparing -> countdown epoch=65 host=1
+2026-12-17T13:40:40.959373+00:00 [s3] [CPF] seq=277 ms=1005 frames=32 render_max_us=2362 flush_max_us=8233 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:40.959458+00:00 [c6] [COOP] phase preparing -> countdown epoch=65 host=0
+2026-12-17T13:40:41.861500+00:00 [c6] [CPF] seq=240 ms=1026 frames=35 render_max_us=1975 flush_max_us=9710 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:41.952858+00:00 [s3] [COOP] phase countdown -> playing epoch=65 host=1
+2026-12-17T13:40:41.964572+00:00 [c6] [COOP] phase countdown -> playing epoch=65 host=0
+2026-12-17T13:40:41.996378+00:00 [s3] [CPF] seq=278 ms=1005 frames=32 render_max_us=2344 flush_max_us=8252 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:42.919138+00:00 [c6] [CPF] seq=241 ms=1025 frames=33 render_max_us=2105 flush_max_us=9419 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:43.030243+00:00 [s3] [CPF] seq=279 ms=1006 frames=31 render_max_us=2020 flush_max_us=8222 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:43.721723+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=65
+2026-12-17T13:40:43.721867+00:00 [s3] [COOP] phase playing -> run_end epoch=65 host=1
+2026-12-17T13:40:43.728358+00:00 [c6] [COOP] phase playing -> run_end epoch=65 host=0
+2026-12-17T13:40:43.953388+00:00 [c6] [CPF] seq=242 ms=1004 frames=32 render_max_us=2199 flush_max_us=9465 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:44.065402+00:00 [s3] [CPF] seq=280 ms=1000 frames=31 render_max_us=2222 flush_max_us=8220 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:44.521758+00:00 [s3] [COOP] note run_start a=2 b=45 epoch=66
+2026-12-17T13:40:44.521914+00:00 [s3] [COOP] phase run_end -> preparing epoch=66 host=1
+2026-12-17T13:40:44.528402+00:00 [c6] [COOP] phase run_end -> preparing epoch=66 host=0
+2026-12-17T13:40:44.540772+00:00 [s3] [COOP] phase preparing -> countdown epoch=66 host=1
+2026-12-17T13:40:44.547250+00:00 [c6] [COOP] phase preparing -> countdown epoch=66 host=0
+2026-12-17T13:40:45.015082+00:00 [c6] [CPF] seq=243 ms=1030 frames=35 render_max_us=2177 flush_max_us=9722 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:45.128169+00:00 [s3] [CPF] seq=281 ms=1026 frames=33 render_max_us=2503 flush_max_us=8223 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:45.555136+00:00 [s3] [COOP] phase countdown -> playing epoch=66 host=1
+2026-12-17T13:40:45.555352+00:00 [c6] [COOP] phase countdown -> playing epoch=66 host=0
+2026-12-17T13:40:46.046138+00:00 [c6] [CPF] seq=244 ms=1001 frames=33 render_max_us=1998 flush_max_us=9331 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:46.158906+00:00 [s3] [CPF] seq=282 ms=1002 frames=32 render_max_us=2196 flush_max_us=8251 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:47.092691+00:00 [c6] [CPF] seq=245 ms=1013 frames=32 render_max_us=2057 flush_max_us=9405 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:47.192943+00:00 [s3] [CPF] seq=283 ms=1002 frames=31 render_max_us=2231 flush_max_us=8224 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:47.306312+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=66
+2026-12-17T13:40:47.306434+00:00 [s3] [COOP] phase playing -> run_end epoch=66 host=1
+2026-12-17T13:40:47.312371+00:00 [c6] [COOP] phase playing -> run_end epoch=66 host=0
+2026-12-17T13:40:48.107079+00:00 [s3] [COOP] note run_start a=2 b=46 epoch=67
+2026-12-17T13:40:48.107223+00:00 [s3] [COOP] phase run_end -> preparing epoch=67 host=1
+2026-12-17T13:40:48.120198+00:00 [c6] [COOP] phase run_end -> preparing epoch=67 host=0
+2026-12-17T13:40:48.126722+00:00 [s3] [COOP] phase preparing -> countdown epoch=67 host=1
+2026-12-17T13:40:48.126837+00:00 [c6] [CPF] seq=246 ms=1001 frames=33 render_max_us=2179 flush_max_us=9518 key_lat_max_ms=0 level=0 phase=preparing paused=1 mode=radio
+2026-12-17T13:40:48.133243+00:00 [c6] [COOP] phase preparing -> countdown epoch=67 host=0
+2026-12-17T13:40:48.228162+00:00 [s3] [CPF] seq=284 ms=1007 frames=32 render_max_us=2229 flush_max_us=8233 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:49.125999+00:00 [s3] [COOP] phase countdown -> playing epoch=67 host=1
+2026-12-17T13:40:49.126114+00:00 [c6] [COOP] phase countdown -> playing epoch=67 host=0
+2026-12-17T13:40:49.162634+00:00 [c6] [CPF] seq=247 ms=1023 frames=34 render_max_us=2035 flush_max_us=9751 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:49.267335+00:00 [s3] [CPF] seq=285 ms=1010 frames=32 render_max_us=2393 flush_max_us=8224 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:50.221891+00:00 [c6] [CPF] seq=248 ms=1025 frames=32 render_max_us=2059 flush_max_us=9425 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:50.340570+00:00 [s3] [CPF] seq=286 ms=1034 frames=32 render_max_us=2013 flush_max_us=8212 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:50.892922+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=67
+2026-12-17T13:40:50.893007+00:00 [s3] [COOP] phase playing -> run_end epoch=67 host=1
+2026-12-17T13:40:50.893064+00:00 [c6] [COOP] phase playing -> run_end epoch=67 host=0
+2026-12-17T13:40:51.280349+00:00 [c6] [CPF] seq=249 ms=1029 frames=33 render_max_us=2177 flush_max_us=9524 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:51.374221+00:00 [s3] [CPF] seq=287 ms=1001 frames=31 render_max_us=2223 flush_max_us=8216 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:51.690887+00:00 [s3] [COOP] note run_start a=2 b=47 epoch=68
+2026-12-17T13:40:51.690953+00:00 [s3] [COOP] phase run_end -> preparing epoch=68 host=1
+2026-12-17T13:40:51.691006+00:00 [c6] [COOP] phase run_end -> preparing epoch=68 host=0
+2026-12-17T13:40:51.703726+00:00 [s3] [COOP] phase preparing -> countdown epoch=68 host=1
+2026-12-17T13:40:51.710231+00:00 [c6] [COOP] phase preparing -> countdown epoch=68 host=0
+2026-12-17T13:40:52.311513+00:00 [c6] [CPF] seq=250 ms=1000 frames=34 render_max_us=2141 flush_max_us=9601 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:52.423782+00:00 [s3] [CPF] seq=288 ms=1022 frames=33 render_max_us=2376 flush_max_us=8238 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:52.706306+00:00 [s3] [COOP] phase countdown -> playing epoch=68 host=1
+2026-12-17T13:40:52.706497+00:00 [c6] [COOP] phase countdown -> playing epoch=68 host=0
+2026-12-17T13:40:53.342942+00:00 [c6] [CPF] seq=251 ms=1001 frames=32 render_max_us=2179 flush_max_us=9421 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:53.454373+00:00 [s3] [CPF] seq=289 ms=1002 frames=31 render_max_us=2198 flush_max_us=8222 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:54.399873+00:00 [c6] [CPF] seq=252 ms=1025 frames=32 render_max_us=1832 flush_max_us=9471 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:54.475305+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=68
+2026-12-17T13:40:54.475387+00:00 [s3] [COOP] phase playing -> run_end epoch=68 host=1
+2026-12-17T13:40:54.481797+00:00 [c6] [COOP] phase playing -> run_end epoch=68 host=0
+2026-12-17T13:40:54.513601+00:00 [s3] [CPF] seq=290 ms=1026 frames=32 render_max_us=2234 flush_max_us=8213 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:55.277174+00:00 [s3] [COOP] note run_start a=2 b=48 epoch=69
+2026-12-17T13:40:55.277278+00:00 [s3] [COOP] phase run_end -> preparing epoch=69 host=1
+2026-12-17T13:40:55.277370+00:00 [c6] [COOP] phase run_end -> preparing epoch=69 host=0
+2026-12-17T13:40:55.290180+00:00 [s3] [COOP] phase preparing -> countdown epoch=69 host=1
+2026-12-17T13:40:55.296214+00:00 [c6] [COOP] phase preparing -> countdown epoch=69 host=0
+2026-12-17T13:40:55.459991+00:00 [c6] [CPF] seq=253 ms=1027 frames=35 render_max_us=2187 flush_max_us=9571 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:55.559797+00:00 [s3] [CPF] seq=291 ms=1014 frames=32 render_max_us=2348 flush_max_us=8211 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:56.294140+00:00 [s3] [COOP] phase countdown -> playing epoch=69 host=1
+2026-12-17T13:40:56.305189+00:00 [c6] [COOP] phase countdown -> playing epoch=69 host=0
+2026-12-17T13:40:56.511372+00:00 [c6] [CPF] seq=254 ms=1020 frames=34 render_max_us=1976 flush_max_us=9478 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:56.598609+00:00 [s3] [CPF] seq=292 ms=1010 frames=32 render_max_us=2362 flush_max_us=8236 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:40:56.692627+00:00 [c6] [MEM] periodic free=165408 max_alloc=143348 min_free=156040 loop_stack_free=29000
+2026-12-17T13:40:57.559607+00:00 [c6] [CPF] seq=255 ms=1022 frames=32 render_max_us=1844 flush_max_us=9424 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:57.640776+00:00 [s3] [CPF] seq=293 ms=1011 frames=31 render_max_us=2036 flush_max_us=8229 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:40:58.053411+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=69
+2026-12-17T13:40:58.053521+00:00 [s3] [COOP] phase playing -> run_end epoch=69 host=1
+2026-12-17T13:40:58.053620+00:00 [c6] [COOP] phase playing -> run_end epoch=69 host=0
+2026-12-17T13:40:58.596918+00:00 [c6] [CPF] seq=256 ms=1004 frames=32 render_max_us=2189 flush_max_us=9462 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:58.696023+00:00 [s3] [CPF] seq=294 ms=1023 frames=32 render_max_us=2222 flush_max_us=8228 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:40:58.850918+00:00 [s3] [COOP] note run_start a=2 b=49 epoch=70
+2026-12-17T13:40:58.851057+00:00 [s3] [COOP] phase run_end -> preparing epoch=70 host=1
+2026-12-17T13:40:58.857059+00:00 [c6] [COOP] phase run_end -> preparing epoch=70 host=0
+2026-12-17T13:40:58.869818+00:00 [s3] [COOP] phase preparing -> countdown epoch=70 host=1
+2026-12-17T13:40:58.876365+00:00 [c6] [COOP] phase preparing -> countdown epoch=70 host=0
+2026-12-17T13:40:59.659026+00:00 [c6] [CPF] seq=257 ms=1030 frames=35 render_max_us=1989 flush_max_us=9711 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:59.746056+00:00 [s3] [CPF] seq=295 ms=1019 frames=33 render_max_us=2482 flush_max_us=8229 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:40:59.884504+00:00 [s3] [COOP] phase countdown -> playing epoch=70 host=1
+2026-12-17T13:40:59.884636+00:00 [c6] [COOP] phase countdown -> playing epoch=70 host=0
+2026-12-17T13:41:00.703888+00:00 [c6] [CPF] seq=258 ms=1013 frames=33 render_max_us=1939 flush_max_us=9476 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:00.796222+00:00 [s3] [CPF] seq=296 ms=1020 frames=32 render_max_us=2180 flush_max_us=8247 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:01.648166+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=70
+2026-12-17T13:41:01.648289+00:00 [s3] [COOP] phase playing -> run_end epoch=70 host=1
+2026-12-17T13:41:01.661083+00:00 [c6] [COOP] phase playing -> run_end epoch=70 host=0
+2026-12-17T13:41:01.735985+00:00 [c6] [CPF] seq=259 ms=1001 frames=32 render_max_us=2300 flush_max_us=9418 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:01.860328+00:00 [s3] [CPF] seq=297 ms=1032 frames=32 render_max_us=2266 flush_max_us=8222 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:02.444290+00:00 [s3] [COOP] note run_start a=2 b=50 epoch=71
+2026-12-17T13:41:02.444396+00:00 [s3] [COOP] phase run_end -> preparing epoch=71 host=1
+2026-12-17T13:41:02.457285+00:00 [c6] [COOP] phase run_end -> preparing epoch=71 host=0
+2026-12-17T13:41:02.463879+00:00 [s3] [COOP] phase preparing -> countdown epoch=71 host=1
+2026-12-17T13:41:02.476727+00:00 [c6] [COOP] phase preparing -> countdown epoch=71 host=0
+2026-12-17T13:41:02.795906+00:00 [c6] [CPF] seq=260 ms=1030 frames=35 render_max_us=2190 flush_max_us=9500 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:02.896546+00:00 [s3] [CPF] seq=298 ms=1007 frames=32 render_max_us=2223 flush_max_us=8221 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:03.461565+00:00 [c6] [COOP] phase countdown -> playing epoch=71 host=0
+2026-12-17T13:41:03.467865+00:00 [s3] [COOP] phase countdown -> playing epoch=71 host=1
+2026-12-17T13:41:03.834329+00:00 [c6] [CPF] seq=261 ms=1011 frames=33 render_max_us=2042 flush_max_us=9247 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:03.946801+00:00 [s3] [CPF] seq=299 ms=1016 frames=32 render_max_us=2331 flush_max_us=8221 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:04.882362+00:00 [c6] [CPF] seq=262 ms=1013 frames=32 render_max_us=1814 flush_max_us=9478 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:04.988174+00:00 [s3] [CPF] seq=300 ms=1010 frames=31 render_max_us=2172 flush_max_us=8214 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:05.232709+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=71
+2026-12-17T13:41:05.232816+00:00 [s3] [COOP] phase playing -> run_end epoch=71 host=1
+2026-12-17T13:41:05.232901+00:00 [c6] [COOP] phase playing -> run_end epoch=71 host=0
+2026-12-17T13:41:05.930307+00:00 [c6] [CPF] seq=263 ms=1017 frames=33 render_max_us=2260 flush_max_us=9442 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:06.035340+00:00 [s3] [COOP] note run_start a=2 b=51 epoch=72
+2026-12-17T13:41:06.035427+00:00 [s3] [COOP] phase run_end -> preparing epoch=72 host=1
+2026-12-17T13:41:06.035524+00:00 [c6] [COOP] phase run_end -> preparing epoch=72 host=0
+2026-12-17T13:41:06.041958+00:00 [s3] [CPF] seq=301 ms=1021 frames=32 render_max_us=2254 flush_max_us=8219 key_lat_max_ms=0 level=0 phase=preparing paused=1 mode=radio
+2026-12-17T13:41:06.048472+00:00 [s3] [COOP] phase preparing -> countdown epoch=72 host=1
+2026-12-17T13:41:06.055049+00:00 [c6] [COOP] phase preparing -> countdown epoch=72 host=0
+2026-12-17T13:41:06.958922+00:00 [c6] [CPF] seq=264 ms=1000 frames=34 render_max_us=1964 flush_max_us=9572 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:07.053431+00:00 [s3] [COOP] phase countdown -> playing epoch=72 host=1
+2026-12-17T13:41:07.059406+00:00 [s3] [CPF] seq=302 ms=1002 frames=32 render_max_us=2402 flush_max_us=8238 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:07.059531+00:00 [c6] [COOP] phase countdown -> playing epoch=72 host=0
+2026-12-17T13:41:08.012647+00:00 [c6] [CPF] seq=265 ms=1025 frames=33 render_max_us=1970 flush_max_us=9473 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:08.101384+00:00 [s3] [CPF] seq=303 ms=1009 frames=31 render_max_us=2016 flush_max_us=8228 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:08.818238+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=72
+2026-12-17T13:41:08.818362+00:00 [s3] [COOP] phase playing -> run_end epoch=72 host=1
+2026-12-17T13:41:08.824791+00:00 [c6] [COOP] phase playing -> run_end epoch=72 host=0
+2026-12-17T13:41:09.050880+00:00 [c6] [CPF] seq=266 ms=1004 frames=32 render_max_us=2192 flush_max_us=9420 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:09.157402+00:00 [s3] [CPF] seq=304 ms=1028 frames=32 render_max_us=2216 flush_max_us=8227 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:09.629633+00:00 [s3] [COOP] note run_start a=2 b=52 epoch=73
+2026-12-17T13:41:09.629723+00:00 [s3] [COOP] phase run_end -> preparing epoch=73 host=1
+2026-12-17T13:41:09.636185+00:00 [c6] [COOP] phase run_end -> preparing epoch=73 host=0
+2026-12-17T13:41:09.642661+00:00 [s3] [COOP] phase preparing -> countdown epoch=73 host=1
+2026-12-17T13:41:09.649086+00:00 [c6] [COOP] phase preparing -> countdown epoch=73 host=0
+2026-12-17T13:41:10.090726+00:00 [c6] [CPF] seq=267 ms=1009 frames=34 render_max_us=2197 flush_max_us=9662 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:10.203135+00:00 [s3] [CPF] seq=305 ms=1011 frames=33 render_max_us=2478 flush_max_us=8224 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:10.659093+00:00 [s3] [COOP] phase countdown -> playing epoch=73 host=1
+2026-12-17T13:41:10.659199+00:00 [c6] [COOP] phase countdown -> playing epoch=73 host=0
+2026-12-17T13:41:11.124294+00:00 [c6] [CPF] seq=268 ms=1001 frames=33 render_max_us=2140 flush_max_us=9477 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:11.236451+00:00 [s3] [CPF] seq=306 ms=1002 frames=32 render_max_us=2185 flush_max_us=8252 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:12.165661+00:00 [c6] [CPF] seq=269 ms=1009 frames=32 render_max_us=2059 flush_max_us=9253 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:12.284264+00:00 [s3] [CPF] seq=307 ms=1014 frames=31 render_max_us=2031 flush_max_us=8215 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:12.407954+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=73
+2026-12-17T13:41:12.408054+00:00 [s3] [COOP] phase playing -> run_end epoch=73 host=1
+2026-12-17T13:41:12.414477+00:00 [c6] [COOP] phase playing -> run_end epoch=73 host=0
+2026-12-17T13:41:13.198880+00:00 [c6] [CPF] seq=270 ms=1005 frames=33 render_max_us=2201 flush_max_us=9478 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:13.211507+00:00 [s3] [COOP] note run_start a=2 b=53 epoch=74
+2026-12-17T13:41:13.211591+00:00 [s3] [COOP] phase run_end -> preparing epoch=74 host=1
+2026-12-17T13:41:13.211647+00:00 [c6] [COOP] phase run_end -> preparing epoch=74 host=0
+2026-12-17T13:41:13.224419+00:00 [s3] [COOP] phase preparing -> countdown epoch=74 host=1
+2026-12-17T13:41:13.230834+00:00 [c6] [COOP] phase preparing -> countdown epoch=74 host=0
+2026-12-17T13:41:13.330538+00:00 [s3] [CPF] seq=308 ms=1016 frames=32 render_max_us=2386 flush_max_us=8246 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:14.224638+00:00 [s3] [COOP] phase countdown -> playing epoch=74 host=1
+2026-12-17T13:41:14.231105+00:00 [c6] [CPF] seq=271 ms=1009 frames=34 render_max_us=2162 flush_max_us=9713 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:14.237080+00:00 [c6] [COOP] phase countdown -> playing epoch=74 host=0
+2026-12-17T13:41:14.367853+00:00 [s3] [CPF] seq=309 ms=1005 frames=32 render_max_us=2380 flush_max_us=8251 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:15.266285+00:00 [c6] [CPF] seq=272 ms=1021 frames=32 render_max_us=1818 flush_max_us=9431 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:15.408539+00:00 [s3] [CPF] seq=310 ms=1009 frames=31 render_max_us=2013 flush_max_us=8216 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:15.994416+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=74
+2026-12-17T13:41:15.994518+00:00 [s3] [COOP] phase playing -> run_end epoch=74 host=1
+2026-12-17T13:41:16.007274+00:00 [c6] [COOP] phase playing -> run_end epoch=74 host=0
+2026-12-17T13:41:16.298987+00:00 [c6] [CPF] seq=273 ms=1001 frames=32 render_max_us=2197 flush_max_us=9413 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:16.479270+00:00 [s3] [CPF] seq=311 ms=1031 frames=32 render_max_us=2270 flush_max_us=8212 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:16.793536+00:00 [s3] [COOP] note run_start a=2 b=54 epoch=75
+2026-12-17T13:41:16.793622+00:00 [s3] [COOP] phase run_end -> preparing epoch=75 host=1
+2026-12-17T13:41:16.806466+00:00 [c6] [COOP] phase run_end -> preparing epoch=75 host=0
+2026-12-17T13:41:16.812981+00:00 [s3] [COOP] phase preparing -> countdown epoch=75 host=1
+2026-12-17T13:41:16.819538+00:00 [c6] [COOP] phase preparing -> countdown epoch=75 host=0
+2026-12-17T13:41:17.357064+00:00 [c6] [CPF] seq=274 ms=1026 frames=35 render_max_us=2129 flush_max_us=9693 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:17.526176+00:00 [s3] [CPF] seq=312 ms=1017 frames=33 render_max_us=2221 flush_max_us=8230 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:17.816818+00:00 [c6] [COOP] phase countdown -> playing epoch=75 host=0
+2026-12-17T13:41:17.823416+00:00 [s3] [COOP] phase countdown -> playing epoch=75 host=1
+2026-12-17T13:41:18.414968+00:00 [c6] [CPF] seq=275 ms=1028 frames=33 render_max_us=2037 flush_max_us=9459 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:18.571854+00:00 [s3] [CPF] seq=313 ms=1015 frames=32 render_max_us=2185 flush_max_us=8231 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:19.465462+00:00 [c6] [CPF] seq=276 ms=1021 frames=32 render_max_us=2013 flush_max_us=9474 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:19.570138+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=75
+2026-12-17T13:41:19.570229+00:00 [s3] [COOP] phase playing -> run_end epoch=75 host=1
+2026-12-17T13:41:19.575496+00:00 [c6] [COOP] phase playing -> run_end epoch=75 host=0
+2026-12-17T13:41:19.637628+00:00 [s3] [CPF] seq=314 ms=1034 frames=32 render_max_us=2212 flush_max_us=8215 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:20.364981+00:00 [s3] [COOP] note run_start a=2 b=55 epoch=76
+2026-12-17T13:41:20.365076+00:00 [s3] [COOP] phase run_end -> preparing epoch=76 host=1
+2026-12-17T13:41:20.377198+00:00 [c6] [COOP] phase run_end -> preparing epoch=76 host=0
+2026-12-17T13:41:20.383675+00:00 [s3] [COOP] phase preparing -> countdown epoch=76 host=1
+2026-12-17T13:41:20.396520+00:00 [c6] [COOP] phase preparing -> countdown epoch=76 host=0
+2026-12-17T13:41:20.521423+00:00 [c6] [CPF] seq=277 ms=1026 frames=35 render_max_us=2307 flush_max_us=9706 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:20.684727+00:00 [s3] [CPF] seq=315 ms=1011 frames=32 render_max_us=2222 flush_max_us=8226 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:21.382330+00:00 [c6] [COOP] phase countdown -> playing epoch=76 host=0
+2026-12-17T13:41:21.395171+00:00 [s3] [COOP] phase countdown -> playing epoch=76 host=1
+2026-12-17T13:41:21.555217+00:00 [c6] [CPF] seq=278 ms=1000 frames=33 render_max_us=1968 flush_max_us=9489 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:21.734586+00:00 [s3] [CPF] seq=316 ms=1022 frames=33 render_max_us=2333 flush_max_us=8220 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:22.599239+00:00 [c6] [CPF] seq=279 ms=1013 frames=32 render_max_us=1830 flush_max_us=9488 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:22.778321+00:00 [s3] [CPF] seq=317 ms=1010 frames=31 render_max_us=2018 flush_max_us=8222 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:23.142241+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=76
+2026-12-17T13:41:23.142326+00:00 [s3] [COOP] phase playing -> run_end epoch=76 host=1
+2026-12-17T13:41:23.148787+00:00 [c6] [COOP] phase playing -> run_end epoch=76 host=0
+2026-12-17T13:41:23.656937+00:00 [c6] [CPF] seq=280 ms=1029 frames=33 render_max_us=2174 flush_max_us=9464 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:23.825621+00:00 [s3] [CPF] seq=318 ms=1007 frames=31 render_max_us=2317 flush_max_us=8213 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:23.944753+00:00 [s3] [COOP] note run_start a=2 b=56 epoch=77
+2026-12-17T13:41:23.944848+00:00 [s3] [COOP] phase run_end -> preparing epoch=77 host=1
+2026-12-17T13:41:23.945066+00:00 [c6] [COOP] phase run_end -> preparing epoch=77 host=0
+2026-12-17T13:41:23.963920+00:00 [s3] [COOP] phase preparing -> countdown epoch=77 host=1
+2026-12-17T13:41:23.964063+00:00 [c6] [COOP] phase preparing -> countdown epoch=77 host=0
+2026-12-17T13:41:24.719008+00:00 [c6] [CPF] seq=281 ms=1026 frames=35 render_max_us=2201 flush_max_us=9507 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:24.871853+00:00 [s3] [CPF] seq=319 ms=1019 frames=33 render_max_us=2363 flush_max_us=8280 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:24.972156+00:00 [s3] [COOP] phase countdown -> playing epoch=77 host=1
+2026-12-17T13:41:24.972369+00:00 [c6] [COOP] phase countdown -> playing epoch=77 host=0
+2026-12-17T13:41:25.767130+00:00 [c6] [CPF] seq=282 ms=1021 frames=33 render_max_us=1970 flush_max_us=9410 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:25.914931+00:00 [s3] [CPF] seq=320 ms=1010 frames=32 render_max_us=2179 flush_max_us=8223 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:26.720481+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=77
+2026-12-17T13:41:26.720565+00:00 [s3] [COOP] phase playing -> run_end epoch=77 host=1
+2026-12-17T13:41:26.727035+00:00 [c6] [COOP] phase playing -> run_end epoch=77 host=0
+2026-12-17T13:41:26.830799+00:00 [c6] [CPF] seq=283 ms=1028 frames=32 render_max_us=2176 flush_max_us=9254 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:26.968864+00:00 [s3] [CPF] seq=321 ms=1023 frames=32 render_max_us=2225 flush_max_us=8230 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:27.525668+00:00 [s3] [COOP] note run_start a=2 b=57 epoch=78
+2026-12-17T13:41:27.525763+00:00 [s3] [COOP] phase run_end -> preparing epoch=78 host=1
+2026-12-17T13:41:27.525835+00:00 [c6] [COOP] phase run_end -> preparing epoch=78 host=0
+2026-12-17T13:41:27.538787+00:00 [s3] [COOP] phase preparing -> countdown epoch=78 host=1
+2026-12-17T13:41:27.545461+00:00 [c6] [COOP] phase preparing -> countdown epoch=78 host=0
+2026-12-17T13:41:27.862382+00:00 [c6] [CPF] seq=284 ms=1003 frames=34 render_max_us=2189 flush_max_us=9597 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:28.001544+00:00 [s3] [CPF] seq=322 ms=1003 frames=32 render_max_us=2405 flush_max_us=8226 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:28.543127+00:00 [s3] [COOP] phase countdown -> playing epoch=78 host=1
+2026-12-17T13:41:28.555269+00:00 [c6] [COOP] phase countdown -> playing epoch=78 host=0
+2026-12-17T13:41:28.916862+00:00 [c6] [CPF] seq=285 ms=1024 frames=34 render_max_us=2169 flush_max_us=9423 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:29.053623+00:00 [s3] [CPF] seq=323 ms=1023 frames=32 render_max_us=2185 flush_max_us=8241 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:29.958226+00:00 [c6] [CPF] seq=286 ms=1009 frames=32 render_max_us=2054 flush_max_us=9461 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:30.094809+00:00 [s3] [CPF] seq=324 ms=1011 frames=31 render_max_us=2076 flush_max_us=8268 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:30.311118+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=78
+2026-12-17T13:41:30.311204+00:00 [s3] [COOP] phase playing -> run_end epoch=78 host=1
+2026-12-17T13:41:30.323998+00:00 [c6] [COOP] phase playing -> run_end epoch=78 host=0
+2026-12-17T13:41:31.018447+00:00 [c6] [CPF] seq=287 ms=1030 frames=34 render_max_us=2181 flush_max_us=9403 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:31.106717+00:00 [s3] [COOP] note run_start a=2 b=58 epoch=79
+2026-12-17T13:41:31.106826+00:00 [s3] [COOP] phase run_end -> preparing epoch=79 host=1
+2026-12-17T13:41:31.119695+00:00 [c6] [COOP] phase run_end -> preparing epoch=79 host=0
+2026-12-17T13:41:31.131727+00:00 [s3] [COOP] phase preparing -> countdown epoch=79 host=1
+2026-12-17T13:41:31.138271+00:00 [s3] [CPF] seq=325 ms=1009 frames=32 render_max_us=2240 flush_max_us=8232 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:31.138421+00:00 [c6] [COOP] phase preparing -> countdown epoch=79 host=0
+2026-12-17T13:41:32.077871+00:00 [c6] [CPF] seq=288 ms=1026 frames=35 render_max_us=2217 flush_max_us=9709 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:32.128122+00:00 [s3] [COOP] phase countdown -> playing epoch=79 host=1
+2026-12-17T13:41:32.128244+00:00 [c6] [COOP] phase countdown -> playing epoch=79 host=0
+2026-12-17T13:41:32.171844+00:00 [s3] [CPF] seq=326 ms=1004 frames=32 render_max_us=2259 flush_max_us=8254 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:33.126074+00:00 [c6] [CPF] seq=289 ms=1021 frames=32 render_max_us=1993 flush_max_us=9247 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:33.213757+00:00 [s3] [CPF] seq=327 ms=1006 frames=31 render_max_us=2050 flush_max_us=8211 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:33.896372+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=79
+2026-12-17T13:41:33.896465+00:00 [s3] [COOP] phase playing -> run_end epoch=79 host=1
+2026-12-17T13:41:33.901888+00:00 [c6] [COOP] phase playing -> run_end epoch=79 host=0
+2026-12-17T13:41:34.159766+00:00 [c6] [CPF] seq=290 ms=1003 frames=32 render_max_us=2179 flush_max_us=9488 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:34.270942+00:00 [s3] [CPF] seq=328 ms=1023 frames=32 render_max_us=2217 flush_max_us=8270 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:34.707762+00:00 [s3] [COOP] note run_start a=2 b=59 epoch=80
+2026-12-17T13:41:34.707834+00:00 [s3] [COOP] phase run_end -> preparing epoch=80 host=1
+2026-12-17T13:41:34.714210+00:00 [c6] [COOP] phase run_end -> preparing epoch=80 host=0
+2026-12-17T13:41:34.726410+00:00 [s3] [COOP] phase preparing -> countdown epoch=80 host=1
+2026-12-17T13:41:34.726552+00:00 [c6] [COOP] phase preparing -> countdown epoch=80 host=0
+2026-12-17T13:41:35.198469+00:00 [c6] [CPF] seq=291 ms=1009 frames=34 render_max_us=2093 flush_max_us=9716 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:35.309769+00:00 [s3] [CPF] seq=329 ms=1007 frames=33 render_max_us=2408 flush_max_us=8220 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:35.726408+00:00 [s3] [COOP] phase countdown -> playing epoch=80 host=1
+2026-12-17T13:41:35.739399+00:00 [c6] [COOP] phase countdown -> playing epoch=80 host=0
+2026-12-17T13:41:36.242294+00:00 [c6] [CPF] seq=292 ms=1009 frames=33 render_max_us=2180 flush_max_us=9389 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:36.365529+00:00 [s3] [CPF] seq=330 ms=1027 frames=32 render_max_us=2186 flush_max_us=8235 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:37.289895+00:00 [c6] [CPF] seq=293 ms=1021 frames=32 render_max_us=2025 flush_max_us=9482 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:37.411625+00:00 [s3] [CPF] seq=331 ms=1012 frames=31 render_max_us=2014 flush_max_us=8213 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:37.489378+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=80
+2026-12-17T13:41:37.489485+00:00 [s3] [COOP] phase playing -> run_end epoch=80 host=1
+2026-12-17T13:41:37.501604+00:00 [c6] [COOP] phase playing -> run_end epoch=80 host=0
+2026-12-17T13:41:38.286713+00:00 [s3] [COOP] note run_start a=2 b=60 epoch=81
+2026-12-17T13:41:38.286810+00:00 [s3] [COOP] phase run_end -> preparing epoch=81 host=1
+2026-12-17T13:41:38.299592+00:00 [c6] [COOP] phase run_end -> preparing epoch=81 host=0
+2026-12-17T13:41:38.305779+00:00 [s3] [COOP] phase preparing -> countdown epoch=81 host=1
+2026-12-17T13:41:38.318769+00:00 [c6] [COOP] phase preparing -> countdown epoch=81 host=0
+2026-12-17T13:41:38.355259+00:00 [c6] [CPF] seq=294 ms=1030 frames=35 render_max_us=2215 flush_max_us=9697 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:38.473078+00:00 [s3] [CPF] seq=332 ms=1026 frames=33 render_max_us=2228 flush_max_us=8219 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:39.305497+00:00 [s3] [COOP] phase countdown -> playing epoch=81 host=1
+2026-12-17T13:41:39.305689+00:00 [c6] [COOP] phase countdown -> playing epoch=81 host=0
+2026-12-17T13:41:39.416004+00:00 [c6] [CPF] seq=295 ms=1031 frames=34 render_max_us=1964 flush_max_us=9405 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:39.518432+00:00 [s3] [CPF] seq=333 ms=1012 frames=32 render_max_us=2195 flush_max_us=8218 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:40.473455+00:00 [c6] [CPF] seq=296 ms=1026 frames=32 render_max_us=1822 flush_max_us=9463 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:40.553694+00:00 [s3] [CPF] seq=334 ms=1004 frames=31 render_max_us=2014 flush_max_us=8245 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:41.058614+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=81
+2026-12-17T13:41:41.058700+00:00 [s3] [COOP] phase playing -> run_end epoch=81 host=1
+2026-12-17T13:41:41.077784+00:00 [c6] [COOP] phase playing -> run_end epoch=81 host=0
+2026-12-17T13:41:41.523364+00:00 [c6] [CPF] seq=297 ms=1019 frames=33 render_max_us=2208 flush_max_us=9463 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:41.603693+00:00 [s3] [CPF] seq=335 ms=1019 frames=32 render_max_us=2218 flush_max_us=8223 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:41.857982+00:00 [s3] [COOP] note run_start a=2 b=61 epoch=82
+2026-12-17T13:41:41.858071+00:00 [s3] [COOP] phase run_end -> preparing epoch=82 host=1
+2026-12-17T13:41:41.876701+00:00 [s3] [COOP] phase preparing -> countdown epoch=82 host=1
+2026-12-17T13:41:41.876821+00:00 [c6] [COOP] phase run_end -> preparing epoch=82 host=0
+2026-12-17T13:41:41.895956+00:00 [c6] [COOP] phase preparing -> countdown epoch=82 host=0
+2026-12-17T13:41:42.556607+00:00 [c6] [CPF] seq=298 ms=1000 frames=34 render_max_us=2225 flush_max_us=9466 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:42.663212+00:00 [s3] [CPF] seq=336 ms=1026 frames=33 render_max_us=2328 flush_max_us=8241 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:42.875058+00:00 [s3] [COOP] phase countdown -> playing epoch=82 host=1
+2026-12-17T13:41:42.875196+00:00 [c6] [COOP] phase countdown -> playing epoch=82 host=0
+2026-12-17T13:41:43.605259+00:00 [c6] [CPF] seq=299 ms=1022 frames=33 render_max_us=2058 flush_max_us=9442 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:43.719192+00:00 [s3] [CPF] seq=337 ms=1030 frames=32 render_max_us=2182 flush_max_us=8248 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:44.637022+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=82
+2026-12-17T13:41:44.637127+00:00 [s3] [COOP] phase playing -> run_end epoch=82 host=1
+2026-12-17T13:41:44.643609+00:00 [c6] [CPF] seq=300 ms=1005 frames=32 render_max_us=1901 flush_max_us=9488 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:44.650032+00:00 [c6] [COOP] phase playing -> run_end epoch=82 host=0
+2026-12-17T13:41:44.775523+00:00 [s3] [CPF] seq=338 ms=1021 frames=32 render_max_us=2220 flush_max_us=8227 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:45.437532+00:00 [s3] [COOP] note run_start a=2 b=62 epoch=83
+2026-12-17T13:41:45.437694+00:00 [s3] [COOP] phase run_end -> preparing epoch=83 host=1
+2026-12-17T13:41:45.450536+00:00 [c6] [COOP] phase run_end -> preparing epoch=83 host=0
+2026-12-17T13:41:45.456155+00:00 [s3] [COOP] phase preparing -> countdown epoch=83 host=1
+2026-12-17T13:41:45.469048+00:00 [c6] [COOP] phase preparing -> countdown epoch=83 host=0
+2026-12-17T13:41:45.692319+00:00 [c6] [CPF] seq=301 ms=1030 frames=35 render_max_us=2195 flush_max_us=9701 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:45.827758+00:00 [s3] [CPF] seq=339 ms=1021 frames=32 render_max_us=2398 flush_max_us=8219 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:46.457517+00:00 [s3] [COOP] phase countdown -> playing epoch=83 host=1
+2026-12-17T13:41:46.457740+00:00 [c6] [COOP] phase countdown -> playing epoch=83 host=0
+2026-12-17T13:41:46.734904+00:00 [c6] [CPF] seq=302 ms=1013 frames=33 render_max_us=1963 flush_max_us=9420 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:46.865689+00:00 [s3] [CPF] seq=340 ms=1012 frames=32 render_max_us=2192 flush_max_us=8238 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:47.781246+00:00 [c6] [CPF] seq=303 ms=1013 frames=32 render_max_us=1832 flush_max_us=9468 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:47.927310+00:00 [s3] [CPF] seq=341 ms=1025 frames=32 render_max_us=2153 flush_max_us=8221 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:48.213822+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=83
+2026-12-17T13:41:48.213915+00:00 [s3] [COOP] phase playing -> run_end epoch=83 host=1
+2026-12-17T13:41:48.226698+00:00 [c6] [COOP] phase playing -> run_end epoch=83 host=0
+2026-12-17T13:41:48.823863+00:00 [c6] [CPF] seq=304 ms=1016 frames=33 render_max_us=2209 flush_max_us=9781 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:48.959825+00:00 [s3] [CPF] seq=342 ms=1007 frames=31 render_max_us=2229 flush_max_us=8235 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:49.010613+00:00 [s3] [COOP] note run_start a=2 b=63 epoch=84
+2026-12-17T13:41:49.010717+00:00 [s3] [COOP] phase run_end -> preparing epoch=84 host=1
+2026-12-17T13:41:49.023526+00:00 [c6] [COOP] phase run_end -> preparing epoch=84 host=0
+2026-12-17T13:41:49.030004+00:00 [s3] [COOP] phase preparing -> countdown epoch=84 host=1
+2026-12-17T13:41:49.041819+00:00 [c6] [COOP] phase preparing -> countdown epoch=84 host=0
+2026-12-17T13:41:49.883429+00:00 [c6] [CPF] seq=305 ms=1026 frames=35 render_max_us=1963 flush_max_us=9760 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:50.002339+00:00 [s3] [CPF] seq=343 ms=1009 frames=33 render_max_us=2405 flush_max_us=8224 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:50.027850+00:00 [c6] [COOP] phase countdown -> playing epoch=84 host=0
+2026-12-17T13:41:50.039663+00:00 [s3] [COOP] phase countdown -> playing epoch=84 host=1
+2026-12-17T13:41:50.921503+00:00 [c6] [CPF] seq=306 ms=1005 frames=32 render_max_us=2065 flush_max_us=9494 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:51.046385+00:00 [s3] [CPF] seq=344 ms=1014 frames=32 render_max_us=2181 flush_max_us=8227 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:51.798649+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=84
+2026-12-17T13:41:51.798736+00:00 [s3] [COOP] phase playing -> run_end epoch=84 host=1
+2026-12-17T13:41:51.811533+00:00 [c6] [COOP] phase playing -> run_end epoch=84 host=0
+2026-12-17T13:41:51.978874+00:00 [c6] [CPF] seq=307 ms=1026 frames=33 render_max_us=2240 flush_max_us=9479 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:52.104538+00:00 [s3] [CPF] seq=345 ms=1024 frames=32 render_max_us=2221 flush_max_us=8212 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:52.609066+00:00 [s3] [COOP] note run_start a=2 b=64 epoch=85
+2026-12-17T13:41:52.609120+00:00 [s3] [COOP] phase run_end -> preparing epoch=85 host=1
+2026-12-17T13:41:52.615443+00:00 [c6] [COOP] phase run_end -> preparing epoch=85 host=0
+2026-12-17T13:41:52.621733+00:00 [s3] [COOP] phase preparing -> countdown epoch=85 host=1
+2026-12-17T13:41:52.628036+00:00 [c6] [COOP] phase preparing -> countdown epoch=85 host=0
+2026-12-17T13:41:53.009205+00:00 [c6] [CPF] seq=308 ms=1001 frames=34 render_max_us=2365 flush_max_us=9477 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:53.146087+00:00 [s3] [CPF] seq=346 ms=1015 frames=33 render_max_us=2403 flush_max_us=8213 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:53.623164+00:00 [s3] [COOP] phase countdown -> playing epoch=85 host=1
+2026-12-17T13:41:53.635342+00:00 [c6] [COOP] phase countdown -> playing epoch=85 host=0
+2026-12-17T13:41:54.065344+00:00 [c6] [CPF] seq=309 ms=1029 frames=34 render_max_us=2129 flush_max_us=9488 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:54.201410+00:00 [s3] [CPF] seq=347 ms=1022 frames=32 render_max_us=2395 flush_max_us=8235 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:55.108808+00:00 [c6] [CPF] seq=310 ms=1013 frames=32 render_max_us=1822 flush_max_us=9408 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:55.244865+00:00 [s3] [CPF] seq=348 ms=1010 frames=31 render_max_us=2014 flush_max_us=8227 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:55.393368+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=85
+2026-12-17T13:41:55.393453+00:00 [s3] [COOP] phase playing -> run_end epoch=85 host=1
+2026-12-17T13:41:55.393508+00:00 [c6] [COOP] phase playing -> run_end epoch=85 host=0
+2026-12-17T13:41:56.152574+00:00 [c6] [CPF] seq=311 ms=1009 frames=33 render_max_us=2175 flush_max_us=9401 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:56.190755+00:00 [s3] [COOP] note run_start a=2 b=65 epoch=86
+2026-12-17T13:41:56.190826+00:00 [s3] [COOP] phase run_end -> preparing epoch=86 host=1
+2026-12-17T13:41:56.196907+00:00 [c6] [COOP] phase run_end -> preparing epoch=86 host=0
+2026-12-17T13:41:56.209640+00:00 [s3] [COOP] phase preparing -> countdown epoch=86 host=1
+2026-12-17T13:41:56.216084+00:00 [c6] [COOP] phase preparing -> countdown epoch=86 host=0
+2026-12-17T13:41:56.315324+00:00 [s3] [CPF] seq=349 ms=1031 frames=33 render_max_us=2322 flush_max_us=8235 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:56.702287+00:00 [c6] [MEM] periodic free=165684 max_alloc=143348 min_free=156040 loop_stack_free=29000
+2026-12-17T13:41:57.183959+00:00 [c6] [CPF] seq=312 ms=1000 frames=34 render_max_us=1973 flush_max_us=9709 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:41:57.209568+00:00 [s3] [COOP] phase countdown -> playing epoch=86 host=1
+2026-12-17T13:41:57.222514+00:00 [c6] [COOP] phase countdown -> playing epoch=86 host=0
+2026-12-17T13:41:57.347134+00:00 [s3] [CPF] seq=350 ms=1005 frames=32 render_max_us=2398 flush_max_us=8218 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:58.216938+00:00 [c6] [CPF] seq=313 ms=1003 frames=32 render_max_us=2068 flush_max_us=9442 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:41:58.393517+00:00 [s3] [CPF] seq=351 ms=1010 frames=31 render_max_us=2021 flush_max_us=8214 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:41:58.976224+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=86
+2026-12-17T13:41:58.976336+00:00 [s3] [COOP] phase playing -> run_end epoch=86 host=1
+2026-12-17T13:41:58.989271+00:00 [c6] [COOP] phase playing -> run_end epoch=86 host=0
+2026-12-17T13:41:59.249632+00:00 [c6] [CPF] seq=314 ms=1002 frames=32 render_max_us=2208 flush_max_us=9459 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:59.459671+00:00 [s3] [CPF] seq=352 ms=1030 frames=32 render_max_us=2245 flush_max_us=8224 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:41:59.775841+00:00 [s3] [COOP] note run_start a=2 b=66 epoch=87
+2026-12-17T13:41:59.775934+00:00 [s3] [COOP] phase run_end -> preparing epoch=87 host=1
+2026-12-17T13:41:59.787993+00:00 [c6] [COOP] phase run_end -> preparing epoch=87 host=0
+2026-12-17T13:41:59.794523+00:00 [s3] [COOP] phase preparing -> countdown epoch=87 host=1
+2026-12-17T13:41:59.800985+00:00 [c6] [COOP] phase preparing -> countdown epoch=87 host=0
+2026-12-17T13:42:00.309754+00:00 [c6] [CPF] seq=315 ms=1026 frames=35 render_max_us=2125 flush_max_us=9719 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:00.508813+00:00 [s3] [CPF] seq=353 ms=1021 frames=33 render_max_us=2392 flush_max_us=8224 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:00.796145+00:00 [s3] [COOP] phase countdown -> playing epoch=87 host=1
+2026-12-17T13:42:00.796263+00:00 [c6] [COOP] phase countdown -> playing epoch=87 host=0
+2026-12-17T13:42:01.370178+00:00 [c6] [CPF] seq=316 ms=1032 frames=33 render_max_us=2034 flush_max_us=9481 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:01.544821+00:00 [s3] [CPF] seq=354 ms=1003 frames=31 render_max_us=2181 flush_max_us=8211 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:02.414702+00:00 [c6] [CPF] seq=317 ms=1013 frames=32 render_max_us=1899 flush_max_us=9479 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:02.558296+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=87
+2026-12-17T13:42:02.558406+00:00 [s3] [COOP] phase playing -> run_end epoch=87 host=1
+2026-12-17T13:42:02.564812+00:00 [c6] [COOP] phase playing -> run_end epoch=87 host=0
+2026-12-17T13:42:02.596476+00:00 [s3] [CPF] seq=355 ms=1022 frames=32 render_max_us=2218 flush_max_us=8226 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:03.359479+00:00 [s3] [COOP] note run_start a=2 b=67 epoch=88
+2026-12-17T13:42:03.359570+00:00 [s3] [COOP] phase run_end -> preparing epoch=88 host=1
+2026-12-17T13:42:03.366009+00:00 [c6] [COOP] phase run_end -> preparing epoch=88 host=0
+2026-12-17T13:42:03.378035+00:00 [s3] [COOP] phase preparing -> countdown epoch=88 host=1
+2026-12-17T13:42:03.384334+00:00 [c6] [COOP] phase preparing -> countdown epoch=88 host=0
+2026-12-17T13:42:03.452864+00:00 [c6] [CPF] seq=318 ms=1008 frames=34 render_max_us=2182 flush_max_us=9723 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:03.647199+00:00 [s3] [CPF] seq=356 ms=1016 frames=32 render_max_us=2425 flush_max_us=8225 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:04.382953+00:00 [s3] [COOP] phase countdown -> playing epoch=88 host=1
+2026-12-17T13:42:04.383073+00:00 [c6] [COOP] phase countdown -> playing epoch=88 host=0
+2026-12-17T13:42:04.486829+00:00 [c6] [CPF] seq=319 ms=1001 frames=33 render_max_us=2112 flush_max_us=9277 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:04.691017+00:00 [s3] [CPF] seq=357 ms=1012 frames=32 render_max_us=2189 flush_max_us=8254 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:05.534007+00:00 [c6] [CPF] seq=320 ms=1021 frames=32 render_max_us=2033 flush_max_us=9418 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:05.728210+00:00 [s3] [CPF] seq=358 ms=1011 frames=31 render_max_us=2024 flush_max_us=8221 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:06.146828+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=88
+2026-12-17T13:42:06.146942+00:00 [s3] [COOP] phase playing -> run_end epoch=88 host=1
+2026-12-17T13:42:06.153429+00:00 [c6] [COOP] phase playing -> run_end epoch=88 host=0
+2026-12-17T13:42:06.596191+00:00 [c6] [CPF] seq=321 ms=1030 frames=33 render_max_us=2203 flush_max_us=9261 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:06.790482+00:00 [s3] [CPF] seq=359 ms=1024 frames=32 render_max_us=2241 flush_max_us=8225 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:06.944326+00:00 [s3] [COOP] note run_start a=2 b=68 epoch=89
+2026-12-17T13:42:06.944417+00:00 [s3] [COOP] phase run_end -> preparing epoch=89 host=1
+2026-12-17T13:42:06.950879+00:00 [c6] [COOP] phase run_end -> preparing epoch=89 host=0
+2026-12-17T13:42:06.963832+00:00 [s3] [COOP] phase preparing -> countdown epoch=89 host=1
+2026-12-17T13:42:06.963954+00:00 [c6] [COOP] phase preparing -> countdown epoch=89 host=0
+2026-12-17T13:42:07.652232+00:00 [c6] [CPF] seq=322 ms=1026 frames=35 render_max_us=2124 flush_max_us=9539 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:07.844864+00:00 [s3] [CPF] seq=360 ms=1022 frames=33 render_max_us=2412 flush_max_us=8275 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:07.963805+00:00 [s3] [COOP] phase countdown -> playing epoch=89 host=1
+2026-12-17T13:42:07.976689+00:00 [c6] [COOP] phase countdown -> playing epoch=89 host=0
+2026-12-17T13:42:08.701305+00:00 [c6] [CPF] seq=323 ms=1013 frames=33 render_max_us=2114 flush_max_us=9616 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:08.875636+00:00 [s3] [CPF] seq=361 ms=1002 frames=31 render_max_us=2142 flush_max_us=8239 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:09.719878+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=89
+2026-12-17T13:42:09.719995+00:00 [s3] [COOP] phase playing -> run_end epoch=89 host=1
+2026-12-17T13:42:09.726462+00:00 [c6] [COOP] phase playing -> run_end epoch=89 host=0
+2026-12-17T13:42:09.739256+00:00 [c6] [CPF] seq=324 ms=1009 frames=32 render_max_us=2191 flush_max_us=9568 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:09.932703+00:00 [s3] [CPF] seq=362 ms=1028 frames=32 render_max_us=2217 flush_max_us=8228 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:10.524990+00:00 [s3] [COOP] note run_start a=2 b=69 epoch=90
+2026-12-17T13:42:10.525099+00:00 [s3] [COOP] phase run_end -> preparing epoch=90 host=1
+2026-12-17T13:42:10.531513+00:00 [c6] [COOP] phase run_end -> preparing epoch=90 host=0
+2026-12-17T13:42:10.543853+00:00 [s3] [COOP] phase preparing -> countdown epoch=90 host=1
+2026-12-17T13:42:10.550332+00:00 [c6] [COOP] phase preparing -> countdown epoch=90 host=0
+2026-12-17T13:42:10.774115+00:00 [c6] [CPF] seq=325 ms=1005 frames=34 render_max_us=2332 flush_max_us=9785 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:10.975051+00:00 [s3] [CPF] seq=363 ms=1010 frames=32 render_max_us=2227 flush_max_us=8224 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:11.541219+00:00 [s3] [COOP] phase countdown -> playing epoch=90 host=1
+2026-12-17T13:42:11.541475+00:00 [c6] [COOP] phase countdown -> playing epoch=90 host=0
+2026-12-17T13:42:11.817100+00:00 [c6] [CPF] seq=326 ms=1008 frames=33 render_max_us=1957 flush_max_us=9435 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:12.017161+00:00 [s3] [CPF] seq=364 ms=1013 frames=32 render_max_us=2184 flush_max_us=8246 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:12.855223+00:00 [c6] [CPF] seq=327 ms=1009 frames=32 render_max_us=2031 flush_max_us=9481 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:13.067173+00:00 [s3] [CPF] seq=365 ms=1011 frames=31 render_max_us=2127 flush_max_us=8213 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:13.316057+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=90
+2026-12-17T13:42:13.316179+00:00 [s3] [COOP] phase playing -> run_end epoch=90 host=1
+2026-12-17T13:42:13.321840+00:00 [c6] [COOP] phase playing -> run_end epoch=90 host=0
+2026-12-17T13:42:13.894387+00:00 [c6] [CPF] seq=328 ms=1007 frames=33 render_max_us=2191 flush_max_us=9518 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:14.111562+00:00 [s3] [COOP] note run_start a=2 b=70 epoch=91
+2026-12-17T13:42:14.111665+00:00 [s3] [COOP] phase run_end -> preparing epoch=91 host=1
+2026-12-17T13:42:14.118090+00:00 [s3] [CPF] seq=366 ms=1023 frames=32 render_max_us=2349 flush_max_us=8225 key_lat_max_ms=0 level=0 phase=preparing paused=1 mode=radio
+2026-12-17T13:42:14.118206+00:00 [c6] [COOP] phase run_end -> preparing epoch=91 host=0
+2026-12-17T13:42:14.130946+00:00 [s3] [COOP] phase preparing -> countdown epoch=91 host=1
+2026-12-17T13:42:14.137436+00:00 [c6] [COOP] phase preparing -> countdown epoch=91 host=0
+2026-12-17T13:42:14.950260+00:00 [c6] [CPF] seq=329 ms=1026 frames=35 render_max_us=1960 flush_max_us=9669 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:15.132629+00:00 [s3] [COOP] phase countdown -> playing epoch=91 host=1
+2026-12-17T13:42:15.138467+00:00 [s3] [CPF] seq=367 ms=1001 frames=32 render_max_us=2285 flush_max_us=8275 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:15.145014+00:00 [c6] [COOP] phase countdown -> playing epoch=91 host=0
+2026-12-17T13:42:15.999230+00:00 [c6] [CPF] seq=330 ms=1017 frames=33 render_max_us=1958 flush_max_us=9462 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:16.180449+00:00 [s3] [CPF] seq=368 ms=1008 frames=31 render_max_us=2021 flush_max_us=8234 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:16.896533+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=91
+2026-12-17T13:42:16.896659+00:00 [s3] [COOP] phase playing -> run_end epoch=91 host=1
+2026-12-17T13:42:16.903162+00:00 [c6] [COOP] phase playing -> run_end epoch=91 host=0
+2026-12-17T13:42:17.040668+00:00 [c6] [CPF] seq=331 ms=1011 frames=32 render_max_us=2191 flush_max_us=9584 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:17.234402+00:00 [s3] [CPF] seq=369 ms=1028 frames=32 render_max_us=2219 flush_max_us=8225 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:17.711220+00:00 [s3] [COOP] note run_start a=2 b=71 epoch=92
+2026-12-17T13:42:17.711317+00:00 [s3] [COOP] phase run_end -> preparing epoch=92 host=1
+2026-12-17T13:42:17.711390+00:00 [c6] [COOP] phase run_end -> preparing epoch=92 host=0
+2026-12-17T13:42:17.723452+00:00 [s3] [COOP] phase preparing -> countdown epoch=92 host=1
+2026-12-17T13:42:17.730001+00:00 [c6] [COOP] phase preparing -> countdown epoch=92 host=0
+2026-12-17T13:42:18.083715+00:00 [c6] [CPF] seq=332 ms=1011 frames=34 render_max_us=2176 flush_max_us=9600 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:18.280346+00:00 [s3] [CPF] seq=370 ms=1015 frames=33 render_max_us=2408 flush_max_us=8222 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:18.727072+00:00 [s3] [COOP] phase countdown -> playing epoch=92 host=1
+2026-12-17T13:42:18.727213+00:00 [c6] [COOP] phase countdown -> playing epoch=92 host=0
+2026-12-17T13:42:19.128776+00:00 [c6] [CPF] seq=333 ms=1016 frames=33 render_max_us=1973 flush_max_us=9281 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:19.332632+00:00 [s3] [CPF] seq=371 ms=1017 frames=32 render_max_us=2186 flush_max_us=8234 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:20.173922+00:00 [c6] [CPF] seq=334 ms=1017 frames=32 render_max_us=1999 flush_max_us=9254 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:20.360807+00:00 [s3] [CPF] seq=372 ms=1002 frames=31 render_max_us=2225 flush_max_us=8221 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:20.484337+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=92
+2026-12-17T13:42:20.484553+00:00 [s3] [COOP] phase playing -> run_end epoch=92 host=1
+2026-12-17T13:42:20.491034+00:00 [c6] [COOP] phase playing -> run_end epoch=92 host=0
+2026-12-17T13:42:21.218294+00:00 [c6] [CPF] seq=335 ms=1009 frames=33 render_max_us=2208 flush_max_us=9432 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:21.292055+00:00 [s3] [COOP] note run_start a=2 b=72 epoch=93
+2026-12-17T13:42:21.292174+00:00 [s3] [COOP] phase run_end -> preparing epoch=93 host=1
+2026-12-17T13:42:21.292261+00:00 [c6] [COOP] phase run_end -> preparing epoch=93 host=0
+2026-12-17T13:42:21.305099+00:00 [s3] [COOP] phase preparing -> countdown epoch=93 host=1
+2026-12-17T13:42:21.311702+00:00 [c6] [COOP] phase preparing -> countdown epoch=93 host=0
+2026-12-17T13:42:21.411496+00:00 [s3] [CPF] seq=373 ms=1016 frames=32 render_max_us=2227 flush_max_us=8222 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:22.250978+00:00 [c6] [CPF] seq=336 ms=1004 frames=34 render_max_us=1977 flush_max_us=9600 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:22.307161+00:00 [s3] [COOP] phase countdown -> playing epoch=93 host=1
+2026-12-17T13:42:22.307468+00:00 [c6] [COOP] phase countdown -> playing epoch=93 host=0
+2026-12-17T13:42:22.444841+00:00 [s3] [CPF] seq=374 ms=1004 frames=32 render_max_us=2197 flush_max_us=8222 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:23.299776+00:00 [c6] [CPF] seq=337 ms=1017 frames=32 render_max_us=1970 flush_max_us=9405 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:23.490510+00:00 [s3] [CPF] seq=375 ms=1009 frames=31 render_max_us=2018 flush_max_us=8222 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:24.068944+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=93
+2026-12-17T13:42:24.069069+00:00 [s3] [COOP] phase playing -> run_end epoch=93 host=1
+2026-12-17T13:42:24.069157+00:00 [c6] [COOP] phase playing -> run_end epoch=93 host=0
+2026-12-17T13:42:24.331333+00:00 [c6] [CPF] seq=338 ms=1002 frames=32 render_max_us=2198 flush_max_us=9486 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:24.548624+00:00 [s3] [CPF] seq=376 ms=1024 frames=32 render_max_us=2238 flush_max_us=8229 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:24.870358+00:00 [s3] [COOP] note run_start a=2 b=73 epoch=94
+2026-12-17T13:42:24.870478+00:00 [s3] [COOP] phase run_end -> preparing epoch=94 host=1
+2026-12-17T13:42:24.876945+00:00 [c6] [COOP] phase run_end -> preparing epoch=94 host=0
+2026-12-17T13:42:24.883359+00:00 [s3] [COOP] phase preparing -> countdown epoch=94 host=1
+2026-12-17T13:42:24.889812+00:00 [c6] [COOP] phase preparing -> countdown epoch=94 host=0
+2026-12-17T13:42:25.394819+00:00 [c6] [CPF] seq=339 ms=1030 frames=35 render_max_us=2204 flush_max_us=9589 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:25.594692+00:00 [s3] [CPF] seq=377 ms=1019 frames=33 render_max_us=2584 flush_max_us=8241 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:25.893086+00:00 [s3] [COOP] phase countdown -> playing epoch=94 host=1
+2026-12-17T13:42:25.899572+00:00 [c6] [COOP] phase countdown -> playing epoch=94 host=0
+2026-12-17T13:42:26.434532+00:00 [c6] [CPF] seq=340 ms=1009 frames=33 render_max_us=2172 flush_max_us=9423 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:26.632695+00:00 [s3] [CPF] seq=378 ms=1007 frames=32 render_max_us=2197 flush_max_us=8217 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:27.490769+00:00 [c6] [CPF] seq=341 ms=1029 frames=32 render_max_us=1828 flush_max_us=9462 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:27.636670+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=94
+2026-12-17T13:42:27.636763+00:00 [s3] [COOP] phase playing -> run_end epoch=94 host=1
+2026-12-17T13:42:27.648521+00:00 [c6] [COOP] phase playing -> run_end epoch=94 host=0
+2026-12-17T13:42:27.678248+00:00 [s3] [CPF] seq=379 ms=1008 frames=31 render_max_us=2215 flush_max_us=8216 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:28.440048+00:00 [s3] [COOP] note run_start a=2 b=74 epoch=95
+2026-12-17T13:42:28.440155+00:00 [s3] [COOP] phase run_end -> preparing epoch=95 host=1
+2026-12-17T13:42:28.446555+00:00 [c6] [COOP] phase run_end -> preparing epoch=95 host=0
+2026-12-17T13:42:28.456944+00:00 [s3] [COOP] phase preparing -> countdown epoch=95 host=1
+2026-12-17T13:42:28.463357+00:00 [c6] [COOP] phase preparing -> countdown epoch=95 host=0
+2026-12-17T13:42:28.532597+00:00 [c6] [CPF] seq=342 ms=1005 frames=34 render_max_us=2334 flush_max_us=9698 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:28.721728+00:00 [s3] [CPF] seq=380 ms=1016 frames=32 render_max_us=2294 flush_max_us=8215 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:29.457389+00:00 [s3] [COOP] phase countdown -> playing epoch=95 host=1
+2026-12-17T13:42:29.470278+00:00 [c6] [COOP] phase countdown -> playing epoch=95 host=0
+2026-12-17T13:42:29.570579+00:00 [c6] [CPF] seq=343 ms=1012 frames=34 render_max_us=2174 flush_max_us=9602 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:29.769606+00:00 [s3] [CPF] seq=381 ms=1013 frames=32 render_max_us=2279 flush_max_us=8269 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:30.630386+00:00 [c6] [CPF] seq=344 ms=1025 frames=32 render_max_us=1831 flush_max_us=9422 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:30.805247+00:00 [s3] [CPF] seq=382 ms=1009 frames=31 render_max_us=2025 flush_max_us=8226 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:31.216162+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=95
+2026-12-17T13:42:31.216264+00:00 [s3] [COOP] phase playing -> run_end epoch=95 host=1
+2026-12-17T13:42:31.221851+00:00 [c6] [COOP] phase playing -> run_end epoch=95 host=0
+2026-12-17T13:42:31.666942+00:00 [c6] [CPF] seq=345 ms=1007 frames=32 render_max_us=2172 flush_max_us=9423 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:31.859348+00:00 [s3] [CPF] seq=383 ms=1022 frames=32 render_max_us=2224 flush_max_us=8231 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:32.014764+00:00 [s3] [COOP] note run_start a=2 b=75 epoch=96
+2026-12-17T13:42:32.014889+00:00 [s3] [COOP] phase run_end -> preparing epoch=96 host=1
+2026-12-17T13:42:32.021311+00:00 [c6] [COOP] phase run_end -> preparing epoch=96 host=0
+2026-12-17T13:42:32.034132+00:00 [s3] [COOP] phase preparing -> countdown epoch=96 host=1
+2026-12-17T13:42:32.046867+00:00 [c6] [COOP] phase preparing -> countdown epoch=96 host=0
+2026-12-17T13:42:32.699414+00:00 [c6] [CPF] seq=346 ms=1004 frames=34 render_max_us=2187 flush_max_us=9900 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:32.917305+00:00 [s3] [CPF] seq=384 ms=1026 frames=33 render_max_us=2400 flush_max_us=8247 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:33.032319+00:00 [s3] [COOP] phase countdown -> playing epoch=96 host=1
+2026-12-17T13:42:33.032496+00:00 [c6] [COOP] phase countdown -> playing epoch=96 host=0
+2026-12-17T13:42:33.735811+00:00 [c6] [CPF] seq=347 ms=1005 frames=32 render_max_us=2054 flush_max_us=9408 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:33.978433+00:00 [s3] [CPF] seq=385 ms=1027 frames=32 render_max_us=2145 flush_max_us=8233 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:34.780502+00:00 [c6] [CPF] seq=348 ms=1013 frames=32 render_max_us=2081 flush_max_us=9425 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:34.793400+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=96
+2026-12-17T13:42:34.793516+00:00 [s3] [COOP] phase playing -> run_end epoch=96 host=1
+2026-12-17T13:42:34.799985+00:00 [c6] [COOP] phase playing -> run_end epoch=96 host=0
+2026-12-17T13:42:35.005211+00:00 [s3] [CPF] seq=386 ms=1000 frames=31 render_max_us=2214 flush_max_us=8233 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:35.590606+00:00 [s3] [COOP] note run_start a=2 b=76 epoch=97
+2026-12-17T13:42:35.590748+00:00 [s3] [COOP] phase run_end -> preparing epoch=97 host=1
+2026-12-17T13:42:35.597193+00:00 [c6] [COOP] phase run_end -> preparing epoch=97 host=0
+2026-12-17T13:42:35.609933+00:00 [s3] [COOP] phase preparing -> countdown epoch=97 host=1
+2026-12-17T13:42:35.616363+00:00 [c6] [COOP] phase preparing -> countdown epoch=97 host=0
+2026-12-17T13:42:35.808728+00:00 [c6] [CPF] seq=349 ms=1001 frames=34 render_max_us=2203 flush_max_us=9725 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:36.042026+00:00 [s3] [CPF] seq=387 ms=1006 frames=32 render_max_us=2471 flush_max_us=8235 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:36.613961+00:00 [s3] [COOP] phase countdown -> playing epoch=97 host=1
+2026-12-17T13:42:36.626770+00:00 [c6] [COOP] phase countdown -> playing epoch=97 host=0
+2026-12-17T13:42:36.859982+00:00 [c6] [CPF] seq=350 ms=1020 frames=34 render_max_us=2183 flush_max_us=9483 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:37.087875+00:00 [s3] [CPF] seq=388 ms=1014 frames=32 render_max_us=2189 flush_max_us=8240 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:37.907220+00:00 [c6] [CPF] seq=351 ms=1017 frames=32 render_max_us=1975 flush_max_us=9475 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:38.125671+00:00 [s3] [CPF] seq=389 ms=1003 frames=31 render_max_us=2027 flush_max_us=8231 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:38.366743+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=97
+2026-12-17T13:42:38.366891+00:00 [s3] [COOP] phase playing -> run_end epoch=97 host=1
+2026-12-17T13:42:38.379637+00:00 [c6] [COOP] phase playing -> run_end epoch=97 host=0
+2026-12-17T13:42:38.949920+00:00 [c6] [CPF] seq=352 ms=1009 frames=33 render_max_us=2197 flush_max_us=9548 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:39.167677+00:00 [s3] [COOP] note run_start a=2 b=77 epoch=98
+2026-12-17T13:42:39.167923+00:00 [s3] [COOP] phase run_end -> preparing epoch=98 host=1
+2026-12-17T13:42:39.174430+00:00 [s3] [CPF] seq=390 ms=1018 frames=32 render_max_us=2421 flush_max_us=8208 key_lat_max_ms=0 level=0 phase=preparing paused=1 mode=radio
+2026-12-17T13:42:39.174548+00:00 [c6] [COOP] phase run_end -> preparing epoch=98 host=0
+2026-12-17T13:42:39.187339+00:00 [s3] [COOP] phase preparing -> countdown epoch=98 host=1
+2026-12-17T13:42:39.193878+00:00 [c6] [COOP] phase preparing -> countdown epoch=98 host=0
+2026-12-17T13:42:40.007103+00:00 [c6] [CPF] seq=353 ms=1026 frames=35 render_max_us=2168 flush_max_us=9710 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:40.199430+00:00 [s3] [COOP] phase countdown -> playing epoch=98 host=1
+2026-12-17T13:42:40.199552+00:00 [c6] [COOP] phase countdown -> playing epoch=98 host=0
+2026-12-17T13:42:40.205164+00:00 [s3] [CPF] seq=391 ms=1013 frames=33 render_max_us=2430 flush_max_us=8239 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:41.060497+00:00 [c6] [CPF] seq=354 ms=1025 frames=33 render_max_us=1944 flush_max_us=9492 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:41.249739+00:00 [s3] [CPF] seq=392 ms=1009 frames=31 render_max_us=2018 flush_max_us=8228 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:41.958440+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=98
+2026-12-17T13:42:41.958544+00:00 [s3] [COOP] phase playing -> run_end epoch=98 host=1
+2026-12-17T13:42:41.958632+00:00 [c6] [COOP] phase playing -> run_end epoch=98 host=0
+2026-12-17T13:42:42.098763+00:00 [c6] [CPF] seq=355 ms=1005 frames=32 render_max_us=2196 flush_max_us=9420 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:42.299630+00:00 [s3] [CPF] seq=393 ms=1019 frames=32 render_max_us=2217 flush_max_us=8224 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:42.767908+00:00 [s3] [COOP] note run_start a=2 b=78 epoch=99
+2026-12-17T13:42:42.768048+00:00 [s3] [COOP] phase run_end -> preparing epoch=99 host=1
+2026-12-17T13:42:42.774584+00:00 [c6] [COOP] phase run_end -> preparing epoch=99 host=0
+2026-12-17T13:42:42.781084+00:00 [s3] [COOP] phase preparing -> countdown epoch=99 host=1
+2026-12-17T13:42:42.793940+00:00 [c6] [COOP] phase preparing -> countdown epoch=99 host=0
+2026-12-17T13:42:43.136617+00:00 [c6] [CPF] seq=356 ms=1011 frames=34 render_max_us=2328 flush_max_us=9701 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:43.336679+00:00 [s3] [CPF] seq=394 ms=1011 frames=33 render_max_us=2330 flush_max_us=8254 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:43.794902+00:00 [s3] [COOP] phase countdown -> playing epoch=99 host=1
+2026-12-17T13:42:43.800816+00:00 [c6] [COOP] phase countdown -> playing epoch=99 host=0
+2026-12-17T13:42:44.197317+00:00 [c6] [CPF] seq=357 ms=1028 frames=34 render_max_us=2173 flush_max_us=9473 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:44.378235+00:00 [s3] [CPF] seq=395 ms=1006 frames=32 render_max_us=2181 flush_max_us=8232 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:45.233021+00:00 [c6] [CPF] seq=358 ms=1005 frames=32 render_max_us=2053 flush_max_us=9605 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:45.421898+00:00 [s3] [CPF] seq=396 ms=1016 frames=31 render_max_us=2025 flush_max_us=8252 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:45.566019+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=99
+2026-12-17T13:42:45.566139+00:00 [s3] [COOP] phase playing -> run_end epoch=99 host=1
+2026-12-17T13:42:45.579001+00:00 [c6] [COOP] phase playing -> run_end epoch=99 host=0
+2026-12-17T13:42:46.271926+00:00 [c6] [CPF] seq=359 ms=1008 frames=33 render_max_us=2293 flush_max_us=9405 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:46.363671+00:00 [s3] [COOP] note run_start a=2 b=79 epoch=100
+2026-12-17T13:42:46.363696+00:00 [s3] [COOP] phase run_end -> preparing epoch=100 host=1
+2026-12-17T13:42:46.376325+00:00 [c6] [COOP] phase run_end -> preparing epoch=100 host=0
+2026-12-17T13:42:46.382661+00:00 [s3] [COOP] phase preparing -> countdown epoch=100 host=1
+2026-12-17T13:42:46.394718+00:00 [c6] [COOP] phase preparing -> countdown epoch=100 host=0
+2026-12-17T13:42:46.481390+00:00 [s3] [CPF] seq=397 ms=1030 frames=33 render_max_us=2491 flush_max_us=8237 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:47.328177+00:00 [c6] [CPF] seq=360 ms=1026 frames=35 render_max_us=2200 flush_max_us=9703 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:47.376969+00:00 [c6] [COOP] phase countdown -> playing epoch=100 host=0
+2026-12-17T13:42:47.395863+00:00 [s3] [COOP] phase countdown -> playing epoch=100 host=1
+2026-12-17T13:42:47.536564+00:00 [s3] [CPF] seq=398 ms=1022 frames=33 render_max_us=2262 flush_max_us=8217 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:48.359034+00:00 [c6] [CPF] seq=361 ms=1000 frames=32 render_max_us=1814 flush_max_us=9491 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:48.594466+00:00 [s3] [CPF] seq=399 ms=1025 frames=32 render_max_us=2033 flush_max_us=8212 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:49.149996+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=100
+2026-12-17T13:42:49.150113+00:00 [s3] [COOP] phase playing -> run_end epoch=100 host=1
+2026-12-17T13:42:49.156533+00:00 [c6] [COOP] phase playing -> run_end epoch=100 host=0
+2026-12-17T13:42:49.417601+00:00 [c6] [CPF] seq=362 ms=1024 frames=33 render_max_us=2196 flush_max_us=9592 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:49.627867+00:00 [s3] [CPF] seq=400 ms=1001 frames=31 render_max_us=2260 flush_max_us=8216 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:49.950603+00:00 [s3] [COOP] note run_start a=2 b=80 epoch=101
+2026-12-17T13:42:49.950716+00:00 [s3] [COOP] phase run_end -> preparing epoch=101 host=1
+2026-12-17T13:42:49.957158+00:00 [c6] [COOP] phase run_end -> preparing epoch=101 host=0
+2026-12-17T13:42:49.969961+00:00 [s3] [COOP] phase preparing -> countdown epoch=101 host=1
+2026-12-17T13:42:49.976435+00:00 [c6] [COOP] phase preparing -> countdown epoch=101 host=0
+2026-12-17T13:42:50.477865+00:00 [c6] [CPF] seq=363 ms=1030 frames=35 render_max_us=2085 flush_max_us=9707 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:50.680463+00:00 [s3] [CPF] seq=401 ms=1022 frames=33 render_max_us=2430 flush_max_us=8276 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:50.984090+00:00 [s3] [COOP] phase countdown -> playing epoch=101 host=1
+2026-12-17T13:42:50.984237+00:00 [c6] [COOP] phase countdown -> playing epoch=101 host=0
+2026-12-17T13:42:51.507452+00:00 [c6] [CPF] seq=364 ms=1001 frames=33 render_max_us=2205 flush_max_us=9476 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:51.726346+00:00 [s3] [CPF] seq=402 ms=1012 frames=32 render_max_us=2181 flush_max_us=8228 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:52.549446+00:00 [c6] [CPF] seq=365 ms=1013 frames=32 render_max_us=1813 flush_max_us=9429 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:52.740798+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=101
+2026-12-17T13:42:52.740904+00:00 [s3] [COOP] phase playing -> run_end epoch=101 host=1
+2026-12-17T13:42:52.759951+00:00 [c6] [COOP] phase playing -> run_end epoch=101 host=0
+2026-12-17T13:42:52.779012+00:00 [s3] [CPF] seq=403 ms=1021 frames=32 render_max_us=2245 flush_max_us=8230 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:53.542671+00:00 [s3] [COOP] note run_start a=2 b=81 epoch=102
+2026-12-17T13:42:53.542784+00:00 [s3] [COOP] phase run_end -> preparing epoch=102 host=1
+2026-12-17T13:42:53.555210+00:00 [c6] [COOP] phase run_end -> preparing epoch=102 host=0
+2026-12-17T13:42:53.561710+00:00 [s3] [COOP] phase preparing -> countdown epoch=102 host=1
+2026-12-17T13:42:53.574534+00:00 [c6] [COOP] phase preparing -> countdown epoch=102 host=0
+2026-12-17T13:42:53.611511+00:00 [c6] [CPF] seq=366 ms=1029 frames=35 render_max_us=2189 flush_max_us=9462 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:53.828179+00:00 [s3] [CPF] seq=404 ms=1015 frames=32 render_max_us=2303 flush_max_us=8236 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:54.563379+00:00 [c6] [COOP] phase countdown -> playing epoch=102 host=0
+2026-12-17T13:42:54.576264+00:00 [s3] [COOP] phase countdown -> playing epoch=102 host=1
+2026-12-17T13:42:54.667802+00:00 [c6] [CPF] seq=367 ms=1022 frames=34 render_max_us=1967 flush_max_us=9428 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:54.882151+00:00 [s3] [CPF] seq=405 ms=1022 frames=33 render_max_us=2189 flush_max_us=8244 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:55.710752+00:00 [c6] [CPF] seq=368 ms=1013 frames=32 render_max_us=2050 flush_max_us=9466 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:55.917881+00:00 [s3] [CPF] seq=406 ms=1010 frames=31 render_max_us=2016 flush_max_us=8219 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:56.330482+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=102
+2026-12-17T13:42:56.330594+00:00 [s3] [COOP] phase playing -> run_end epoch=102 host=1
+2026-12-17T13:42:56.349653+00:00 [c6] [COOP] phase playing -> run_end epoch=102 host=0
+2026-12-17T13:42:56.713441+00:00 [c6] [MEM] periodic free=165672 max_alloc=143348 min_free=156040 loop_stack_free=29000
+2026-12-17T13:42:56.763028+00:00 [c6] [CPF] seq=369 ms=1025 frames=33 render_max_us=2201 flush_max_us=9424 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:56.976313+00:00 [s3] [CPF] seq=407 ms=1027 frames=32 render_max_us=2221 flush_max_us=8228 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:42:57.130419+00:00 [s3] [COOP] note run_start a=2 b=82 epoch=103
+2026-12-17T13:42:57.130526+00:00 [s3] [COOP] phase run_end -> preparing epoch=103 host=1
+2026-12-17T13:42:57.149677+00:00 [s3] [COOP] phase preparing -> countdown epoch=103 host=1
+2026-12-17T13:42:57.149878+00:00 [c6] [COOP] phase run_end -> preparing epoch=103 host=0
+2026-12-17T13:42:57.162707+00:00 [c6] [COOP] phase preparing -> countdown epoch=103 host=0
+2026-12-17T13:42:57.820187+00:00 [c6] [CPF] seq=370 ms=1025 frames=35 render_max_us=2186 flush_max_us=9712 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:58.035915+00:00 [s3] [CPF] seq=408 ms=1023 frames=33 render_max_us=2216 flush_max_us=8228 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:42:58.154896+00:00 [s3] [COOP] phase countdown -> playing epoch=103 host=1
+2026-12-17T13:42:58.155054+00:00 [c6] [COOP] phase countdown -> playing epoch=103 host=0
+2026-12-17T13:42:58.858739+00:00 [c6] [CPF] seq=371 ms=1005 frames=32 render_max_us=1954 flush_max_us=9462 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:59.071547+00:00 [s3] [CPF] seq=409 ms=1008 frames=31 render_max_us=2177 flush_max_us=8232 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:42:59.899721+00:00 [c6] [CPF] seq=372 ms=1013 frames=32 render_max_us=1825 flush_max_us=9422 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:42:59.918900+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=103
+2026-12-17T13:42:59.919018+00:00 [s3] [COOP] phase playing -> run_end epoch=103 host=1
+2026-12-17T13:42:59.925441+00:00 [c6] [COOP] phase playing -> run_end epoch=103 host=0
+2026-12-17T13:43:00.127090+00:00 [s3] [CPF] seq=410 ms=1025 frames=32 render_max_us=2216 flush_max_us=8230 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:00.731634+00:00 [s3] [COOP] note run_start a=2 b=83 epoch=104
+2026-12-17T13:43:00.731762+00:00 [s3] [COOP] phase run_end -> preparing epoch=104 host=1
+2026-12-17T13:43:00.738214+00:00 [c6] [COOP] phase run_end -> preparing epoch=104 host=0
+2026-12-17T13:43:00.750972+00:00 [s3] [COOP] phase preparing -> countdown epoch=104 host=1
+2026-12-17T13:43:00.757104+00:00 [c6] [COOP] phase preparing -> countdown epoch=104 host=0
+2026-12-17T13:43:00.945041+00:00 [c6] [CPF] seq=373 ms=1015 frames=34 render_max_us=2209 flush_max_us=9720 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:01.180449+00:00 [s3] [CPF] seq=411 ms=1020 frames=33 render_max_us=2317 flush_max_us=8228 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:01.751116+00:00 [s3] [COOP] phase countdown -> playing epoch=104 host=1
+2026-12-17T13:43:01.763914+00:00 [c6] [COOP] phase countdown -> playing epoch=104 host=0
+2026-12-17T13:43:01.997147+00:00 [c6] [CPF] seq=374 ms=1020 frames=34 render_max_us=2148 flush_max_us=9407 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:02.225265+00:00 [s3] [CPF] seq=412 ms=1013 frames=32 render_max_us=2182 flush_max_us=8232 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:03.044180+00:00 [c6] [CPF] seq=375 ms=1018 frames=32 render_max_us=1821 flush_max_us=9472 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:03.267445+00:00 [s3] [CPF] seq=413 ms=1008 frames=31 render_max_us=2019 flush_max_us=8219 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:03.520975+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=104
+2026-12-17T13:43:03.521095+00:00 [s3] [COOP] phase playing -> run_end epoch=104 host=1
+2026-12-17T13:43:03.521182+00:00 [c6] [COOP] phase playing -> run_end epoch=104 host=0
+2026-12-17T13:43:04.088291+00:00 [c6] [CPF] seq=376 ms=1013 frames=33 render_max_us=2202 flush_max_us=9485 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:04.306512+00:00 [s3] [CPF] seq=414 ms=1010 frames=31 render_max_us=2219 flush_max_us=8215 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:04.319297+00:00 [s3] [COOP] note run_start a=2 b=84 epoch=105
+2026-12-17T13:43:04.319376+00:00 [s3] [COOP] phase run_end -> preparing epoch=105 host=1
+2026-12-17T13:43:04.325769+00:00 [c6] [COOP] phase run_end -> preparing epoch=105 host=0
+2026-12-17T13:43:04.338495+00:00 [s3] [COOP] phase preparing -> countdown epoch=105 host=1
+2026-12-17T13:43:04.344974+00:00 [c6] [COOP] phase preparing -> countdown epoch=105 host=0
+2026-12-17T13:43:05.127602+00:00 [c6] [CPF] seq=377 ms=1004 frames=34 render_max_us=1979 flush_max_us=9698 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:05.342552+00:00 [s3] [COOP] phase countdown -> playing epoch=105 host=1
+2026-12-17T13:43:05.349032+00:00 [s3] [CPF] seq=415 ms=1019 frames=33 render_max_us=2325 flush_max_us=8272 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:05.355144+00:00 [c6] [COOP] phase countdown -> playing epoch=105 host=0
+2026-12-17T13:43:06.177618+00:00 [c6] [CPF] seq=378 ms=1022 frames=33 render_max_us=2093 flush_max_us=9427 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:06.384969+00:00 [s3] [CPF] seq=416 ms=1009 frames=31 render_max_us=2169 flush_max_us=8231 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:07.102435+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=105
+2026-12-17T13:43:07.102560+00:00 [s3] [COOP] phase playing -> run_end epoch=105 host=1
+2026-12-17T13:43:07.109040+00:00 [c6] [COOP] phase playing -> run_end epoch=105 host=0
+2026-12-17T13:43:07.238541+00:00 [c6] [CPF] seq=379 ms=1029 frames=33 render_max_us=2201 flush_max_us=9478 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:07.449381+00:00 [s3] [CPF] seq=417 ms=1028 frames=32 render_max_us=2215 flush_max_us=8230 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:07.903900+00:00 [s3] [COOP] note run_start a=2 b=85 epoch=106
+2026-12-17T13:43:07.904027+00:00 [s3] [COOP] phase run_end -> preparing epoch=106 host=1
+2026-12-17T13:43:07.910465+00:00 [c6] [COOP] phase run_end -> preparing epoch=106 host=0
+2026-12-17T13:43:07.916533+00:00 [s3] [COOP] phase preparing -> countdown epoch=106 host=1
+2026-12-17T13:43:07.922945+00:00 [c6] [COOP] phase preparing -> countdown epoch=106 host=0
+2026-12-17T13:43:08.272044+00:00 [c6] [CPF] seq=380 ms=1001 frames=34 render_max_us=2187 flush_max_us=9711 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:08.504397+00:00 [s3] [CPF] seq=418 ms=1027 frames=33 render_max_us=2428 flush_max_us=8263 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:08.918259+00:00 [s3] [COOP] phase countdown -> playing epoch=106 host=1
+2026-12-17T13:43:08.931091+00:00 [c6] [COOP] phase countdown -> playing epoch=106 host=0
+2026-12-17T13:43:09.325567+00:00 [c6] [CPF] seq=381 ms=1024 frames=34 render_max_us=2032 flush_max_us=9421 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:09.537645+00:00 [s3] [CPF] seq=419 ms=1000 frames=31 render_max_us=2184 flush_max_us=8245 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:10.375136+00:00 [c6] [CPF] seq=382 ms=1017 frames=32 render_max_us=2056 flush_max_us=9478 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:10.575789+00:00 [s3] [CPF] seq=420 ms=1009 frames=31 render_max_us=2023 flush_max_us=8238 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:10.689010+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=106
+2026-12-17T13:43:10.689139+00:00 [s3] [COOP] phase playing -> run_end epoch=106 host=1
+2026-12-17T13:43:10.695603+00:00 [c6] [COOP] phase playing -> run_end epoch=106 host=0
+2026-12-17T13:43:11.416498+00:00 [c6] [CPF] seq=383 ms=1012 frames=33 render_max_us=2212 flush_max_us=9452 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:11.492002+00:00 [s3] [COOP] note run_start a=2 b=86 epoch=107
+2026-12-17T13:43:11.492115+00:00 [s3] [COOP] phase run_end -> preparing epoch=107 host=1
+2026-12-17T13:43:11.498558+00:00 [c6] [COOP] phase run_end -> preparing epoch=107 host=0
+2026-12-17T13:43:11.505078+00:00 [s3] [COOP] phase preparing -> countdown epoch=107 host=1
+2026-12-17T13:43:11.511118+00:00 [c6] [COOP] phase preparing -> countdown epoch=107 host=0
+2026-12-17T13:43:11.609718+00:00 [s3] [CPF] seq=421 ms=1004 frames=32 render_max_us=2351 flush_max_us=8230 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:12.480756+00:00 [c6] [CPF] seq=384 ms=1030 frames=35 render_max_us=1954 flush_max_us=9715 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:12.505193+00:00 [s3] [COOP] phase countdown -> playing epoch=107 host=1
+2026-12-17T13:43:12.517995+00:00 [c6] [COOP] phase countdown -> playing epoch=107 host=0
+2026-12-17T13:43:12.644847+00:00 [s3] [CPF] seq=422 ms=1005 frames=32 render_max_us=2362 flush_max_us=8225 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:13.515468+00:00 [c6] [CPF] seq=385 ms=1002 frames=32 render_max_us=1975 flush_max_us=9421 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:13.687853+00:00 [s3] [CPF] seq=423 ms=1011 frames=31 render_max_us=2024 flush_max_us=8222 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:14.274904+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=107
+2026-12-17T13:43:14.275022+00:00 [s3] [COOP] phase playing -> run_end epoch=107 host=1
+2026-12-17T13:43:14.281484+00:00 [c6] [COOP] phase playing -> run_end epoch=107 host=0
+2026-12-17T13:43:14.574051+00:00 [c6] [CPF] seq=386 ms=1030 frames=33 render_max_us=2226 flush_max_us=9484 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:14.752152+00:00 [s3] [CPF] seq=424 ms=1030 frames=32 render_max_us=2217 flush_max_us=8211 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:15.078223+00:00 [s3] [COOP] note run_start a=2 b=87 epoch=108
+2026-12-17T13:43:15.078334+00:00 [s3] [COOP] phase run_end -> preparing epoch=108 host=1
+2026-12-17T13:43:15.078426+00:00 [c6] [COOP] phase run_end -> preparing epoch=108 host=0
+2026-12-17T13:43:15.095831+00:00 [s3] [COOP] phase preparing -> countdown epoch=108 host=1
+2026-12-17T13:43:15.095986+00:00 [c6] [COOP] phase preparing -> countdown epoch=108 host=0
+2026-12-17T13:43:15.632458+00:00 [c6] [CPF] seq=387 ms=1026 frames=35 render_max_us=2064 flush_max_us=9560 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:15.806320+00:00 [s3] [CPF] seq=425 ms=1022 frames=33 render_max_us=2370 flush_max_us=8261 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:16.102511+00:00 [c6] [COOP] phase countdown -> playing epoch=108 host=0
+2026-12-17T13:43:16.109016+00:00 [s3] [COOP] phase countdown -> playing epoch=108 host=1
+2026-12-17T13:43:16.663871+00:00 [c6] [CPF] seq=388 ms=1005 frames=33 render_max_us=1974 flush_max_us=9495 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:16.843891+00:00 [s3] [CPF] seq=426 ms=1007 frames=32 render_max_us=2181 flush_max_us=8229 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:17.704590+00:00 [c6] [CPF] seq=389 ms=1009 frames=32 render_max_us=2050 flush_max_us=9477 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:17.858302+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=108
+2026-12-17T13:43:17.858418+00:00 [s3] [COOP] phase playing -> run_end epoch=108 host=1
+2026-12-17T13:43:17.864878+00:00 [c6] [COOP] phase playing -> run_end epoch=108 host=0
+2026-12-17T13:43:17.894836+00:00 [s3] [CPF] seq=427 ms=1015 frames=32 render_max_us=2215 flush_max_us=8227 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:18.657349+00:00 [s3] [COOP] note run_start a=2 b=88 epoch=109
+2026-12-17T13:43:18.657473+00:00 [s3] [COOP] phase run_end -> preparing epoch=109 host=1
+2026-12-17T13:43:18.663017+00:00 [c6] [COOP] phase run_end -> preparing epoch=109 host=0
+2026-12-17T13:43:18.673694+00:00 [s3] [COOP] phase preparing -> countdown epoch=109 host=1
+2026-12-17T13:43:18.680141+00:00 [c6] [COOP] phase preparing -> countdown epoch=109 host=0
+2026-12-17T13:43:18.747894+00:00 [c6] [CPF] seq=390 ms=1009 frames=34 render_max_us=2174 flush_max_us=9590 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:18.938625+00:00 [s3] [CPF] seq=428 ms=1015 frames=32 render_max_us=2461 flush_max_us=8220 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:19.678181+00:00 [s3] [COOP] phase countdown -> playing epoch=109 host=1
+2026-12-17T13:43:19.684715+00:00 [c6] [COOP] phase countdown -> playing epoch=109 host=0
+2026-12-17T13:43:19.787579+00:00 [c6] [CPF] seq=391 ms=1012 frames=34 render_max_us=2206 flush_max_us=9428 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:19.980443+00:00 [s3] [CPF] seq=429 ms=1011 frames=32 render_max_us=2186 flush_max_us=8248 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:20.835370+00:00 [c6] [CPF] seq=392 ms=1017 frames=32 render_max_us=1825 flush_max_us=9473 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:21.027776+00:00 [s3] [CPF] seq=430 ms=1013 frames=31 render_max_us=2023 flush_max_us=8234 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:21.434481+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=109
+2026-12-17T13:43:21.434612+00:00 [s3] [COOP] phase playing -> run_end epoch=109 host=1
+2026-12-17T13:43:21.447327+00:00 [c6] [COOP] phase playing -> run_end epoch=109 host=0
+2026-12-17T13:43:21.891773+00:00 [c6] [CPF] seq=393 ms=1021 frames=33 render_max_us=2215 flush_max_us=9471 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:22.079619+00:00 [s3] [CPF] seq=431 ms=1023 frames=32 render_max_us=2224 flush_max_us=8224 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:22.238568+00:00 [s3] [COOP] note run_start a=2 b=89 epoch=110
+2026-12-17T13:43:22.238722+00:00 [s3] [COOP] phase run_end -> preparing epoch=110 host=1
+2026-12-17T13:43:22.238830+00:00 [c6] [COOP] phase run_end -> preparing epoch=110 host=0
+2026-12-17T13:43:22.251573+00:00 [s3] [COOP] phase preparing -> countdown epoch=110 host=1
+2026-12-17T13:43:22.257018+00:00 [c6] [COOP] phase preparing -> countdown epoch=110 host=0
+2026-12-17T13:43:22.947514+00:00 [c6] [CPF] seq=394 ms=1026 frames=35 render_max_us=2152 flush_max_us=9596 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:23.134185+00:00 [s3] [CPF] seq=432 ms=1023 frames=33 render_max_us=2420 flush_max_us=8217 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:23.253228+00:00 [s3] [COOP] phase countdown -> playing epoch=110 host=1
+2026-12-17T13:43:23.266060+00:00 [c6] [COOP] phase countdown -> playing epoch=110 host=0
+2026-12-17T13:43:23.997094+00:00 [c6] [CPF] seq=395 ms=1021 frames=33 render_max_us=1966 flush_max_us=9406 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:24.168795+00:00 [s3] [CPF] seq=433 ms=1002 frames=31 render_max_us=2142 flush_max_us=8226 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:25.021900+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=110
+2026-12-17T13:43:25.022036+00:00 [s3] [COOP] phase playing -> run_end epoch=110 host=1
+2026-12-17T13:43:25.028495+00:00 [c6] [COOP] phase playing -> run_end epoch=110 host=0
+2026-12-17T13:43:25.034911+00:00 [c6] [CPF] seq=396 ms=1004 frames=32 render_max_us=2142 flush_max_us=9432 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:25.198042+00:00 [s3] [CPF] seq=434 ms=1000 frames=31 render_max_us=2218 flush_max_us=8238 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:25.823383+00:00 [s3] [COOP] note run_start a=2 b=90 epoch=111
+2026-12-17T13:43:25.823511+00:00 [s3] [COOP] phase run_end -> preparing epoch=111 host=1
+2026-12-17T13:43:25.829939+00:00 [c6] [COOP] phase run_end -> preparing epoch=111 host=0
+2026-12-17T13:43:25.842782+00:00 [s3] [COOP] phase preparing -> countdown epoch=111 host=1
+2026-12-17T13:43:25.849298+00:00 [c6] [COOP] phase preparing -> countdown epoch=111 host=0
+2026-12-17T13:43:26.071937+00:00 [c6] [CPF] seq=397 ms=1003 frames=34 render_max_us=2192 flush_max_us=9706 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:26.233493+00:00 [s3] [CPF] seq=435 ms=1003 frames=32 render_max_us=2375 flush_max_us=8216 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:26.854906+00:00 [s3] [COOP] phase countdown -> playing epoch=111 host=1
+2026-12-17T13:43:26.855105+00:00 [c6] [COOP] phase countdown -> playing epoch=111 host=0
+2026-12-17T13:43:27.121902+00:00 [c6] [CPF] seq=398 ms=1024 frames=34 render_max_us=1961 flush_max_us=9460 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:27.294626+00:00 [s3] [CPF] seq=436 ms=1030 frames=33 render_max_us=2291 flush_max_us=8230 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:28.172958+00:00 [c6] [CPF] seq=399 ms=1017 frames=32 render_max_us=1825 flush_max_us=9416 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:28.352077+00:00 [s3] [CPF] seq=437 ms=1026 frames=32 render_max_us=2019 flush_max_us=8213 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:28.595837+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=111
+2026-12-17T13:43:28.595985+00:00 [s3] [COOP] phase playing -> run_end epoch=111 host=1
+2026-12-17T13:43:28.615093+00:00 [c6] [COOP] phase playing -> run_end epoch=111 host=0
+2026-12-17T13:43:29.212438+00:00 [c6] [CPF] seq=400 ms=1011 frames=33 render_max_us=2203 flush_max_us=9314 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:29.399464+00:00 [s3] [COOP] note run_start a=2 b=91 epoch=112
+2026-12-17T13:43:29.399596+00:00 [s3] [COOP] phase run_end -> preparing epoch=112 host=1
+2026-12-17T13:43:29.405173+00:00 [s3] [CPF] seq=438 ms=1019 frames=32 render_max_us=2311 flush_max_us=8227 key_lat_max_ms=0 level=0 phase=preparing paused=1 mode=radio
+2026-12-17T13:43:29.411626+00:00 [s3] [COOP] phase preparing -> countdown epoch=112 host=1
+2026-12-17T13:43:29.411728+00:00 [c6] [COOP] phase run_end -> preparing epoch=112 host=0
+2026-12-17T13:43:29.429685+00:00 [c6] [COOP] phase preparing -> countdown epoch=112 host=0
+2026-12-17T13:43:30.270588+00:00 [c6] [CPF] seq=401 ms=1026 frames=35 render_max_us=2192 flush_max_us=9462 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:30.417814+00:00 [s3] [COOP] phase countdown -> playing epoch=112 host=1
+2026-12-17T13:43:30.417982+00:00 [c6] [COOP] phase countdown -> playing epoch=112 host=0
+2026-12-17T13:43:30.424437+00:00 [s3] [CPF] seq=439 ms=1004 frames=32 render_max_us=2378 flush_max_us=8259 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:31.309944+00:00 [c6] [CPF] seq=402 ms=1008 frames=32 render_max_us=2048 flush_max_us=9493 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:31.458482+00:00 [s3] [CPF] seq=440 ms=1003 frames=31 render_max_us=2165 flush_max_us=8226 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:32.175649+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=112
+2026-12-17T13:43:32.175752+00:00 [s3] [COOP] phase playing -> run_end epoch=112 host=1
+2026-12-17T13:43:32.182190+00:00 [c6] [COOP] phase playing -> run_end epoch=112 host=0
+2026-12-17T13:43:32.351594+00:00 [c6] [CPF] seq=403 ms=1009 frames=32 render_max_us=2187 flush_max_us=9598 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:32.519611+00:00 [s3] [CPF] seq=441 ms=1028 frames=32 render_max_us=2219 flush_max_us=8234 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:32.979938+00:00 [s3] [COOP] note run_start a=2 b=92 epoch=113
+2026-12-17T13:43:32.980080+00:00 [s3] [COOP] phase run_end -> preparing epoch=113 host=1
+2026-12-17T13:43:32.980188+00:00 [c6] [COOP] phase run_end -> preparing epoch=113 host=0
+2026-12-17T13:43:32.996875+00:00 [s3] [COOP] phase preparing -> countdown epoch=113 host=1
+2026-12-17T13:43:32.996991+00:00 [c6] [COOP] phase preparing -> countdown epoch=113 host=0
+2026-12-17T13:43:33.409285+00:00 [c6] [CPF] seq=404 ms=1028 frames=35 render_max_us=2358 flush_max_us=9602 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:33.550025+00:00 [s3] [CPF] seq=442 ms=1000 frames=32 render_max_us=2525 flush_max_us=8221 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:33.997953+00:00 [s3] [COOP] phase countdown -> playing epoch=113 host=1
+2026-12-17T13:43:34.010635+00:00 [c6] [COOP] phase countdown -> playing epoch=113 host=0
+2026-12-17T13:43:34.440773+00:00 [c6] [CPF] seq=405 ms=1002 frames=33 render_max_us=2178 flush_max_us=9440 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:34.606589+00:00 [s3] [CPF] seq=443 ms=1028 frames=32 render_max_us=2182 flush_max_us=8266 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:35.484319+00:00 [c6] [CPF] seq=406 ms=1009 frames=32 render_max_us=1820 flush_max_us=9479 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:35.658864+00:00 [s3] [CPF] seq=444 ms=1016 frames=31 render_max_us=2014 flush_max_us=8223 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:35.759265+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=113
+2026-12-17T13:43:35.759385+00:00 [s3] [COOP] phase playing -> run_end epoch=113 host=1
+2026-12-17T13:43:35.771939+00:00 [c6] [COOP] phase playing -> run_end epoch=113 host=0
+2026-12-17T13:43:36.536063+00:00 [c6] [CPF] seq=407 ms=1019 frames=33 render_max_us=2192 flush_max_us=9260 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:36.561601+00:00 [s3] [COOP] note run_start a=2 b=93 epoch=114
+2026-12-17T13:43:36.561731+00:00 [s3] [COOP] phase run_end -> preparing epoch=114 host=1
+2026-12-17T13:43:36.574533+00:00 [c6] [COOP] phase run_end -> preparing epoch=114 host=0
+2026-12-17T13:43:36.580988+00:00 [s3] [COOP] phase preparing -> countdown epoch=114 host=1
+2026-12-17T13:43:36.593705+00:00 [c6] [COOP] phase preparing -> countdown epoch=114 host=0
+2026-12-17T13:43:36.714749+00:00 [s3] [CPF] seq=445 ms=1026 frames=33 render_max_us=2225 flush_max_us=8234 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:37.575678+00:00 [s3] [COOP] phase countdown -> playing epoch=114 host=1
+2026-12-17T13:43:37.575848+00:00 [c6] [COOP] phase countdown -> playing epoch=114 host=0
+2026-12-17T13:43:37.582289+00:00 [c6] [CPF] seq=408 ms=1021 frames=35 render_max_us=2313 flush_max_us=9486 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:37.757240+00:00 [s3] [CPF] seq=446 ms=1012 frames=32 render_max_us=2373 flush_max_us=8217 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+2026-12-17T13:43:38.625682+00:00 [c6] [CPF] seq=409 ms=1009 frames=32 render_max_us=1827 flush_max_us=9486 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:38.804340+00:00 [s3] [CPF] seq=447 ms=1011 frames=31 render_max_us=2015 flush_max_us=8215 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+2026-12-17T13:43:39.351131+00:00 [s3] [COOP] note run_end a=1 b=2 epoch=114
+2026-12-17T13:43:39.351229+00:00 [s3] [COOP] phase playing -> run_end epoch=114 host=1
+2026-12-17T13:43:39.351292+00:00 [c6] [COOP] phase playing -> run_end epoch=114 host=0
+2026-12-17T13:43:39.674745+00:00 [c6] [CPF] seq=410 ms=1019 frames=32 render_max_us=2191 flush_max_us=9264 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:39.859215+00:00 [s3] [CPF] seq=448 ms=1023 frames=32 render_max_us=2214 flush_max_us=8267 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+2026-12-17T13:43:40.151182+00:00 [s3] [COOP] note run_start a=2 b=94 epoch=115
+2026-12-17T13:43:40.151311+00:00 [s3] [COOP] phase run_end -> preparing epoch=115 host=1
+2026-12-17T13:43:40.151427+00:00 [c6] [COOP] phase run_end -> preparing epoch=115 host=0
+2026-12-17T13:43:40.163451+00:00 [s3] [COOP] phase preparing -> countdown epoch=115 host=1
+2026-12-17T13:43:40.169918+00:00 [c6] [COOP] phase preparing -> countdown epoch=115 host=0
+2026-12-17T13:43:40.733225+00:00 [c6] [CPF] seq=411 ms=1030 frames=35 render_max_us=2069 flush_max_us=9692 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:40.915215+00:00 [s3] [CPF] seq=449 ms=1027 frames=33 render_max_us=2358 flush_max_us=8257 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+2026-12-17T13:43:41.177530+00:00 [s3] [COOP] phase countdown -> playing epoch=115 host=1
+2026-12-17T13:43:41.177745+00:00 [c6] [COOP] phase countdown -> playing epoch=115 host=0
+2026-12-17T13:43:41.544873+00:00 [c6] [COOP] note partner_left a=1 b=0 epoch=115
+2026-12-17T13:43:41.551400+00:00 [c6] [COOP] phase playing -> ended epoch=115 host=0
+2026-12-17T13:43:41.557832+00:00 [s3] [NET] connecting (credentials hidden)
+2026-12-17T13:43:41.557908+00:00 [s3] [NET] radio off; previous Wi-Fi policy restored
+2026-12-17T13:43:41.564317+00:00 [s3] [COOP] status mode=off phase=ended host=1 slot=0 epoch=115 session=3072340466 link_lost=0 rtt=0 off=0 level=0 seg=2 attempt=94 charge=5 resolved=0 peers=1
+2026-12-17T13:43:41.564378+00:00 [s3] [COOP] stats rx=4207 tx=6296 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=4 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/0 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+2026-12-17T13:43:41.564414+00:00 [s3] [COOP] link rx_queued=4207 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=6296 tx_fail=0 tx_err=0 peers=1 starts=2 stops=2 radio_lent=0
+2026-12-17T13:43:41.564447+00:00 [s3] [COOP] stop mode=radio why="no key for 5 min" tx=6296 rx=4207 retx=0 sync=0 link_lost=0 hash=0/0
+2026-12-17T13:43:41.564563+00:00 [c6] [NET] connecting to 'Laban'
+2026-12-17T13:43:41.564596+00:00 [c6] [NET] radio returned: reconnecting the saved network
+2026-12-17T13:43:41.564626+00:00 [c6] [COOP] status mode=off phase=ended host=0 slot=1 epoch=115 session=3072340466 link_lost=0 rtt=10 off=81356006 level=0 seg=2 attempt=94 charge=5 resolved=0 peers=1
+2026-12-17T13:43:41.564656+00:00 [c6] [COOP] stats rx=6294 tx=4216 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=2 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/2082 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+2026-12-17T13:43:41.564686+00:00 [c6] [COOP] link rx_queued=6294 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=4 tx_ok=4216 tx_fail=0 tx_err=0 peers=3 starts=3 stops=3 radio_lent=0
+2026-12-17T13:43:41.564714+00:00 [c6] [COOP] stop mode=radio why="no key for 3 min while searching" tx=4216 rx=6294 retx=0 sync=0 link_lost=0 hash=0/2082
+2026-12-17T13:43:41.627317+00:00 [host] note both stopped
+2026-12-17T13:43:42.678219+00:00 [s3] [NET] connected (credentials hidden)
+2026-12-17T13:43:42.678377+00:00 [c6] [NET] connected, ip 192.168.0.113 rssi -48
+2026-12-17T13:43:47.632592+00:00 [host] s3 :coop status
+2026-12-17T13:43:47.638488+00:00 [s3] [COOP] status mode=off phase=idle host=0 slot=0 epoch=0 session=0 link_lost=0 rtt=0 off=0 level=0 seg=0 attempt=0 charge=5 resolved=0 peers=0
+2026-12-17T13:43:47.638580+00:00 [s3] [COOP] stats rx=4207 tx=6296 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=4 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/0 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+2026-12-17T13:43:47.638630+00:00 [s3] [COOP] link rx_queued=4207 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=6296 tx_fail=0 tx_err=0 peers=1 starts=2 stops=2 radio_lent=0
+2026-12-17T13:43:47.638671+00:00 [s3] [S3LOBBY] level=0 swap=0 first=0 input_delay_ms=70
+2026-12-17T13:43:48.638865+00:00 [host] c6 :coop status
+2026-12-17T13:43:48.645337+00:00 [c6] [COOP] status mode=off phase=idle host=0 slot=0 epoch=0 session=0 link_lost=0 rtt=0 off=0 level=0 seg=0 attempt=0 charge=5 resolved=0 peers=0
+2026-12-17T13:43:48.645424+00:00 [c6] [COOP] stats rx=6294 tx=4216 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=2 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/2082 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+2026-12-17T13:43:48.645471+00:00 [c6] [COOP] link rx_queued=6294 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=4 tx_ok=4216 tx_fail=0 tx_err=0 peers=3 starts=3 stops=3 radio_lent=0
+2026-12-17T13:43:49.640068+00:00 [host] c6 :net
+2026-12-17T13:43:49.646534+00:00 [c6] [NET] state connected ip 192.168.0.113 ssid 'Laban' ap off err ''
+2026-12-17T13:43:50.640652+00:00 [host] s3 :wifi
+2026-12-17T13:43:50.659666+00:00 [s3] [NETSTATUS] state=online ap=0 lent=0 online=1 ip=192.168.0.100 error=
+2026-12-17T13:43:51.649457+00:00 [host] c6 :power-status
+2026-12-17T13:43:51.655190+00:00 [c6] [POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=1
+2026-12-17T13:43:51.655292+00:00 [c6] [BOOT] reset=1 rtc_since_power_valid=1 setup=28 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +722 ms
+2026-12-17T13:43:54.655004+00:00 [host] quit
+2026-12-17T13:43:54.661418+00:00 [host] capture ended

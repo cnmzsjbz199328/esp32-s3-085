@@ -14,6 +14,8 @@ spec.loader.exec_module(peer)
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--port", required=True)
+    ap.add_argument("--config", default="v4/2c851694", help="expected co-op config, as :info prints it")
+    ap.add_argument("--levels", default="0,1,2", help="lobby levels to clear, comma separated")
     ap.add_argument("outdir", type=Path)
     args = ap.parse_args()
     args.outdir.mkdir(parents=True, exist_ok=False)  # retain every failed/aborted run
@@ -36,9 +38,9 @@ def main():
         d.send(":info\n", 0.3)
         require("ESP32-S3, flash/PSRAM 8 MB",
                 any("ESP32-S3" in x and "flash 8388608 B, psram 8388608 B" in x for x in d.lines[n:]))
-        require("configuration v3/9ed99135",
-                any("config v3/9ed99135" in x for x in d.lines[n:]))
-        for level in (0, 1):
+        require(f"configuration {args.config}",
+                any(f"config {args.config}" in x for x in d.lines[n:]))
+        for level in [int(x) for x in args.levels.split(",")]:
             for swap in (0, 1):
                 n = len(d.lines)
                 d.send(":home\n")
@@ -46,7 +48,7 @@ def main():
                 require("practice lobby", wait(r"phase \w+ -> lobby", 6, n) is not None)
                 require("S3 Hello label", any("fw=s3-0.2.0" in x for x in d.lines[n:]))
                 # New session starts in level 0 / swap 0. Never change settings outside lobby.
-                if level:
+                for _ in range(level):
                     d.send(":coop level\n", 0.3)
                 if swap:
                     d.send(":coop swap\n", 0.3)
@@ -57,7 +59,7 @@ def main():
                         any(x.startswith(expected) for x in d.lines[n:]), str(d.lines[n:]))
                 n = len(d.lines)
                 d.send(":coop autoplay on\n")
-                name = ("relay", "bridge")[level]
+                name = ("relay", "bridge", "split")[level]
                 got = wait(rf"\[COOP\] result level={name} .*record=practice", 100, n)
                 require(f"{name} swap={swap} practice clear", got is not None, str(got))
                 d.send(":coop autoplay off\n")
