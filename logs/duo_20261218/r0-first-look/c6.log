@@ -1,0 +1,61 @@
+2182 flush_max_us=9729 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=25 host=0
+[CPF] seq=104 ms=1017 frames=32 render_max_us=2050 flush_max_us=9250 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[COOP] phase playing -> run_end epoch=25 host=0
+[CPF] seq=105 ms=1004 frames=32 render_max_us=2174 flush_max_us=9471 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=26 host=0
+[COOP] phase preparing -> countdown epoch=26 host=0
+[CPF] seq=106 ms=1009 frames=34 render_max_us=2332 flush_max_us=9683 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=26 host=0
+[CPF] seq=107 ms=1028 frames=33 render_max_us=1970 flush_max_us=9406 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=108 ms=1017 frames=32 render_max_us=1822 flush_max_us=9415 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=26 host=0
+[COOP] phase run_end -> preparing epoch=27 host=0
+[COOP] phase preparing -> countdown epoch=27 host=0
+[CPF] seq=109 ms=1014 frames=34 render_max_us=2205 flush_max_us=9582 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=27 host=0
+[CPF] seq=110 ms=1008 frames=34 render_max_us=2155 flush_max_us=9454 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=111 ms=1017 frames=32 render_max_us=1822 flush_max_us=9387 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=27 host=0
+[CPF] seq=112 ms=1024 frames=33 render_max_us=2191 flush_max_us=9564 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=28 host=0
+[COOP] phase preparing -> countdown epoch=28 host=0
+[COOP] phase countdown -> playing epoch=28 host=0
+[CPF] seq=114 ms=1005 frames=32 render_max_us=1969 flush_max_us=9407 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=115 ms=1017 frames=32 render_max_us=2059 flush_max_us=9481 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=28 host=0
+[COOP] phase run_end -> preparing epoch=29 host=0
+[COOP] phase preparing -> countdown epoch=29 host=0
+[CPF] seq=116 ms=1001 frames=34 render_max_us=2337 flush_max_us=9721 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=29 host=0
+[CPF] seq=117 ms=1004 frames=33 render_max_us=1998 flush_max_us=9482 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=118 ms=1013 frames=32 render_max_us=2044 flush_max_us=9460 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=29 host=0
+[CPF] seq=119 ms=1030 frames=33 render_max_us=2191 flush_max_us=9399 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=30 host=0
+[COOP] phase preparing -> countdown epoch=30 host=0
+[CPF] seq=120 ms=1026 frames=35 render_max_us=1957 flush_max_us=9606 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=30 host=0
+[CPF] seq=121 ms=1022 frames=33 render_max_us=2044 flush_max_us=10213 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[COOP] phase playing -> run_end epoch=30 host=0
+[CPF] seq=122 ms=1001 frames=32 render_max_us=2206 flush_max_us=9585 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[POWER] status stage=0 off=0 backlight=80 sleeps=0 result=-1 cause=0 usb_host=1 last_wake_lit_ms=0 sleep_isolated=0xbf usj_kicks=0 usb_keep_lit=1
+[BOOT] reset=1 rtc_since_power_valid=1 setup=28 ms; after setup: first LED +3 ms, first screen +362 ms, launcher +722 ms
+[COOP] phase run_end -> preparing epoch=31 host=0
+[COOP] phase preparing -> countdown epoch=31 host=0
+[CPF] seq=123 ms=1001 frames=34 render_max_us=2184 flush_max_us=9524 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=31 host=0
+[NET] state off ip  ssid 'Laban' ap off err 'paused for co-op'
+[CPF] seq=124 ms=1016 frames=34 render_max_us=1970 flush_max_us=9476 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=125 ms=1009 frames=32 render_max_us=2037 flush_max_us=9481 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=31 host=0
+[COOP] status mode=radio phase=run_end host=0 slot=1 epoch=31 session=3072340466 link_lost=0 rtt=5 off=81356008 level=0 seg=2 attempt=10 charge=5 resolved=0 peers=1
+[COOP] stats rx=2281 tx=1544 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/744 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=2281 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=4 tx_ok=1544 tx_fail=0 tx_err=0 peers=3 starts=3 stops=2 radio_lent=1
+[MEM] now free=165688 max_alloc=143348 min_free=156040 loop_stack_free=29000
+[CPF] seq=126 ms=1021 frames=34 render_max_us=2201 flush_max_us=9252 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=32 host=0
+[COOP] phase preparing -> countdown epoch=32 host=0
+[CPF] seq=127 ms=1003 frames=34 render_max_us=1981 flush_max_us=9483 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=32 host=0
+[CPF] seq=128 ms=1021 frames=33 render_max_us=1949 flush_max_us=9478 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio

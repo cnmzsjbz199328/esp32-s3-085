@@ -1,0 +1,123 @@
+ames=34 render_max_us=2211 flush_max_us=9462 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=135 ms=1009 frames=32 render_max_us=1825 flush_max_us=9442 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=34 host=0
+[CPF] seq=136 ms=1030 frames=33 render_max_us=2208 flush_max_us=9482 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=35 host=0
+[COOP] phase preparing -> countdown epoch=35 host=0
+[CPF] seq=137 ms=1026 frames=35 render_max_us=2137 flush_max_us=9708 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=35 host=0
+[CPF] seq=138 ms=1005 frames=32 render_max_us=2184 flush_max_us=9413 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=139 ms=1010 frames=32 render_max_us=1813 flush_max_us=9490 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=35 host=0
+[MEM] periodic free=165688 max_alloc=143348 min_free=156040 loop_stack_free=29000
+[COOP] phase run_end -> preparing epoch=36 host=0
+[COOP] phase preparing -> countdown epoch=36 host=0
+[CPF] seq=140 ms=1003 frames=34 render_max_us=2175 flush_max_us=9703 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=36 host=0
+[CPF] seq=141 ms=1016 frames=34 render_max_us=1958 flush_max_us=9391 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=142 ms=1021 frames=32 render_max_us=1821 flush_max_us=9427 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=36 host=0
+[CPF] seq=143 ms=1013 frames=33 render_max_us=2198 flush_max_us=9480 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=37 host=0
+[COOP] phase preparing -> countdown epoch=37 host=0
+[CPF] seq=144 ms=1026 frames=35 render_max_us=2176 flush_max_us=9695 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=37 host=0
+[CPF] seq=145 ms=1013 frames=33 render_max_us=2104 flush_max_us=9429 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[COOP] phase playing -> run_end epoch=37 host=0
+[CPF] seq=146 ms=1010 frames=32 render_max_us=2200 flush_max_us=9493 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=38 host=0
+[COOP] phase preparing -> countdown epoch=38 host=0
+[CPF] seq=147 ms=1004 frames=34 render_max_us=2186 flush_max_us=9443 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=38 host=0
+[CPF] seq=148 ms=1024 frames=34 render_max_us=2161 flush_max_us=9423 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=149 ms=1017 frames=32 render_max_us=1950 flush_max_us=9423 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=38 host=0
+[CPF] seq=150 ms=1005 frames=33 render_max_us=2298 flush_max_us=9477 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=39 host=0
+[COOP] phase preparing -> countdown epoch=39 host=0
+[CPF] seq=151 ms=1000 frames=34 render_max_us=1963 flush_max_us=9567 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=39 host=0
+[CPF] seq=152 ms=1002 frames=32 render_max_us=1981 flush_max_us=9408 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[COOP] phase playing -> run_end epoch=39 host=0
+[CPF] seq=153 ms=1022 frames=33 render_max_us=2294 flush_max_us=9554 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=40 host=0
+[COOP] phase preparing -> countdown epoch=40 host=0
+[CPF] seq=154 ms=1000 frames=34 render_max_us=2199 flush_max_us=9691 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=40 host=0
+[CPF] seq=155 ms=1028 frames=33 render_max_us=2155 flush_max_us=9409 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=156 ms=1026 frames=32 render_max_us=1827 flush_max_us=9472 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=40 host=0
+[COOP] phase run_end -> preparing epoch=41 host=0
+[COOP] phase preparing -> countdown epoch=41 host=0
+[CPF] seq=157 ms=1030 frames=35 render_max_us=2294 flush_max_us=9526 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=41 host=0
+[CPF] seq=158 ms=1018 frames=34 render_max_us=2172 flush_max_us=9476 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=159 ms=1021 frames=32 render_max_us=1822 flush_max_us=9426 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=41 host=0
+[CPF] seq=160 ms=1029 frames=33 render_max_us=2173 flush_max_us=9327 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=42 host=0
+[COOP] phase preparing -> countdown epoch=42 host=0
+[CPF] seq=161 ms=1026 frames=35 render_max_us=2251 flush_max_us=9672 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=42 host=0
+[CPF] seq=162 ms=1009 frames=33 render_max_us=2021 flush_max_us=9505 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[COOP] phase playing -> run_end epoch=42 host=0
+[CPF] seq=163 ms=1012 frames=32 render_max_us=2135 flush_max_us=9474 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=43 host=0
+[COOP] phase preparing -> countdown epoch=43 host=0
+[CPF] seq=164 ms=1008 frames=34 render_max_us=2381 flush_max_us=9710 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=43 host=0
+[CPF] seq=165 ms=1012 frames=33 render_max_us=1952 flush_max_us=9482 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=166 ms=1009 frames=32 render_max_us=2033 flush_max_us=9415 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=43 host=0
+[CPF] seq=167 ms=1017 frames=33 render_max_us=2206 flush_max_us=9483 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=44 host=0
+[COOP] phase preparing -> countdown epoch=44 host=0
+[CPF] seq=168 ms=1030 frames=35 render_max_us=2073 flush_max_us=9587 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=44 host=0
+[CPF] seq=169 ms=1021 frames=33 render_max_us=1944 flush_max_us=9528 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[COOP] phase playing -> run_end epoch=44 host=0
+[CPF] seq=170 ms=1004 frames=32 render_max_us=2200 flush_max_us=9488 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=45 host=0
+[COOP] phase preparing -> countdown epoch=45 host=0
+[CPF] seq=171 ms=1002 frames=34 render_max_us=2182 flush_max_us=9724 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=45 host=0
+[CPF] seq=172 ms=1020 frames=33 render_max_us=2172 flush_max_us=9474 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=173 ms=1009 frames=32 render_max_us=2048 flush_max_us=9442 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=45 host=0
+[CPF] seq=174 ms=1010 frames=33 render_max_us=2175 flush_max_us=9478 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=46 host=0
+[COOP] phase preparing -> countdown epoch=46 host=0
+[CPF] seq=175 ms=1030 frames=35 render_max_us=2193 flush_max_us=9602 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=46 host=0
+[CPF] seq=176 ms=1009 frames=32 render_max_us=1825 flush_max_us=9461 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=46 host=0
+[CPF] seq=177 ms=1006 frames=32 render_max_us=2196 flush_max_us=9572 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=47 host=0
+[COOP] phase preparing -> countdown epoch=47 host=0
+[CPF] seq=178 ms=1026 frames=35 render_max_us=2057 flush_max_us=9562 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=47 host=0
+[CPF] seq=179 ms=1010 frames=33 render_max_us=2211 flush_max_us=9478 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=180 ms=1032 frames=33 render_max_us=1832 flush_max_us=9482 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=47 host=0
+[COOP] phase run_end -> preparing epoch=48 host=0
+[COOP] phase preparing -> countdown epoch=48 host=0
+[CPF] seq=181 ms=1010 frames=34 render_max_us=2351 flush_max_us=9720 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=48 host=0
+[CPF] seq=182 ms=1031 frames=34 render_max_us=2022 flush_max_us=9484 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=183 ms=1017 frames=32 render_max_us=2054 flush_max_us=9480 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=48 host=0
+[CPF] seq=184 ms=1015 frames=33 render_max_us=2206 flush_max_us=9417 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=49 host=0
+[COOP] phase preparing -> countdown epoch=49 host=0
+[CPF] seq=185 ms=1026 frames=35 render_max_us=2194 flush_max_us=9724 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=49 host=0
+[CPF] seq=186 ms=1013 frames=32 render_max_us=1950 flush_max_us=9451 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[COOP] phase playing -> run_end epoch=49 host=0
+[CPF] seq=187 ms=1005 frames=32 render_max_us=2207 flush_max_us=9595 key_lat_max_ms=0 level=0 phase=run_end paused=1 mode=radio
+[COOP] phase run_end -> preparing epoch=50 host=0
+[COOP] phase preparing -> countdown epoch=50 host=0
+[CPF] seq=188 ms=1008 frames=34 render_max_us=2183 flush_max_us=9672 key_lat_max_ms=0 level=0 phase=countdown paused=1 mode=radio
+[COOP] phase countdown -> playing epoch=50 host=0
+[CPF] seq=189 ms=1020 frames=34 render_max_us=2175 flush_max_us=9466 key_lat_max_ms=0 level=0 phase=playing paused=1 mode=radio
+[CPF] seq=190 ms=1017 frames=32 render_max_us=1989 flush_max_us=9426 key_lat_max_ms=0 level=0 phase=playing paused=0 mode=radio
+[COOP] phase playing -> run_end epoch=50 host=0
