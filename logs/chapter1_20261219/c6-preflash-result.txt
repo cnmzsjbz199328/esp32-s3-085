@@ -1,0 +1,25 @@
+# stdout of tools/preflash_check.py --board c6, copied from the session transcript.
+# First attempt ~10:15 ACDT: C6 in light sleep (Mac in maintenance sleep since 09:37), esptool "No serial data received":
+{"board": "c6", "port": "/dev/cu.usbmodem211301", "chip_id_ok": false, "mac": null, "backup_ok": false, "backup_sha256": null}
+# Logs of that attempt: c6-preflash-failed-asleep/. Nothing was written.
+# Second attempt 18:24 ACDT, after the user pressed PLUS on the C6:
+{
+ "board": "c6",
+ "port": "/dev/cu.usbmodem211301",
+ "chip_id_ok": true,
+ "mac": "b0:a6:04:ff:fe:8a:ce:dc",
+ "backup_ok": true,
+ "backup_sha256": "d568a198ff923c4e48c4fe327a897f11552cf1a73617af09b83314cff81f7e7f",
+ "partition_matches": true,
+ "app0": "0x10000",
+ "app0_size": 2621440,
+ "boot_slot": "seq 1 -> app0",
+ "old_app_sha256": "652003e5786fab398a6db58caf01f2df897ccea7f26a423874d269200234aaca",
+ "old_app_matches_expected": true,
+ "new_app_sha256": "a714a73eb3e6ce63c43cc990bfd543ca672018b3340d5bb3d2a4669865568f02",
+ "new_app_size": 1972704,
+ "new_fits_app0": true,
+ "new_chip_id_ok": true,
+ "old_app_note": "matches the expected previous image",
+ "all_ok": true
+}

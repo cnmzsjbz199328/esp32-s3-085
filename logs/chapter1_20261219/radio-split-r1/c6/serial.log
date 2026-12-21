@@ -1,0 +1,203 @@
+[host] :coop stop
+[host] :home
+[host] :coop open
+[NET] radio lent to co-op: channel 6, country 01 (1-11), station/AP/mDNS paused
+[COOP] start mode=radio self=b0:a6:04:8a:ce:dc proto=1.0 config=v4/2c851694 fw=c6-0.1.0
+[COOP] journey on
+[COOP] note invite_in a=0 b=0 epoch=0
+[COOP] phase discover -> invited epoch=0 host=0
+[COOP] note pair_confirmed a=0 b=0 epoch=1
+[COOP] partner 10:51:db:39:7f:60 remembered=1 host=0
+[COOP] phase lobby -> preparing epoch=2 host=0
+[COOP] phase preparing -> countdown epoch=2 host=0
+[CPF] seq=0 ms=1011 frames=32 render_max_us=1891 flush_max_us=9742 key_lat_max_ms=0 level=2 phase=countdown paused=1 mode=radio
+[host] :coop status
+[COOP] status mode=radio phase=countdown host=0 slot=1 epoch=2 session=2326707315 link_lost=0 rtt=5 off=28130804 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=36 tx=26 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/9 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=36 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=26 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[CPF] seq=1 ms=1006 frames=32 render_max_us=1993 flush_max_us=9394 key_lat_max_ms=0 level=2 phase=countdown paused=1 mode=radio
+[host] :coop status
+[COOP] status mode=radio phase=countdown host=0 slot=1 epoch=2 session=2326707315 link_lost=0 rtt=5 off=28130804 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=45 tx=32 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/12 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=45 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=32 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[COOP] phase countdown -> playing epoch=2 host=0
+[CPF] seq=2 ms=1003 frames=32 render_max_us=1951 flush_max_us=9466 key_lat_max_ms=0 level=2 phase=playing paused=1 mode=radio
+[host] :coop status
+[COOP] status mode=radio phase=playing host=0 slot=1 epoch=2 session=2326707315 link_lost=0 rtt=5 off=28130803 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=56 tx=40 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/14 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=56 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=40 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+
+[SHOT] END
+[CPF] seq=3 ms=1027 frames=31 render_max_us=1627 flush_max_us=9849 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[CPF] seq=4 ms=1022 frames=31 render_max_us=1439 flush_max_us=9481 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[CPF] seq=5 ms=1030 frames=31 render_max_us=1392 flush_max_us=9409 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[CPF] seq=6 ms=1030 frames=31 render_max_us=1388 flush_max_us=9413 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[host] :coop status
+[COOP] status mode=radio phase=playing host=0 slot=1 epoch=2 session=2326707315 link_lost=0 rtt=5 off=28130804 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=121 tx=87 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/28 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=121 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=87 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[CPF] seq=7 ms=1015 frames=31 render_max_us=1620 flush_max_us=9404 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+
+[SHOT] END
+[host] b
+[key] B click (injected)
+[COOP] phase playing -> paused epoch=3 host=0
+[host] :coop status
+[COOP] status mode=radio phase=paused host=0 slot=1 epoch=3 session=2326707315 link_lost=0 rtt=5 off=28130804 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=130 tx=92 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/29 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=130 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=92 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[CPF] seq=8 ms=1017 frames=33 render_max_us=2077 flush_max_us=9662 key_lat_max_ms=0 level=2 phase=paused paused=1 mode=radio
+
+[SHOT] END
+[host] a
+[key] A click (injected)
+[CPF] seq=9 ms=1019 frames=33 render_max_us=2258 flush_max_us=9668 key_lat_max_ms=11 level=2 phase=paused paused=1 mode=radio
+[host] :coop status
+[COOP] status mode=radio phase=paused host=0 slot=1 epoch=3 session=2326707315 link_lost=0 rtt=5 off=28130804 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=139 tx=97 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/29 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=139 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=97 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[COOP] phase paused -> preparing epoch=4 host=0
+[COOP] phase preparing -> countdown epoch=4 host=0
+[host] :coop status
+[CPF] seq=10 ms=1003 frames=34 render_max_us=2021 flush_max_us=9723 key_lat_max_ms=0 level=2 phase=countdown paused=1 mode=radio
+[COOP] status mode=radio phase=countdown host=0 slot=1 epoch=4 session=2326707315 link_lost=0 rtt=6 off=28130804 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=152 tx=106 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/32 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=152 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=106 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[host] :coop status
+[CPF] seq=11 ms=1022 frames=33 render_max_us=2018 flush_max_us=9482 key_lat_max_ms=0 level=2 phase=countdown paused=1 mode=radio
+[COOP] status mode=radio phase=countdown host=0 slot=1 epoch=4 session=2326707315 link_lost=0 rtt=5 off=28130804 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=164 tx=114 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/36 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=164 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=114 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[host] :coop status
+[COOP] status mode=radio phase=countdown host=0 slot=1 epoch=4 session=2326707315 link_lost=0 rtt=5 off=28130804 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=176 tx=123 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/39 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=176 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=123 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[CPF] seq=12 ms=1025 frames=33 render_max_us=2034 flush_max_us=9368 key_lat_max_ms=0 level=2 phase=countdown paused=1 mode=radio
+[host] :coop status
+[COOP] phase countdown -> playing epoch=4 host=0
+[COOP] status mode=radio phase=playing host=0 slot=1 epoch=4 session=2326707315 link_lost=0 rtt=5 off=28130804 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=188 tx=131 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/43 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=188 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=131 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[CPF] seq=13 ms=1017 frames=33 render_max_us=1809 flush_max_us=9418 key_lat_max_ms=0 level=2 phase=playing paused=1 mode=radio
+[host] :coop status
+[COOP] status mode=radio phase=playing host=0 slot=1 epoch=4 session=2326707315 link_lost=0 rtt=5 off=28130803 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=199 tx=139 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/45 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=199 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=139 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[CPF] seq=14 ms=1025 frames=32 render_max_us=1543 flush_max_us=9544 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[CPF] seq=15 ms=1003 frames=30 render_max_us=1406 flush_max_us=9238 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[CPF] seq=16 ms=1034 frames=31 render_max_us=1580 flush_max_us=9401 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[host] :coop status
+[CPF] seq=17 ms=1034 frames=31 render_max_us=1542 flush_max_us=9256 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[COOP] status mode=radio phase=playing host=0 slot=1 epoch=4 session=2326707315 link_lost=0 rtt=5 off=28130804 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=252 tx=177 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/59 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=252 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=177 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+
+[SHOT] END
+[host] d
+[host] :coop status
+[COOP] status mode=radio phase=playing host=0 slot=1 epoch=4 session=2326707315 link_lost=0 rtt=10 off=28130805 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=266 tx=187 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/63 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=266 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=187 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[CPF] seq=18 ms=1008 frames=31 render_max_us=1416 flush_max_us=9535 key_lat_max_ms=11 level=2 phase=playing paused=0 mode=radio
+[key] A long
+[host] :coop status
+[COOP] phase playing -> run_end epoch=4 host=0
+[COOP] status mode=radio phase=run_end host=0 slot=1 epoch=4 session=2326707315 link_lost=0 rtt=5 off=28130803 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=276 tx=194 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/66 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=276 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=194 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[CPF] seq=19 ms=1028 frames=31 render_max_us=1299 flush_max_us=9240 key_lat_max_ms=0 level=2 phase=run_end paused=1 mode=radio
+[host] :coop status
+[COOP] status mode=radio phase=run_end host=0 slot=1 epoch=4 session=2326707315 link_lost=0 rtt=5 off=28130803 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=280 tx=196 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/69 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=281 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=196 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[COOP] phase run_end -> preparing epoch=5 host=0
+[COOP] phase preparing -> countdown epoch=5 host=0
+[CPF] seq=20 ms=1009 frames=33 render_max_us=2113 flush_max_us=9743 key_lat_max_ms=0 level=2 phase=countdown paused=1 mode=radio
+[host] :coop status
+[COOP] status mode=radio phase=countdown host=0 slot=1 epoch=5 session=2326707315 link_lost=0 rtt=5 off=28130804 level=2 seg=1 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=295 tx=205 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/74 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=295 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=205 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[host] u
+[CPF] seq=21 ms=1025 frames=35 render_max_us=2006 flush_max_us=9497 key_lat_max_ms=0 level=2 phase=countdown paused=1 mode=radio
+
+[SHOT] END
+[host] :coop status
+[COOP] phase countdown -> playing epoch=5 host=0
+[COOP] status mode=radio phase=playing host=0 slot=1 epoch=5 session=2326707315 link_lost=0 rtt=10 off=28130804 level=2 seg=1 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=311 tx=217 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/78 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=311 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=217 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[host] d
+[CPF] seq=22 ms=1029 frames=33 render_max_us=1975 flush_max_us=9927 key_lat_max_ms=11 level=2 phase=playing paused=1 mode=radio
+[key] A long
+[CPF] seq=23 ms=1033 frames=32 render_max_us=1787 flush_max_us=9487 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[host] u
+[CPF] seq=24 ms=1015 frames=32 render_max_us=1645 flush_max_us=9686 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[CPF] seq=25 ms=1027 frames=32 render_max_us=1642 flush_max_us=9607 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[CPF] seq=26 ms=1021 frames=32 render_max_us=1847 flush_max_us=9488 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[host] d
+[key] A long
+[CPF] seq=27 ms=1034 frames=33 render_max_us=1976 flush_max_us=9439 key_lat_max_ms=11 level=2 phase=playing paused=0 mode=radio
+[host] u
+[CPF] seq=28 ms=1022 frames=33 render_max_us=1822 flush_max_us=9774 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[CPF] seq=29 ms=1028 frames=32 render_max_us=1607 flush_max_us=9517 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[MEM] periodic free=157440 max_alloc=135156 min_free=150700 loop_stack_free=28344
+[CPF] seq=30 ms=1031 frames=32 render_max_us=1663 flush_max_us=9573 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+
+[SHOT] END
+[host] :coop status
+[COOP] status mode=radio phase=playing host=0 slot=1 epoch=5 session=2326707315 link_lost=0 rtt=5 off=28130803 level=2 seg=1 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=454 tx=319 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/110 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=454 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=319 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[CPF] seq=31 ms=1016 frames=32 render_max_us=1797 flush_max_us=9709 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[host] :coop status
+[COOP] status mode=radio phase=playing host=0 slot=1 epoch=5 session=2326707315 link_lost=0 rtt=5 off=28130804 level=2 seg=1 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=463 tx=325 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/111 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=463 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=325 tx_fail=0 tx_err=0 peers=1 starts=1 stops=0 radio_lent=1
+[host] B
+[CPF] seq=32 ms=1024 frames=33 render_max_us=2213 flush_max_us=9454 key_lat_max_ms=0 level=2 phase=playing paused=0 mode=radio
+[key] B long
+[NET] connecting to 'Laban'
+[NET] radio returned: reconnecting the saved network
+[COOP] status mode=off phase=ended host=0 slot=1 epoch=5 session=2326707315 link_lost=0 rtt=5 off=28130804 level=2 seg=1 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=480 tx=341 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/115 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=481 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=341 tx_fail=0 tx_err=0 peers=1 starts=1 stops=1 radio_lent=0
+[COOP] stop mode=radio why="B hold: leave" tx=341 rx=480 retx=0 sync=0 link_lost=0 hash=0/115
+[host] :coop status
+[COOP] status mode=off phase=idle host=0 slot=0 epoch=0 session=0 link_lost=0 rtt=0 off=0 level=0 seg=0 attempt=0 charge=0 resolved=0 peers=0
+[COOP] stats rx=480 tx=341 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/115 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=481 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=341 tx_fail=0 tx_err=0 peers=1 starts=1 stops=1 radio_lent=0
+[NET] connected, ip 192.168.0.104 rssi -52
+[host] :coop stop
+[host] :home
+[host] :coop open
+[NET] radio lent to co-op: channel 6, country 01 (1-11), station/AP/mDNS paused
+[COOP] start mode=radio self=b0:a6:04:8a:ce:dc proto=1.0 config=v4/2c851694 fw=c6-0.1.0
+[COOP] journey on
+[COOP] note invite_in a=0 b=0 epoch=0
+[COOP] phase discover -> invited epoch=0 host=0
+[COOP] note pair_confirmed a=0 b=0 epoch=1
+[COOP] partner 10:51:db:39:7f:60 remembered=1 host=0
+[COOP] phase lobby -> preparing epoch=2 host=0
+[COOP] phase preparing -> countdown epoch=2 host=0
+[host] :coop status
+[COOP] status mode=radio phase=countdown host=0 slot=1 epoch=2 session=1264264006 link_lost=0 rtt=5 off=28130804 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=495 tx=352 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=0 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/118 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=496 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=352 tx_fail=0 tx_err=0 peers=2 starts=2 stops=1 radio_lent=1
+[COOP] note partner_left a=1 b=0 epoch=2
+[COOP] phase countdown -> ended epoch=2 host=0
+[host] :coop stop
+[NET] connecting to 'Laban'
+[NET] radio returned: reconnecting the saved network
+[COOP] status mode=off phase=ended host=0 slot=1 epoch=2 session=1264264006 link_lost=0 rtt=5 off=28130804 level=2 seg=0 attempt=0 charge=0 resolved=0 peers=1
+[COOP] stats rx=502 tx=355 dec_short=0 dec_long=0 dec_magic=0 dec_version=0 dec_len=0 dec_type=0 dec_payload=0 wrong_session=2 wrong_peer=0 stale_epoch=0 dup_rel=0 gap_rel=0 dup_action=0 retx=0 rel_overflow=0 hash=0/119 result_mismatch=0 sync=0 link_lost=0 late_events=0 catchup=0
+[COOP] link rx_queued=503 rx_short=0 rx_long=0 rx_full=0 rx_max_depth=3 tx_ok=355 tx_fail=0 tx_err=0 peers=2 starts=2 stops=2 radio_lent=0
+[COOP] stop mode=radio why="serial :coop stop" tx=355 rx=502 retx=0 sync=0 link_lost=0 hash=0/119
+[host] :home
+[NET] connected, ip 192.168.0.104 rssi -52
+[host] :net
+[NET] state connected ip 192.168.0.104 ssid 'Laban' ap off err ''
+[host] u
+[host] :coop stop
+[host] :home
+[host] m
+[MEM] now free=151116 max_alloc=135156 min_free=147688 loop_stack_free=28344
